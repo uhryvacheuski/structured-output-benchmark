@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AppointmentConfirmation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["patient_name", "appointment_date", "appointment_time", "provider_name", "clinic_name", "reason_for_visit", "confirmation_number"],
+  "properties": {
+    "patient_name":        { "type": "string" },
+    "appointment_date":    { "type": "string" },
+    "appointment_time":    { "type": "string" },
+    "provider_name":       { "type": "string" },
+    "clinic_name":         { "type": "string" },
+    "reason_for_visit":    { "type": "string" },
+    "confirmation_number": { "type": "string" }
+  }
+}

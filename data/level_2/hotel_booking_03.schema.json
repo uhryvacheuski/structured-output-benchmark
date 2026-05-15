@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HotelBooking",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["confirmation_number", "hotel_name", "check_in", "check_out", "nights", "guest", "room", "total_usd"],
+  "properties": {
+    "confirmation_number": { "type": "string" },
+    "hotel_name":          { "type": "string" },
+    "check_in":            { "type": "string" },
+    "check_out":           { "type": "string" },
+    "nights":              { "type": "integer" },
+    "guest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "email"],
+      "properties": {
+        "name":  { "type": "string" },
+        "email": { "type": "string" }
+      }
+    },
+    "room": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "bed_type", "has_balcony", "floor"],
+      "properties": {
+        "type":        { "type": "string" },
+        "bed_type":    { "type": "string" },
+        "has_balcony": { "type": "boolean" },
+        "floor":       { "type": "integer" }
+      }
+    },
+    "total_usd": { "type": "number" }
+  }
+}

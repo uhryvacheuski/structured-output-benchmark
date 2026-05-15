@@ -1,0 +1,25 @@
+{
+  "agreement_id": "SLA-INFRA-2025-0044",
+  "effective_date": "2025-04-01",
+  "expiry_date": "2027-03-31",
+  "contract_value_usd": 480000,
+  "provider": {
+    "company": "NovaTech Infrastructure Services Inc.",
+    "contact_name": "Rachel Kim",
+    "contact_email": "r.kim@novatech.io"
+  },
+  "client": {
+    "company": "Meridian Health Systems",
+    "contact_name": "Carlos Villanueva",
+    "contact_email": "c.villanueva@meridianhealth.org"
+  },
+  "availability_pct": 99.95,
+  "rto_hours": 4,
+  "rpo_hours": 1,
+  "incident_response": [
+    { "severity": "Severity 1", "acknowledge_minutes": 15, "resolution_hours": 1 },
+    { "severity": "Severity 2", "acknowledge_minutes": 30, "resolution_hours": 4 },
+    { "severity": "Severity 3", "acknowledge_minutes": 240, "resolution_hours": 24 }
+  ],
+  "penalty_cap_pct": 30
+}

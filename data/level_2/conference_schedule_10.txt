@@ -1,0 +1,31 @@
+DATAWIRE SUMMIT 2025
+TECHNICAL SESSIONS — DAY 1
+
+Session ID: DWS25-T04
+Title: Rethinking Data Contracts in Modern Microservices
+Track: Data Engineering
+Room: Hall B — Cascade
+Date: 2025-04-08
+Start Time: 10:30 AM
+End Time: 11:15 AM
+Duration: 45 minutes
+Format: Talk + Q&A
+
+SPEAKER:
+Name: Fumiko Asada
+Title: Principal Data Architect
+Company: Streamline Analytics
+Bio: Fumiko has 12 years of experience building large-scale data platforms at fintech
+and e-commerce companies. She is a core contributor to the Apache Avro project.
+
+ABSTRACT:
+Data contracts — formal agreements about data shape and semantics between producer
+and consumer services — have become a critical engineering primitive as data mesh
+adoption accelerates. This talk surveys current contract specification formats (Avro,
+Protobuf, JSON Schema, dbt contracts), tooling ecosystems, and an opinionated
+migration path for teams moving from implicit to explicit contracts.
+
+AUDIENCE LEVEL: Intermediate
+MAX CAPACITY: 250
+REGISTRATION REQUIRED: No
+LIVE STREAM: Yes (https://datawire.io/live/T04)

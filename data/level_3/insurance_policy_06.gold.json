@@ -1,0 +1,19 @@
+{
+  "policy_number": "CGL-2025-BC-447921",
+  "insurer": "Meridian Assurance Group",
+  "insured_name": "Blue Crest Construction LLC",
+  "policy_period_start": "2025-03-01",
+  "policy_period_end": "2026-02-28",
+  "annual_premium_usd": 18450,
+  "coverage_limits": {
+    "each_occurrence_usd": 1000000,
+    "general_aggregate_usd": 2000000,
+    "medical_expense_per_person_usd": 5000
+  },
+  "deductible_usd": 2500,
+  "endorsements": [
+    "Additional Insured — City of Baltimore (Contract #CB-2025-1044)",
+    "Waiver of Subrogation — All contract owners",
+    "Primary & Non-Contributory clause — applies to endorsed entities"
+  ]
+}

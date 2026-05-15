@@ -1,0 +1,29 @@
+ORDER RECEIPT — SAKURA GARDEN RESTAURANT
+
+Order #: SGR-20241107-0441
+Date: 2024-11-07 19:48
+Table: 9
+Server: Hana K.
+Covers: 3
+
+ITEMS ORDERED:
+
+1x  Miso Soup                                   $4.50
+2x  Edamame                                     $9.00  ($4.50 each)
+1x  Salmon Sashimi (8 pcs)                     $22.00
+1x  Spicy Tuna Roll (8 pcs)                    $16.50
+    + Extra wasabi                              $0.50
+1x  Chicken Teriyaki Bento                     $19.75
+    + Swap rice for salad                       $1.00
+1x  Green Tea (pot)                             $6.00
+1x  Sake (house, 180ml)                        $11.00
+
+---------------------------------
+Subtotal:                                      $90.25
+Service Charge (18%):                          $16.25
+Tax (8.875%):                                   $9.49
+---------------------------------
+TOTAL:                                        $115.99
+
+Payment: Visa ending 2241
+Tip included in service charge.

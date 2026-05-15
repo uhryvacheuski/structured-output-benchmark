@@ -1,0 +1,20 @@
+BOOKING CONFIRMATION — NOVA AIRWAYS
+
+Booking Reference: NAW-G92KP
+Passenger: Elena Fernandez
+
+Flight: NW 847
+From: Amsterdam (AMS)
+To: Toronto Pearson (YYZ)
+Departure: 2025-01-20 at 10:40
+Arrival: 2025-01-20 at 12:55 local time
+
+Seat: 22C (Economy)
+Baggage Allowance: 1 checked bag (23 kg)
+Meal: Vegetarian
+
+Fare: CAD 589.00
+Taxes & Fees: CAD 94.30
+Total Charged: CAD 683.30
+
+Status: Confirmed

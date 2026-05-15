@@ -1,0 +1,19 @@
+{
+  "package": "velox-db",
+  "version": "3.7.2",
+  "release_date": "2024-10-15",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/velox-org/velox-db",
+  "breaking_changes": [
+    "removed deprecated `DB.BatchWrite()` API; use `DB.WriteBatch()` instead"
+  ],
+  "fixes": [
+    "Corrected off-by-one error in range scan iterator causing last key to be omitted",
+    "Fixed memory leak in WAL replay on crash recovery path",
+    "Resolved race condition in compaction scheduler under high write load"
+  ],
+  "additions": [
+    "New `VACUUM ANALYZE` command for statistics collection without full compaction",
+    "Read-replica support via streaming replication protocol (beta)"
+  ]
+}

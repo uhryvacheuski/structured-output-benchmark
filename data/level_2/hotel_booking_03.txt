@@ -1,0 +1,32 @@
+HOTEL BOOKING CONFIRMATION
+
+Confirmation Number: HBK-9920441
+Hotel: The Grand Meridian Hotel
+Address: 100 Ocean Boulevard, Miami Beach, FL 33139
+Check-in: 2025-03-07 (after 3:00 PM)
+Check-out: 2025-03-10 (before 11:00 AM)
+Nights: 3
+
+GUEST DETAILS:
+Name: Olivia Nakamura
+Email: o.nakamura@gmail.com
+Phone: +1 (415) 555-0281
+
+ROOM DETAILS:
+Room Type: Deluxe Ocean View King
+Room Number: 812
+Floor: 8
+Bed Type: King
+Non-smoking: Yes
+Balcony: Yes
+Max Occupancy: 2
+
+PRICING:
+Rate per Night: $289.00
+Room Total (3 nights): $867.00
+Resort Fee: $45.00/night × 3 = $135.00
+Taxes (12%): $120.24
+TOTAL: $1,122.24
+
+Payment: Mastercard ending 6693 (authorized)
+Cancellation Policy: Free cancellation until 2025-03-04 23:59 EST

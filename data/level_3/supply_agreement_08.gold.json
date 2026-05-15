@@ -1,0 +1,22 @@
+{
+  "agreement_number": "SA-2025-MFG-00182",
+  "date": "2025-01-30",
+  "supplier": {
+    "name": "Tanaka Precision Components Ltd.",
+    "contact_email": "k.watanabe@tanaka-precision.co.jp"
+  },
+  "buyer": {
+    "name": "Veridian Robotics Inc.",
+    "contact_name": "Lena Hofmann"
+  },
+  "products": [
+    { "name": "Servo Motor SM-2040",  "part_number": "TK-SM2040",  "monthly_quantity": 2000, "unit_price_usd": 47.50 },
+    { "name": "Encoder Module EN-800","part_number": "TK-EN800",   "monthly_quantity": 2000, "unit_price_usd": 12.20 },
+    { "name": "Motor Driver MD-150A", "part_number": "TK-MD150A",  "monthly_quantity": 1500, "unit_price_usd": 31.75 }
+  ],
+  "term_years": 2,
+  "payment_net_days": 45,
+  "annual_minimum_obligation_usd": 2100000,
+  "lead_time_weeks": 8,
+  "governing_law": "State of Pennsylvania, USA"
+}

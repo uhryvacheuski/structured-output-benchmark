@@ -1,0 +1,24 @@
+WEATHER REPORT — NATIONAL METEOROLOGY SERVICE
+
+Location: Denver, CO
+Issued: 2024-11-15 06:00 MST
+
+TODAY:
+High: 52°F | Low: 28°F
+Conditions: Partly cloudy with afternoon gusts
+Wind: NW 18 mph, gusts to 32 mph
+Humidity: 35%
+Precipitation Chance: 10%
+UV Index: 3 (Moderate)
+Visibility: 10 miles
+
+TONIGHT:
+Low: 24°F
+Conditions: Clear, cold
+
+TOMORROW:
+High: 47°F | Low: 26°F
+Conditions: Sunny
+
+Air Quality Index: 42 (Good)
+Sunrise: 06:38 MST | Sunset: 16:52 MST

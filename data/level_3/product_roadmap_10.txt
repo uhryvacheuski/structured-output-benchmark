@@ -1,0 +1,46 @@
+PRODUCT ROADMAP — Q1 2025 REVIEW
+
+Product: Helios CRM Platform
+Document Version: 3.4
+Date: February 28, 2025
+Author: Head of Product, Vivienne Lau (v.lau@helioscrm.com)
+Stakeholders: Engineering, Sales, Marketing, Customer Success
+
+VISION: Make Helios the most actionable CRM for mid-market B2B teams by Q4 2025.
+
+STRATEGIC THEMES (2025):
+  1. AI-assisted sales insights (predictive pipeline scoring)
+  2. Deep integrations with Salesforce, HubSpot, and Slack
+  3. Mobile-first redesign (iOS and Android)
+  4. Enterprise SSO and SOC 2 Type II certification
+
+CURRENT QUARTER (Q1 2025 — Jan–Mar):
+  Theme: Foundation / AI Beta
+  Target Release: March 28, 2025
+  Features:
+    DONE:
+      - Pipeline AI beta (GPT-4.1-powered deal scoring, 500 beta users)
+      - Bulk email sequences (v2 — threading, scheduling)
+    IN PROGRESS:
+      - Salesforce bi-directional sync (80% complete, target Feb 28)
+      - Mobile redesign — iOS alpha (target Mar 14)
+    PLANNED:
+      - Activity timeline redesign
+      - API rate limit dashboard
+
+NEXT QUARTER (Q2 2025 — Apr–Jun):
+  Theme: Integrations + Mobile GA
+  Target Release: June 20, 2025
+  Key Features:
+    - HubSpot integration GA
+    - iOS + Android mobile GA
+    - AI deal summaries (GA)
+    - Slack notifications
+
+KEY METRICS (Q1 2025 targets):
+  MAU growth: +12% QoQ | Churn: < 2.5% | NPS: >= 52
+  Pipeline AI adoption: 25% of paid users within 60 days of launch
+
+RISKS:
+  1. Salesforce sync — API quota limits may delay GA to Q2
+  2. SOC 2 audit delayed; currently targeting Q3 2025 completion

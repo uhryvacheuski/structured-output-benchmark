@@ -1,0 +1,9 @@
+name: default
+trials: 5
+levels: [1, 2, 3, 4, 5]
+# models: null  -> all from configs/models.yaml whose API key is set
+# impls: null   -> all available implementations
+# pairs: null   -> every pair at the chosen levels
+resume: true
+streaming: true
+concurrency_per_provider: 4

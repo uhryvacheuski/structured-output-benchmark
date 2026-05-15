@@ -1,0 +1,18 @@
+LIBRARY CATALOGUE ENTRY
+
+Title: The Hidden Architecture of Systems
+Author: Dr. Priya Venkataraman
+Publisher: MIT Press
+ISBN-13: 978-0-262-04821-3
+Publication Year: 2023
+Edition: 1st
+Pages: 412
+
+Subject: Systems thinking, complexity, emergence
+Call Number: Q295.V45 2023
+Dewey Decimal: 003.7
+Language: English
+Format: Hardcover
+Status: Available
+Location: Science Wing, Shelf 4-C
+Checked Out: No

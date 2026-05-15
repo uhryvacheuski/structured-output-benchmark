@@ -1,0 +1,39 @@
+JOB POSTING
+
+Title: Senior Backend Engineer
+Company: Verdant Systems
+Location: Remote (US-based) — optional office in Denver, CO
+Employment Type: Full-time
+Department: Platform Engineering
+Reports To: VP of Engineering
+
+ABOUT THE ROLE:
+Verdant Systems is hiring a Senior Backend Engineer to own the design and delivery of
+high-throughput data pipeline services. You will work closely with product, ML, and
+infrastructure teams to ship reliable, observable systems.
+
+RESPONSIBILITIES:
+- Design and build distributed microservices in Go and Python
+- Own SLOs for critical data processing pipelines
+- Lead technical design reviews and mentor junior engineers
+- Drive incident response and post-mortem processes
+
+REQUIREMENTS:
+- 5+ years of backend engineering experience
+- Strong proficiency in Go or Python (both preferred)
+- Experience with Kafka, PostgreSQL, and cloud infrastructure (AWS or GCP)
+- Proven record of designing systems that handle >100k req/s
+
+NICE TO HAVE:
+- Experience with Kubernetes and Helm
+- Familiarity with eBPF or observability tooling
+- Open-source contributions
+
+COMPENSATION:
+Base Salary: $170,000 – $210,000 USD/year
+Equity: 0.05% – 0.15% (4-year vest, 1-year cliff)
+Benefits: Full medical/dental/vision, 401k match (4%), $3,000 home office stipend
+
+APPLICATION DEADLINE: 2025-01-15
+Job ID: VRD-ENG-1094
+Apply at: careers.verdantsystems.com/jobs/VRD-ENG-1094

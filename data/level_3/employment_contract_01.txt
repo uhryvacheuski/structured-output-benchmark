@@ -1,0 +1,54 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is entered into as of March 1, 2025, between:
+
+Employer:  Irongate Capital Partners LP
+           Address: 280 Park Avenue, New York, NY 10017
+           EIN: 13-4921038
+
+Employee:  Naomi Osei-Bonsu
+           Address: 45 West 72nd Street, Apt 8D, New York, NY 10023
+           SSN: [REDACTED]
+
+1. POSITION AND DUTIES
+Employee is hired as Head of Quantitative Research, reporting to the Chief Investment
+Officer. Employee will design and oversee quantitative trading strategies, manage a
+team of 6 researchers, and present portfolio analysis to the Investment Committee
+on a quarterly basis.
+
+2. TERM
+The employment begins on March 1, 2025. The position is at-will; either party may
+terminate with 30 days' written notice, except in cases of gross misconduct.
+
+3. COMPENSATION
+Base Salary: USD $340,000 per year, paid semi-monthly.
+Performance Bonus: Target of 50% of base salary (0%–150% based on fund performance
+and individual KPIs), payable annually in February.
+Signing Bonus: USD $75,000 paid within 30 days of start date, subject to 12-month
+clawback if Employee resigns voluntarily.
+
+4. EQUITY
+Employee will receive 0.25% carried interest in Fund IV, subject to a 4-year vesting
+schedule (25% cliff after Year 1, monthly thereafter). Acceleration clause: 100%
+acceleration upon a qualifying Change of Control event.
+
+5. BENEFITS
+- Health Insurance: Employer-sponsored Cigna PPO plan; Employee premium: $0 for
+  individual coverage, $280/month for family coverage.
+- 401(k): Employer matches 100% of contributions up to 5% of salary.
+- Vacation: 20 days per year, non-accruing.
+- Professional Development: Up to $5,000 per year for conferences and training.
+
+6. CONFIDENTIALITY AND NON-COMPETE
+Employee agrees to keep all proprietary trading strategies, client lists, and fund
+performance data strictly confidential for the duration of employment and for 3 years
+after termination. Non-compete restriction applies within the US hedge fund industry
+for 12 months post-termination.
+
+7. GOVERNING LAW
+This Agreement is governed by the laws of the State of New York.
+
+8. SIGNATURES
+Employer Representative: James Harrington, Managing Partner
+Employee: Naomi Osei-Bonsu
+Date: February 14, 2025

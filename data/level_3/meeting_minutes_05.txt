@@ -1,0 +1,50 @@
+BOARD OF DIRECTORS MEETING MINUTES
+
+Company: Axiom BioTech Inc.
+Meeting Type: Regular Board Meeting
+Meeting ID: BOD-2025-Q1-003
+Date: February 19, 2025
+Time: 10:00 AM – 1:15 PM EST
+Location: Virtual (Zoom — Meeting ID 872 991 4301)
+
+ATTENDEES (PRESENT):
+  Directors: Dr. Maya Steinberg (Chair), Robert Tran, Alicia Mbeki, Prof. James Holloway
+  Management: CEO Yuki Natsume, CFO Tom Gallagher, CMO Dr. Priya Reddy
+  Legal Counsel: Sarah J. Cohen (Perkins Coie LLP)
+
+ABSENT: Director Marcus Bell (excused)
+
+QUORUM: Achieved (4 of 5 directors present)
+
+AGENDA AND RESOLUTIONS:
+
+ITEM 1 — APPROVAL OF PREVIOUS MINUTES (BOD-2025-Q1-002, Jan 15, 2025)
+  Resolution: Unanimously approved as amended (correction to Q4 2024 revenue figure).
+
+ITEM 2 — Q4 2024 FINANCIAL RESULTS PRESENTATION (CFO Tom Gallagher)
+  Revenue: $12.4M (vs. $11.1M Q4 2023, +12% YoY)
+  Cash and equivalents: $38.7M (runway: ~18 months at current burn)
+  Gross margin: 64%
+  Board noted concern about burn rate increasing QoQ. CFO to present cost reduction
+  options at next board meeting.
+
+ITEM 3 — PHASE 2 CLINICAL TRIAL UPDATE (CMO Dr. Priya Reddy)
+  AXM-401 enrollment: 87/120 patients (72.5% of target).
+  Primary endpoint readout expected: August 2025.
+  Data safety monitoring board last review: January 28, 2025 — no safety signals.
+  Resolution: Board authorized an additional $3.2M from the clinical reserve fund
+  for site expansion in two additional European trial sites.
+
+ITEM 4 — CEO SUCCESSION PLANNING (Chair Dr. Steinberg)
+  Discussion of interim succession plan for CEO absence/incapacitation.
+  COO appointment deferred to next quarter pending candidate interviews.
+  Action: HR committee to present 3 finalists by May 2025.
+
+ITEM 5 — APPROVAL OF 2025 EQUITY INCENTIVE POOL EXPANSION
+  Proposed: Increase option pool by 2.5% of fully diluted shares.
+  Resolution: Approved 4-0 (Dr. Holloway abstained due to conflict of interest).
+
+NEXT MEETING: May 14, 2025 at 10:00 AM EST
+
+Minutes recorded by: Corporate Secretary, Linda Park
+Minutes approved: February 26, 2025

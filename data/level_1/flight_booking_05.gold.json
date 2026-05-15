@@ -1,0 +1,11 @@
+{
+  "booking_reference": "NAW-G92KP",
+  "passenger_name": "Elena Fernandez",
+  "flight_number": "NW 847",
+  "origin_iata": "AMS",
+  "destination_iata": "YYZ",
+  "departure_datetime": "2025-01-20 at 10:40",
+  "seat": "22C",
+  "total_charged_cad": 683.30,
+  "status": "Confirmed"
+}

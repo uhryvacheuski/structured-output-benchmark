@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InsurancePolicy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["policy_number", "insurer", "insured_name", "policy_period_start", "policy_period_end", "annual_premium_usd", "coverage_limits", "deductible_usd", "endorsements"],
+  "properties": {
+    "policy_number":       { "type": "string" },
+    "insurer":             { "type": "string" },
+    "insured_name":        { "type": "string" },
+    "policy_period_start": { "type": "string" },
+    "policy_period_end":   { "type": "string" },
+    "annual_premium_usd":  { "type": "integer" },
+    "coverage_limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["each_occurrence_usd", "general_aggregate_usd", "medical_expense_per_person_usd"],
+      "properties": {
+        "each_occurrence_usd":          { "type": "integer" },
+        "general_aggregate_usd":        { "type": "integer" },
+        "medical_expense_per_person_usd":{ "type": "integer" }
+      }
+    },
+    "deductible_usd": { "type": "integer" },
+    "endorsements": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

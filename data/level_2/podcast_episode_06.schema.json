@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PodcastEpisode",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["episode_number", "title", "published_date", "duration_minutes", "host", "guests", "sponsors"],
+  "properties": {
+    "episode_number":  { "type": "integer" },
+    "title":           { "type": "string" },
+    "published_date":  { "type": "string" },
+    "duration_minutes":{ "type": "integer" },
+    "host":            { "type": "string" },
+    "guests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "affiliation"],
+        "properties": {
+          "name":        { "type": "string" },
+          "affiliation": { "type": "string" }
+        }
+      }
+    },
+    "sponsors": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

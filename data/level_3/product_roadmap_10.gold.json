@@ -1,0 +1,26 @@
+{
+  "product": "Helios CRM Platform",
+  "document_version": "3.4",
+  "date": "2025-02-28",
+  "author": "Vivienne Lau",
+  "strategic_themes": [
+    "AI-assisted sales insights (predictive pipeline scoring)",
+    "Deep integrations with Salesforce, HubSpot, and Slack",
+    "Mobile-first redesign (iOS and Android)",
+    "Enterprise SSO and SOC 2 Type II certification"
+  ],
+  "current_quarter": {
+    "name": "Q1 2025",
+    "theme": "Foundation / AI Beta",
+    "target_release_date": "2025-03-28"
+  },
+  "next_quarter": {
+    "name": "Q2 2025",
+    "theme": "Integrations + Mobile GA",
+    "target_release_date": "2025-06-20"
+  },
+  "risks": [
+    "Salesforce sync — API quota limits may delay GA to Q2",
+    "SOC 2 audit delayed; currently targeting Q3 2025 completion"
+  ]
+}

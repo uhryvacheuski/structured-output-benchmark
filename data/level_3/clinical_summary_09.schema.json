@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClinicalTrialSummary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["trial_id", "title", "sponsor", "phase", "design", "enrollment", "primary_endpoint", "arms", "status", "projected_final_readout"],
+  "properties": {
+    "trial_id":         { "type": "string" },
+    "title":            { "type": "string" },
+    "sponsor":          { "type": "string" },
+    "phase":            { "type": "integer" },
+    "design":           { "type": "string" },
+    "primary_endpoint": { "type": "string" },
+    "enrollment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "enrolled", "start_date", "n_sites"],
+      "properties": {
+        "target":     { "type": "integer" },
+        "enrolled":   { "type": "integer" },
+        "start_date": { "type": "string" },
+        "n_sites":    { "type": "integer" }
+      }
+    },
+    "arms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "treatment"],
+        "properties": {
+          "label":     { "type": "string" },
+          "treatment": { "type": "string" }
+        }
+      }
+    },
+    "status": { "type": "string" },
+    "projected_final_readout": { "type": "string" }
+  }
+}

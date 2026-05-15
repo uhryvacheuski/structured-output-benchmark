@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ContactCard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["full_name", "title", "company", "email", "phone", "mobile"],
+  "properties": {
+    "full_name":  { "type": "string" },
+    "title":      { "type": "string" },
+    "company":    { "type": "string" },
+    "email":      { "type": "string" },
+    "phone":      { "type": "string" },
+    "mobile":     { "type": "string" }
+  }
+}

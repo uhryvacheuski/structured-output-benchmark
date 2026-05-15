@@ -1,0 +1,87 @@
+{
+  "application_number": "18/472,391",
+  "filing_date": "2023-09-18",
+  "title": "ADAPTIVE NEURAL CACHE PREFETCHING SYSTEM WITH CONTEXTUAL GRAPH EMBEDDINGS",
+  "applicant": {
+    "name": "NexCore Semiconductor Corporation",
+    "address": "2850 Innovation Drive, San Jose, CA 95134"
+  },
+  "inventors": [
+    { "name": "Dr. Elena Vasquez", "address": "2850 Innovation Drive, San Jose, CA 95134" },
+    { "name": "James T. Okafor", "address": "901 Maple Lane, Sunnyvale, CA 94086" },
+    { "name": "Dr. Sunita Krishnamurthy", "address": "4411 Hillview Ave, Palo Alto, CA 94304" }
+  ],
+  "assignee": {
+    "name": "NexCore Semiconductor Corporation",
+    "ownership_pct": 100
+  },
+  "related_applications": [
+    {
+      "type": "Continuation-in-part",
+      "application_number": "17/841,002",
+      "filing_date": "2022-06-15"
+    },
+    {
+      "type": "Priority",
+      "application_number": "63/298,761",
+      "filing_date": "2023-01-12"
+    }
+  ],
+  "field_of_invention": "computer architecture, cache memory management systems employing machine learning-based prefetching with graph neural network contextual embeddings",
+  "claims": [
+    {
+      "claim_number": 1,
+      "type": "independent",
+      "text": "A cache prefetch system comprising: a prefetch engine coupled to a processor pipeline; a graph construction unit configured to build a dynamic access graph from a sliding window of N most recent cache miss addresses; a graph neural network inference unit configured to compute node embeddings of dimension D; a prediction head configured to output a ranked list of K candidate prefetch addresses; and a prefetch queue configured to issue prefetch requests for the top-P candidates."
+    },
+    {
+      "claim_number": 2,
+      "type": "dependent",
+      "depends_on": 1,
+      "text": "The system of claim 1, wherein the graph neural network inference unit implements a two-layer GraphSAGE architecture with mean aggregation."
+    },
+    {
+      "claim_number": 3,
+      "type": "dependent",
+      "depends_on": 1,
+      "text": "The system of claim 1, wherein N is between 64 and 1024, D is between 16 and 128, K is between 4 and 64, and P is between 1 and K."
+    },
+    {
+      "claim_number": 4,
+      "type": "dependent",
+      "depends_on": 1,
+      "text": "The system of claim 1, further comprising a confidence threshold unit configured to suppress prefetch requests for candidates having predicted confidence below a programmable threshold T."
+    },
+    {
+      "claim_number": 5,
+      "type": "dependent",
+      "depends_on": 1,
+      "text": "The system of claim 1, wherein the graph construction unit operates in a streaming fashion, evicting least-recently-accessed nodes when the graph exceeds a maximum node capacity M."
+    },
+    {
+      "claim_number": 6,
+      "type": "independent",
+      "text": "A method for cache prefetching comprising: recording a sequence of cache miss addresses into a circular buffer; constructing a directed graph; executing a graph neural network inference pass; ranking candidate next addresses by dot-product similarity score; and issuing hardware prefetch requests for the top-ranked candidates."
+    },
+    {
+      "claim_number": 7,
+      "type": "dependent",
+      "depends_on": 6,
+      "text": "The method of claim 6, wherein the graph neural network is trained offline on representative workload traces and stored as fixed-point weights in on-chip SRAM."
+    },
+    {
+      "claim_number": 8,
+      "type": "dependent",
+      "depends_on": 6,
+      "text": "The method of claim 6, further comprising dynamically adjusting the prefetch aggressiveness based on a measured memory bandwidth utilization metric."
+    }
+  ],
+  "num_claims": 8,
+  "num_drawing_sheets": 5,
+  "filing_fee_category": "Large entity",
+  "attorney": {
+    "name": "Patricia L. Hennessy",
+    "registration_number": "62,847",
+    "firm": "Hennessy & Park LLP"
+  }
+}

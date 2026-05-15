@@ -1,0 +1,27 @@
+MAPLE GROVE COFFEE
+123 Main Street, Portland, OR 97201
+Tel: (503) 555-0192
+
+RECEIPT
+
+Date: 2024-11-14
+Time: 09:23 AM
+Cashier: Alex T.
+
+---------------------------
+1x Oat Milk Latte (Large)   $6.50
+1x Blueberry Muffin         $3.75
+1x Sparkling Water          $2.50
+---------------------------
+Subtotal:                  $12.75
+Tax (8.5%):                 $1.08
+Tip:                        $2.00
+---------------------------
+TOTAL:                     $15.83
+
+Payment Method: Credit Card
+Card Last 4: 4821
+Transaction ID: TXN-20241114-0094
+
+Thank you for visiting Maple Grove Coffee!
+Visit again soon.

@@ -1,0 +1,3841 @@
+[
+  {
+    "id": "level1/receipt_coffee_01",
+    "level": 1,
+    "tags": [
+      "receipt",
+      "financial",
+      "synthetic"
+    ],
+    "pydantic_class_name": "CoffeeReceipt",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CoffeeReceipt",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "store_name",
+        "date",
+        "subtotal_usd",
+        "tax_usd",
+        "tip_usd",
+        "total_usd",
+        "payment_method",
+        "transaction_id"
+      ],
+      "properties": {
+        "store_name": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "description": "ISO 8601 date"
+        },
+        "subtotal_usd": {
+          "type": "number"
+        },
+        "tax_usd": {
+          "type": "number"
+        },
+        "tip_usd": {
+          "type": "number"
+        },
+        "total_usd": {
+          "type": "number"
+        },
+        "payment_method": {
+          "type": "string"
+        },
+        "transaction_id": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "MAPLE GROVE COFFEE\n123 Main Street, Portland, OR 97201\nTel: (503) 555-0192\n\nRECEIPT\n\nDate: 2024-11-14\nTime: 09:23 AM\nCashier: Alex T.\n\n---------------------------\n1x Oat Milk Latte (Large)   $6.50\n1x Blueberry Muffin         $3.75\n1x Sparkling Water          $2.50\n---------------------------\nSubtotal:                  $12.75\nTax (8.5%):                 $1.08\nTip:                        $2.00\n---------------------------\nTOTAL:                     $15.83\n\nPayment Method: Credit Card\nCard Last 4: 4821\nTransaction ID: TXN-20241114-0094\n\nThank you for visiting Maple Grove Coffee!\nVisit again soon.\n",
+    "gold": {
+      "store_name": "MAPLE GROVE COFFEE",
+      "date": "2024-11-14",
+      "subtotal_usd": 12.75,
+      "tax_usd": 1.08,
+      "tip_usd": 2.0,
+      "total_usd": 15.83,
+      "payment_method": "Credit Card",
+      "transaction_id": "TXN-20241114-0094"
+    }
+  },
+  {
+    "id": "level1/contact_card_02",
+    "level": 1,
+    "tags": [
+      "contact",
+      "identity",
+      "synthetic"
+    ],
+    "pydantic_class_name": "ContactCard",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ContactCard",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "full_name",
+        "title",
+        "company",
+        "email",
+        "phone",
+        "mobile"
+      ],
+      "properties": {
+        "full_name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "mobile": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "Dr. Sarah Okonkwo\nSenior Mechanical Engineer\nHelios Dynamics Ltd.\n\nEmail: s.okonkwo@heliosdynamics.com\nPhone: +44 20 7946 0832\nMobile: +44 7700 900451\nOffice: Building C, Room 314\nLinkedIn: linkedin.com/in/sarahokonkwo\n\nAreas of expertise: thermodynamics, turbine design, CFD analysis\n",
+    "gold": {
+      "full_name": "Dr. Sarah Okonkwo",
+      "title": "Senior Mechanical Engineer",
+      "company": "Helios Dynamics Ltd.",
+      "email": "s.okonkwo@heliosdynamics.com",
+      "phone": "+44 20 7946 0832",
+      "mobile": "+44 7700 900451"
+    }
+  },
+  {
+    "id": "level1/product_listing_03",
+    "level": 1,
+    "tags": [
+      "ecommerce",
+      "product",
+      "synthetic"
+    ],
+    "pydantic_class_name": "ProductListing",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ProductListing",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_name",
+        "brand",
+        "sku",
+        "price_usd",
+        "in_stock",
+        "units_available",
+        "warranty_years"
+      ],
+      "properties": {
+        "product_name": {
+          "type": "string"
+        },
+        "brand": {
+          "type": "string"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "price_usd": {
+          "type": "number"
+        },
+        "in_stock": {
+          "type": "boolean"
+        },
+        "units_available": {
+          "type": "integer"
+        },
+        "warranty_years": {
+          "type": "integer"
+        }
+      }
+    },
+    "doc": "Product: AeroStream Pro Wireless Headphones\nModel: ASP-700BT\nBrand: SoundCraft\nSKU: SC-ASP700BT-BLK\nColor: Midnight Black\n\nPrice: $149.99\nCondition: New\nIn Stock: Yes\nUnits Available: 34\n\nBattery Life: 40 hours\nConnectivity: Bluetooth 5.3\nWeight: 285g\nWarranty: 2 years\n\nCategory: Electronics > Audio > Headphones\n",
+    "gold": {
+      "product_name": "AeroStream Pro Wireless Headphones",
+      "brand": "SoundCraft",
+      "sku": "SC-ASP700BT-BLK",
+      "price_usd": 149.99,
+      "in_stock": true,
+      "units_available": 34,
+      "warranty_years": 2
+    }
+  },
+  {
+    "id": "level1/appointment_04",
+    "level": 1,
+    "tags": [
+      "healthcare",
+      "scheduling",
+      "synthetic"
+    ],
+    "pydantic_class_name": "AppointmentConfirmation",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "AppointmentConfirmation",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "patient_name",
+        "appointment_date",
+        "appointment_time",
+        "provider_name",
+        "clinic_name",
+        "reason_for_visit",
+        "confirmation_number"
+      ],
+      "properties": {
+        "patient_name": {
+          "type": "string"
+        },
+        "appointment_date": {
+          "type": "string"
+        },
+        "appointment_time": {
+          "type": "string"
+        },
+        "provider_name": {
+          "type": "string"
+        },
+        "clinic_name": {
+          "type": "string"
+        },
+        "reason_for_visit": {
+          "type": "string"
+        },
+        "confirmation_number": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "APPOINTMENT CONFIRMATION\n\nPatient: Marcus Webb\nDate of Birth: 1987-03-22\nAppointment Date: 2024-12-05\nAppointment Time: 2:30 PM\nDuration: 45 minutes\n\nProvider: Dr. Anita Rao\nSpecialty: Dermatology\nClinic: Clearview Skin Clinic\nAddress: 450 Riverside Blvd, Chicago, IL 60601\nPhone: (312) 555-0177\n\nReason for Visit: Annual skin check\nConfirmation Number: CLR-2024-88231\n\nPlease arrive 15 minutes early and bring a valid photo ID and your insurance card.\n",
+    "gold": {
+      "patient_name": "Marcus Webb",
+      "appointment_date": "2024-12-05",
+      "appointment_time": "2:30 PM",
+      "provider_name": "Dr. Anita Rao",
+      "clinic_name": "Clearview Skin Clinic",
+      "reason_for_visit": "Annual skin check",
+      "confirmation_number": "CLR-2024-88231"
+    }
+  },
+  {
+    "id": "level1/flight_booking_05",
+    "level": 1,
+    "tags": [
+      "travel",
+      "booking",
+      "synthetic"
+    ],
+    "pydantic_class_name": "FlightBooking",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "FlightBooking",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "booking_reference",
+        "passenger_name",
+        "flight_number",
+        "origin_iata",
+        "destination_iata",
+        "departure_datetime",
+        "seat",
+        "total_charged_cad",
+        "status"
+      ],
+      "properties": {
+        "booking_reference": {
+          "type": "string"
+        },
+        "passenger_name": {
+          "type": "string"
+        },
+        "flight_number": {
+          "type": "string"
+        },
+        "origin_iata": {
+          "type": "string"
+        },
+        "destination_iata": {
+          "type": "string"
+        },
+        "departure_datetime": {
+          "type": "string"
+        },
+        "seat": {
+          "type": "string"
+        },
+        "total_charged_cad": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "BOOKING CONFIRMATION \u2014 NOVA AIRWAYS\n\nBooking Reference: NAW-G92KP\nPassenger: Elena Fernandez\n\nFlight: NW 847\nFrom: Amsterdam (AMS)\nTo: Toronto Pearson (YYZ)\nDeparture: 2025-01-20 at 10:40\nArrival: 2025-01-20 at 12:55 local time\n\nSeat: 22C (Economy)\nBaggage Allowance: 1 checked bag (23 kg)\nMeal: Vegetarian\n\nFare: CAD 589.00\nTaxes & Fees: CAD 94.30\nTotal Charged: CAD 683.30\n\nStatus: Confirmed\n",
+    "gold": {
+      "booking_reference": "NAW-G92KP",
+      "passenger_name": "Elena Fernandez",
+      "flight_number": "NW 847",
+      "origin_iata": "AMS",
+      "destination_iata": "YYZ",
+      "departure_datetime": "2025-01-20 at 10:40",
+      "seat": "22C",
+      "total_charged_cad": 683.3,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "id": "level1/event_ticket_06",
+    "level": 1,
+    "tags": [
+      "event",
+      "ticketing",
+      "synthetic"
+    ],
+    "pydantic_class_name": "EventTicket",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "EventTicket",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_name",
+        "venue",
+        "date",
+        "section",
+        "row",
+        "seat_number",
+        "ticket_type",
+        "price_usd",
+        "order_id"
+      ],
+      "properties": {
+        "event_name": {
+          "type": "string"
+        },
+        "venue": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "section": {
+          "type": "string"
+        },
+        "row": {
+          "type": "integer"
+        },
+        "seat_number": {
+          "type": "integer"
+        },
+        "ticket_type": {
+          "type": "string"
+        },
+        "price_usd": {
+          "type": "number"
+        },
+        "order_id": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "\u2605 TICKET \u2605\nNORTHSHORE JAZZ FESTIVAL\n\nEvent: Northshore Jazz Festival \u2014 Opening Night\nVenue: Riverside Amphitheatre\nDate: Saturday, July 12, 2025\nDoors Open: 6:00 PM | Show Starts: 7:30 PM\n\nSection: B | Row: 12 | Seat: 5\nTicket Type: General Admission \u2014 Premium\nPrice Paid: $85.00\n\nOrder ID: ORD-77281933\nBarcode: 4820193847264\n\nThis ticket is non-transferable.\n",
+    "gold": {
+      "event_name": "Northshore Jazz Festival \u2014 Opening Night",
+      "venue": "Riverside Amphitheatre",
+      "date": "Saturday, July 12, 2025",
+      "section": "B",
+      "row": 12,
+      "seat_number": 5,
+      "ticket_type": "General Admission \u2014 Premium",
+      "price_usd": 85.0,
+      "order_id": "ORD-77281933"
+    }
+  },
+  {
+    "id": "level1/parcel_tracking_07",
+    "level": 1,
+    "tags": [
+      "logistics",
+      "tracking",
+      "synthetic"
+    ],
+    "pydantic_class_name": "ParcelTracking",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ParcelTracking",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tracking_number",
+        "service",
+        "weight_kg",
+        "shipped_date",
+        "estimated_delivery",
+        "current_status",
+        "last_scan_location"
+      ],
+      "properties": {
+        "tracking_number": {
+          "type": "string"
+        },
+        "service": {
+          "type": "string"
+        },
+        "weight_kg": {
+          "type": "number"
+        },
+        "shipped_date": {
+          "type": "string"
+        },
+        "estimated_delivery": {
+          "type": "string"
+        },
+        "current_status": {
+          "type": "string"
+        },
+        "last_scan_location": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "PARCEL TRACKING \u2014 SWIFT COURIER SERVICES\n\nTracking Number: SCS-2024-499031-B\nSender: Oakfield Supply Co., 88 Commerce Way, Dallas TX 75201\nRecipient: Jordan Park, 14 Birch Lane, Seattle WA 98101\n\nService: Priority Ground\nWeight: 3.2 kg\nDimensions: 40 \u00d7 30 \u00d7 20 cm\nDeclared Value: $220.00\n\nShipped: 2024-11-10\nEstimated Delivery: 2024-11-13\nCurrent Status: In Transit\nLast Scan Location: Portland, OR Distribution Center\nLast Scan Time: 2024-11-12 03:41 AM\n",
+    "gold": {
+      "tracking_number": "SCS-2024-499031-B",
+      "service": "Priority Ground",
+      "weight_kg": 3.2,
+      "shipped_date": "2024-11-10",
+      "estimated_delivery": "2024-11-13",
+      "current_status": "In Transit",
+      "last_scan_location": "Portland, OR Distribution Center"
+    }
+  },
+  {
+    "id": "level1/rental_listing_08",
+    "level": 1,
+    "tags": [
+      "realestate",
+      "rental",
+      "synthetic"
+    ],
+    "pydantic_class_name": "RentalListing",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "RentalListing",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "address",
+        "bedrooms",
+        "bathrooms",
+        "size_sqft",
+        "monthly_rent_usd",
+        "security_deposit_usd",
+        "available_from",
+        "lease_term_months"
+      ],
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "bedrooms": {
+          "type": "integer"
+        },
+        "bathrooms": {
+          "type": "number"
+        },
+        "size_sqft": {
+          "type": "integer"
+        },
+        "monthly_rent_usd": {
+          "type": "number"
+        },
+        "security_deposit_usd": {
+          "type": "number"
+        },
+        "available_from": {
+          "type": "string"
+        },
+        "lease_term_months": {
+          "type": "integer"
+        }
+      }
+    },
+    "doc": "FOR RENT \u2014 APARTMENT\n\nAddress: 77 Elmwood Drive, Apt 3B, Austin, TX 78701\nLandlord: Green Pines Properties\nContact: rentals@greenpinesproperties.com | (512) 555-0340\n\nBedrooms: 2\nBathrooms: 1\nSize: 820 sq ft\nFloor: 3rd\n\nMonthly Rent: $1,650\nSecurity Deposit: $1,650\nPet Policy: Cats allowed (no dogs)\nParking: 1 covered space included\nAvailable From: 2025-02-01\nLease Term: 12 months\n\nUtilities included: Water, Trash\nUtilities not included: Electricity, Internet\n",
+    "gold": {
+      "address": "77 Elmwood Drive, Apt 3B, Austin, TX 78701",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "size_sqft": 820,
+      "monthly_rent_usd": 1650.0,
+      "security_deposit_usd": 1650.0,
+      "available_from": "2025-02-01",
+      "lease_term_months": 12
+    }
+  },
+  {
+    "id": "level1/weather_report_09",
+    "level": 1,
+    "tags": [
+      "weather",
+      "report",
+      "synthetic"
+    ],
+    "pydantic_class_name": "WeatherReport",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "WeatherReport",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "location",
+        "issued_datetime",
+        "high_f",
+        "low_f",
+        "conditions",
+        "wind_speed_mph",
+        "humidity_pct",
+        "precipitation_chance_pct"
+      ],
+      "properties": {
+        "location": {
+          "type": "string"
+        },
+        "issued_datetime": {
+          "type": "string"
+        },
+        "high_f": {
+          "type": "integer"
+        },
+        "low_f": {
+          "type": "integer"
+        },
+        "conditions": {
+          "type": "string"
+        },
+        "wind_speed_mph": {
+          "type": "integer"
+        },
+        "humidity_pct": {
+          "type": "integer"
+        },
+        "precipitation_chance_pct": {
+          "type": "integer"
+        }
+      }
+    },
+    "doc": "WEATHER REPORT \u2014 NATIONAL METEOROLOGY SERVICE\n\nLocation: Denver, CO\nIssued: 2024-11-15 06:00 MST\n\nTODAY:\nHigh: 52\u00b0F | Low: 28\u00b0F\nConditions: Partly cloudy with afternoon gusts\nWind: NW 18 mph, gusts to 32 mph\nHumidity: 35%\nPrecipitation Chance: 10%\nUV Index: 3 (Moderate)\nVisibility: 10 miles\n\nTONIGHT:\nLow: 24\u00b0F\nConditions: Clear, cold\n\nTOMORROW:\nHigh: 47\u00b0F | Low: 26\u00b0F\nConditions: Sunny\n\nAir Quality Index: 42 (Good)\nSunrise: 06:38 MST | Sunset: 16:52 MST\n",
+    "gold": {
+      "location": "Denver, CO",
+      "issued_datetime": "2024-11-15 06:00 MST",
+      "high_f": 52,
+      "low_f": 28,
+      "conditions": "Partly cloudy with afternoon gusts",
+      "wind_speed_mph": 18,
+      "humidity_pct": 35,
+      "precipitation_chance_pct": 10
+    }
+  },
+  {
+    "id": "level1/library_book_10",
+    "level": 1,
+    "tags": [
+      "library",
+      "catalogue",
+      "synthetic"
+    ],
+    "pydantic_class_name": "LibraryBook",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "LibraryBook",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "author",
+        "publisher",
+        "isbn13",
+        "publication_year",
+        "pages",
+        "language",
+        "is_available"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "isbn13": {
+          "type": "string"
+        },
+        "publication_year": {
+          "type": "integer"
+        },
+        "pages": {
+          "type": "integer"
+        },
+        "language": {
+          "type": "string"
+        },
+        "is_available": {
+          "type": "boolean"
+        }
+      }
+    },
+    "doc": "LIBRARY CATALOGUE ENTRY\n\nTitle: The Hidden Architecture of Systems\nAuthor: Dr. Priya Venkataraman\nPublisher: MIT Press\nISBN-13: 978-0-262-04821-3\nPublication Year: 2023\nEdition: 1st\nPages: 412\n\nSubject: Systems thinking, complexity, emergence\nCall Number: Q295.V45 2023\nDewey Decimal: 003.7\nLanguage: English\nFormat: Hardcover\nStatus: Available\nLocation: Science Wing, Shelf 4-C\nChecked Out: No\n",
+    "gold": {
+      "title": "The Hidden Architecture of Systems",
+      "author": "Dr. Priya Venkataraman",
+      "publisher": "MIT Press",
+      "isbn13": "978-0-262-04821-3",
+      "publication_year": 2023,
+      "pages": 412,
+      "language": "English",
+      "is_available": true
+    }
+  },
+  {
+    "id": "level2/invoice_01",
+    "level": 2,
+    "tags": [
+      "financial",
+      "invoice",
+      "line_items",
+      "synthetic"
+    ],
+    "pydantic_class_name": "Invoice",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Invoice",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "invoice_number",
+        "issue_date",
+        "due_date",
+        "seller_name",
+        "buyer_name",
+        "line_items",
+        "subtotal_usd",
+        "discount_usd",
+        "tax_usd",
+        "total_usd"
+      ],
+      "properties": {
+        "invoice_number": {
+          "type": "string"
+        },
+        "issue_date": {
+          "type": "string"
+        },
+        "due_date": {
+          "type": "string"
+        },
+        "seller_name": {
+          "type": "string"
+        },
+        "buyer_name": {
+          "type": "string"
+        },
+        "line_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "description",
+              "quantity",
+              "unit_price_usd",
+              "amount_usd"
+            ],
+            "properties": {
+              "description": {
+                "type": "string"
+              },
+              "quantity": {
+                "type": "number"
+              },
+              "unit_price_usd": {
+                "type": "number"
+              },
+              "amount_usd": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "subtotal_usd": {
+          "type": "number"
+        },
+        "discount_usd": {
+          "type": "number"
+        },
+        "tax_usd": {
+          "type": "number"
+        },
+        "total_usd": {
+          "type": "number"
+        }
+      }
+    },
+    "doc": "INVOICE\n\nInvoice Number: INV-2024-0831\nIssue Date: 2024-10-28\nDue Date: 2024-11-27\n\nFROM:\nPixel & Craft Studio\n18 Harbor Lane, San Francisco, CA 94107\nhello@pixelcraft.studio\nVAT ID: US-CA-7829103\n\nTO:\nBrightmore Digital Agency\nAttn: Thomas Eriksson\n200 Mission Street, Suite 900, San Francisco, CA 94105\nbilling@brightmore.com\n\nSERVICES RENDERED:\n\n# | Description                        | Qty | Unit Price | Amount\n1   Brand Identity Package               1     $2,800.00   $2,800.00\n2   Website Mockups (5 screens)          1     $1,500.00   $1,500.00\n3   Motion Graphics \u2014 Logo Animation     2     $450.00     $900.00\n\nSUBTOTAL:                                                  $5,200.00\nDISCOUNT (10%):                                             -$520.00\nTAX (8.625%):                                               $400.99\nTOTAL DUE:                                                 $5,080.99\n\nPayment Terms: Net 30\nBank: Pacific West Bank | Account: 8812044 | Routing: 121140399\nReference: PXC-BMD-Q4-2024\n",
+    "gold": {
+      "invoice_number": "INV-2024-0831",
+      "issue_date": "2024-10-28",
+      "due_date": "2024-11-27",
+      "seller_name": "Pixel & Craft Studio",
+      "buyer_name": "Brightmore Digital Agency",
+      "line_items": [
+        {
+          "description": "Brand Identity Package",
+          "quantity": 1,
+          "unit_price_usd": 2800.0,
+          "amount_usd": 2800.0
+        },
+        {
+          "description": "Website Mockups (5 screens)",
+          "quantity": 1,
+          "unit_price_usd": 1500.0,
+          "amount_usd": 1500.0
+        },
+        {
+          "description": "Motion Graphics \u2014 Logo Animation",
+          "quantity": 2,
+          "unit_price_usd": 450.0,
+          "amount_usd": 900.0
+        }
+      ],
+      "subtotal_usd": 5200.0,
+      "discount_usd": 520.0,
+      "tax_usd": 400.99,
+      "total_usd": 5080.99
+    }
+  },
+  {
+    "id": "level2/job_posting_02",
+    "level": 2,
+    "tags": [
+      "hr",
+      "recruitment",
+      "nested",
+      "synthetic"
+    ],
+    "pydantic_class_name": "JobPosting",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "JobPosting",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "job_id",
+        "title",
+        "company",
+        "location",
+        "employment_type",
+        "department",
+        "salary",
+        "application_deadline"
+      ],
+      "properties": {
+        "job_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "employment_type": {
+          "type": "string"
+        },
+        "department": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min_usd",
+            "max_usd",
+            "period"
+          ],
+          "properties": {
+            "min_usd": {
+              "type": "integer"
+            },
+            "max_usd": {
+              "type": "integer"
+            },
+            "period": {
+              "type": "string"
+            }
+          }
+        },
+        "application_deadline": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "JOB POSTING\n\nTitle: Senior Backend Engineer\nCompany: Verdant Systems\nLocation: Remote (US-based) \u2014 optional office in Denver, CO\nEmployment Type: Full-time\nDepartment: Platform Engineering\nReports To: VP of Engineering\n\nABOUT THE ROLE:\nVerdant Systems is hiring a Senior Backend Engineer to own the design and delivery of\nhigh-throughput data pipeline services. You will work closely with product, ML, and\ninfrastructure teams to ship reliable, observable systems.\n\nRESPONSIBILITIES:\n- Design and build distributed microservices in Go and Python\n- Own SLOs for critical data processing pipelines\n- Lead technical design reviews and mentor junior engineers\n- Drive incident response and post-mortem processes\n\nREQUIREMENTS:\n- 5+ years of backend engineering experience\n- Strong proficiency in Go or Python (both preferred)\n- Experience with Kafka, PostgreSQL, and cloud infrastructure (AWS or GCP)\n- Proven record of designing systems that handle >100k req/s\n\nNICE TO HAVE:\n- Experience with Kubernetes and Helm\n- Familiarity with eBPF or observability tooling\n- Open-source contributions\n\nCOMPENSATION:\nBase Salary: $170,000 \u2013 $210,000 USD/year\nEquity: 0.05% \u2013 0.15% (4-year vest, 1-year cliff)\nBenefits: Full medical/dental/vision, 401k match (4%), $3,000 home office stipend\n\nAPPLICATION DEADLINE: 2025-01-15\nJob ID: VRD-ENG-1094\nApply at: careers.verdantsystems.com/jobs/VRD-ENG-1094\n",
+    "gold": {
+      "job_id": "VRD-ENG-1094",
+      "title": "Senior Backend Engineer",
+      "company": "Verdant Systems",
+      "location": "Remote (US-based) \u2014 optional office in Denver, CO",
+      "employment_type": "Full-time",
+      "department": "Platform Engineering",
+      "salary": {
+        "min_usd": 170000,
+        "max_usd": 210000,
+        "period": "year"
+      },
+      "application_deadline": "2025-01-15"
+    }
+  },
+  {
+    "id": "level2/hotel_booking_03",
+    "level": 2,
+    "tags": [
+      "travel",
+      "booking",
+      "nested",
+      "synthetic"
+    ],
+    "pydantic_class_name": "HotelBooking",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "HotelBooking",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "confirmation_number",
+        "hotel_name",
+        "check_in",
+        "check_out",
+        "nights",
+        "guest",
+        "room",
+        "total_usd"
+      ],
+      "properties": {
+        "confirmation_number": {
+          "type": "string"
+        },
+        "hotel_name": {
+          "type": "string"
+        },
+        "check_in": {
+          "type": "string"
+        },
+        "check_out": {
+          "type": "string"
+        },
+        "nights": {
+          "type": "integer"
+        },
+        "guest": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "email"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            }
+          }
+        },
+        "room": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "bed_type",
+            "has_balcony",
+            "floor"
+          ],
+          "properties": {
+            "type": {
+              "type": "string"
+            },
+            "bed_type": {
+              "type": "string"
+            },
+            "has_balcony": {
+              "type": "boolean"
+            },
+            "floor": {
+              "type": "integer"
+            }
+          }
+        },
+        "total_usd": {
+          "type": "number"
+        }
+      }
+    },
+    "doc": "HOTEL BOOKING CONFIRMATION\n\nConfirmation Number: HBK-9920441\nHotel: The Grand Meridian Hotel\nAddress: 100 Ocean Boulevard, Miami Beach, FL 33139\nCheck-in: 2025-03-07 (after 3:00 PM)\nCheck-out: 2025-03-10 (before 11:00 AM)\nNights: 3\n\nGUEST DETAILS:\nName: Olivia Nakamura\nEmail: o.nakamura@gmail.com\nPhone: +1 (415) 555-0281\n\nROOM DETAILS:\nRoom Type: Deluxe Ocean View King\nRoom Number: 812\nFloor: 8\nBed Type: King\nNon-smoking: Yes\nBalcony: Yes\nMax Occupancy: 2\n\nPRICING:\nRate per Night: $289.00\nRoom Total (3 nights): $867.00\nResort Fee: $45.00/night \u00d7 3 = $135.00\nTaxes (12%): $120.24\nTOTAL: $1,122.24\n\nPayment: Mastercard ending 6693 (authorized)\nCancellation Policy: Free cancellation until 2025-03-04 23:59 EST\n",
+    "gold": {
+      "confirmation_number": "HBK-9920441",
+      "hotel_name": "The Grand Meridian Hotel",
+      "check_in": "2025-03-07",
+      "check_out": "2025-03-10",
+      "nights": 3,
+      "guest": {
+        "name": "Olivia Nakamura",
+        "email": "o.nakamura@gmail.com"
+      },
+      "room": {
+        "type": "Deluxe Ocean View King",
+        "bed_type": "King",
+        "has_balcony": true,
+        "floor": 8
+      },
+      "total_usd": 1122.24
+    }
+  },
+  {
+    "id": "level2/paper_abstract_04",
+    "level": 2,
+    "tags": [
+      "academic",
+      "research",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "PaperAbstract",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PaperAbstract",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "authors",
+        "venue",
+        "submission_id",
+        "accepted_date",
+        "code_url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "affiliation",
+              "email"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "affiliation": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "venue": {
+          "type": "string"
+        },
+        "submission_id": {
+          "type": "string"
+        },
+        "accepted_date": {
+          "type": "string"
+        },
+        "code_url": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "Title: Efficient Sparse Attention for Long-Context Transformers via Adaptive Token Clustering\n\nAuthors:\n  - Yasmin Al-Rashid (MIT CSAIL, y.alrashid@csail.mit.edu)\n  - Tobias Gr\u00fcnewald (ETH Z\u00fcrich, tobias.gruenewald@inf.ethz.ch)\n  - Mei-Ling Cho (University of Tokyo, m.cho@is.s.u-tokyo.ac.jp)\n\nVenue: NeurIPS 2024\nSubmission ID: neurips2024-15883\nReceived: 2024-05-30 | Accepted: 2024-09-12\n\nAbstract:\nTransformer models suffer quadratic attention complexity, limiting effective context\nlength. We introduce AdaptClust, a method that dynamically clusters tokens into groups\nbased on semantic similarity and applies sparse attention only across cluster centroids\nin the early layers. On the LongBench benchmark, AdaptClust achieves 94.2% of full-\nattention accuracy while reducing FLOPs by 61% and peak GPU memory by 47% at a context\nlength of 32,768 tokens. We release code and pre-trained checkpoints at github.com/\nadaptclust. Our approach is compatible with any pre-trained transformer and adds fewer\nthan 200 lines of code.\n\nKeywords: attention, transformers, sparse attention, efficient inference, long context\nCode: https://github.com/ml-research/adaptclust\n",
+    "gold": {
+      "title": "Efficient Sparse Attention for Long-Context Transformers via Adaptive Token Clustering",
+      "authors": [
+        {
+          "name": "Yasmin Al-Rashid",
+          "affiliation": "MIT CSAIL",
+          "email": "y.alrashid@csail.mit.edu"
+        },
+        {
+          "name": "Tobias Gr\u00fcnewald",
+          "affiliation": "ETH Z\u00fcrich",
+          "email": "tobias.gruenewald@inf.ethz.ch"
+        },
+        {
+          "name": "Mei-Ling Cho",
+          "affiliation": "University of Tokyo",
+          "email": "m.cho@is.s.u-tokyo.ac.jp"
+        }
+      ],
+      "venue": "NeurIPS 2024",
+      "submission_id": "neurips2024-15883",
+      "accepted_date": "2024-09-12",
+      "code_url": "https://github.com/ml-research/adaptclust"
+    }
+  },
+  {
+    "id": "level2/software_release_05",
+    "level": 2,
+    "tags": [
+      "software",
+      "changelog",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "SoftwareRelease",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "SoftwareRelease",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "package",
+        "version",
+        "release_date",
+        "license",
+        "repository",
+        "breaking_changes",
+        "fixes",
+        "additions"
+      ],
+      "properties": {
+        "package": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "release_date": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "breaking_changes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fixes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "additions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "RELEASE NOTES\n\nPackage: velox-db\nVersion: 3.7.2\nRelease Date: 2024-10-15\nLicense: Apache-2.0\nRepository: https://github.com/velox-org/velox-db\n\nCHANGELOG:\n\n[FIXED]\n- Corrected off-by-one error in range scan iterator causing last key to be omitted\n- Fixed memory leak in WAL replay on crash recovery path\n- Resolved race condition in compaction scheduler under high write load\n\n[CHANGED]\n- Increased default bloom filter false-positive rate from 1% to 0.5% for improved read performance\n- WAL sync interval now configurable via `wal_sync_ms` (default: 100ms)\n\n[ADDED]\n- New `VACUUM ANALYZE` command for statistics collection without full compaction\n- Read-replica support via streaming replication protocol (beta)\n\nCOMPATIBILITY:\nRequires Go 1.22 or later.\nBreaking change: removed deprecated `DB.BatchWrite()` API; use `DB.WriteBatch()` instead.\n\nMaintainers: core-team@velox-org.com\nMinimum supported OS: Linux 5.4+, macOS 13+\n",
+    "gold": {
+      "package": "velox-db",
+      "version": "3.7.2",
+      "release_date": "2024-10-15",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/velox-org/velox-db",
+      "breaking_changes": [
+        "removed deprecated `DB.BatchWrite()` API; use `DB.WriteBatch()` instead"
+      ],
+      "fixes": [
+        "Corrected off-by-one error in range scan iterator causing last key to be omitted",
+        "Fixed memory leak in WAL replay on crash recovery path",
+        "Resolved race condition in compaction scheduler under high write load"
+      ],
+      "additions": [
+        "New `VACUUM ANALYZE` command for statistics collection without full compaction",
+        "Read-replica support via streaming replication protocol (beta)"
+      ]
+    }
+  },
+  {
+    "id": "level2/podcast_episode_06",
+    "level": 2,
+    "tags": [
+      "media",
+      "podcast",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "PodcastEpisode",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PodcastEpisode",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "episode_number",
+        "title",
+        "published_date",
+        "duration_minutes",
+        "host",
+        "guests",
+        "sponsors"
+      ],
+      "properties": {
+        "episode_number": {
+          "type": "integer"
+        },
+        "title": {
+          "type": "string"
+        },
+        "published_date": {
+          "type": "string"
+        },
+        "duration_minutes": {
+          "type": "integer"
+        },
+        "host": {
+          "type": "string"
+        },
+        "guests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "affiliation"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "affiliation": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "sponsors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "FUTURE STACK PODCAST\n\nEpisode: 214\nTitle: \"The Quiet Revolution in Database Internals\"\nPublished: 2024-11-06\nDuration: 1 hour 18 minutes\nSeason: 9\n\nHost: Priya Mehta\n\nGuests:\n  1. Jamie Holloway \u2014 Staff Engineer at NeonDB (jamie@neondb.com)\n  2. Dr. Carlos Ib\u00e1\u00f1ez \u2014 Database researcher, Stanford Systems Lab\n\nSponsors:\n  - Render (render.com) \u2014 deploy in seconds\n  - Depot (depot.dev) \u2014 faster Docker builds\n\nShow Notes:\nJamie and Carlos walk through how modern cloud databases have decoupled storage from\ncompute to allow near-instant branching, snapshotting, and serverless cold-start.\nTopics include the Bw-tree, LSM tuning, disaggregated storage, and DuckDB's columnar\nexecution model.\n\nRSS Feed: https://futurestackpod.com/rss\nApple Podcasts: https://podcasts.apple.com/us/podcast/future-stack/id1082938821\n",
+    "gold": {
+      "episode_number": 214,
+      "title": "The Quiet Revolution in Database Internals",
+      "published_date": "2024-11-06",
+      "duration_minutes": 78,
+      "host": "Priya Mehta",
+      "guests": [
+        {
+          "name": "Jamie Holloway",
+          "affiliation": "NeonDB"
+        },
+        {
+          "name": "Dr. Carlos Ib\u00e1\u00f1ez",
+          "affiliation": "Stanford Systems Lab"
+        }
+      ],
+      "sponsors": [
+        "Render",
+        "Depot"
+      ]
+    }
+  },
+  {
+    "id": "level2/property_listing_07",
+    "level": 2,
+    "tags": [
+      "realestate",
+      "nested",
+      "synthetic"
+    ],
+    "pydantic_class_name": "PropertyListing",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PropertyListing",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mls_number",
+        "price_usd",
+        "address",
+        "property_details",
+        "listing_agent"
+      ],
+      "properties": {
+        "mls_number": {
+          "type": "string"
+        },
+        "price_usd": {
+          "type": "integer"
+        },
+        "address": {
+          "type": "string"
+        },
+        "property_details": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "year_built",
+            "bedrooms",
+            "bathrooms_total",
+            "living_area_sqft",
+            "lot_size_acres"
+          ],
+          "properties": {
+            "year_built": {
+              "type": "integer"
+            },
+            "bedrooms": {
+              "type": "integer"
+            },
+            "bathrooms_total": {
+              "type": "number"
+            },
+            "living_area_sqft": {
+              "type": "integer"
+            },
+            "lot_size_acres": {
+              "type": "number"
+            }
+          }
+        },
+        "listing_agent": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "agency",
+            "email"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "agency": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "doc": "PROPERTY LISTING\n\nMLS #: MLS-2024-774902\nStatus: Active\nType: Single Family Home\nAddress: 312 Cedarwood Court, Boulder, CO 80302\n\nPrice: $895,000\nHOA Fees: $0/month\nProperty Tax (annual): $6,840\nDays on Market: 22\n\nPROPERTY DETAILS:\nYear Built: 2008\nBedrooms: 4\nBathrooms: 3 (2 full, 1 half)\nGarage: 2-car attached\nLot Size: 0.28 acres\nLiving Area: 2,640 sq ft\nBasement: Yes (finished, 820 sq ft)\n\nFEATURES:\n- Open-concept kitchen with quartz countertops\n- Primary suite with spa bathroom and walk-in closet\n- Solar panels (owned, 8.4 kW system)\n- Radiant floor heating throughout main level\n- 3-zone HVAC\n\nSCHOOLS:\nElementary: Mapleton Elementary (0.4 mi)\nMiddle: Centennial Middle School (1.2 mi)\nHigh: Boulder High School (2.1 mi)\n\nListing Agent: Diane Kowalski\nAgency: Summit Realty Group\nContact: diane.kowalski@summitrealty.com | (720) 555-0148\n",
+    "gold": {
+      "mls_number": "MLS-2024-774902",
+      "price_usd": 895000,
+      "address": "312 Cedarwood Court, Boulder, CO 80302",
+      "property_details": {
+        "year_built": 2008,
+        "bedrooms": 4,
+        "bathrooms_total": 3,
+        "living_area_sqft": 2640,
+        "lot_size_acres": 0.28
+      },
+      "listing_agent": {
+        "name": "Diane Kowalski",
+        "agency": "Summit Realty Group",
+        "email": "diane.kowalski@summitrealty.com"
+      }
+    }
+  },
+  {
+    "id": "level2/warranty_08",
+    "level": 2,
+    "tags": [
+      "legal",
+      "warranty",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "WarrantyCertificate",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "WarrantyCertificate",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "warranty_id",
+        "manufacturer",
+        "product_name",
+        "serial_number",
+        "purchase_date",
+        "expiry_date",
+        "customer_name",
+        "covered_items",
+        "excluded_items"
+      ],
+      "properties": {
+        "warranty_id": {
+          "type": "string"
+        },
+        "manufacturer": {
+          "type": "string"
+        },
+        "product_name": {
+          "type": "string"
+        },
+        "serial_number": {
+          "type": "string"
+        },
+        "purchase_date": {
+          "type": "string"
+        },
+        "expiry_date": {
+          "type": "string"
+        },
+        "customer_name": {
+          "type": "string"
+        },
+        "covered_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "LIMITED WARRANTY CERTIFICATE\n\nManufacturer: Torque Precision Appliances Inc.\nProduct: TPA-9000 Pro Espresso Machine\nSerial Number: TPA9K-2024-CH48821\nPurchase Date: 2024-09-03\nRetailer: Kitchen & Co., 550 Fifth Avenue, New York, NY 10036\nCustomer: Roberto Accardi\n\nWARRANTY TERMS:\nCoverage Period: 2 years from purchase date\nExpiry Date: 2026-09-03\n\nWhat is covered:\n- Manufacturing defects in materials and workmanship\n- Electrical components (motor, heating element, pump)\n- Steam wand and portafilter assembly\n\nWhat is NOT covered:\n- Normal wear and tear\n- Damage caused by improper use, accidents, or unauthorized repairs\n- Cosmetic damage (scratches, dents)\n- Consumable parts (filters, seals, gaskets)\n\nService Center: Torque Precision Service, 1-800-555-0291, service@torqueprecision.com\n\nTo activate warranty: register at torqueprecision.com/warranty within 30 days of purchase.\nWarranty ID: WRN-TPA-78821-2024\n",
+    "gold": {
+      "warranty_id": "WRN-TPA-78821-2024",
+      "manufacturer": "Torque Precision Appliances Inc.",
+      "product_name": "TPA-9000 Pro Espresso Machine",
+      "serial_number": "TPA9K-2024-CH48821",
+      "purchase_date": "2024-09-03",
+      "expiry_date": "2026-09-03",
+      "customer_name": "Roberto Accardi",
+      "covered_items": [
+        "Manufacturing defects in materials and workmanship",
+        "Electrical components (motor, heating element, pump)",
+        "Steam wand and portafilter assembly"
+      ],
+      "excluded_items": [
+        "Normal wear and tear",
+        "Damage caused by improper use, accidents, or unauthorized repairs",
+        "Cosmetic damage (scratches, dents)",
+        "Consumable parts (filters, seals, gaskets)"
+      ]
+    }
+  },
+  {
+    "id": "level2/restaurant_order_09",
+    "level": 2,
+    "tags": [
+      "hospitality",
+      "order",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "RestaurantOrder",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "RestaurantOrder",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_number",
+        "date",
+        "table_number",
+        "covers",
+        "items",
+        "subtotal_usd",
+        "service_charge_usd",
+        "tax_usd",
+        "total_usd"
+      ],
+      "properties": {
+        "order_number": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "table_number": {
+          "type": "integer"
+        },
+        "covers": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "quantity",
+              "amount_usd"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "quantity": {
+                "type": "integer"
+              },
+              "amount_usd": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "subtotal_usd": {
+          "type": "number"
+        },
+        "service_charge_usd": {
+          "type": "number"
+        },
+        "tax_usd": {
+          "type": "number"
+        },
+        "total_usd": {
+          "type": "number"
+        }
+      }
+    },
+    "doc": "ORDER RECEIPT \u2014 SAKURA GARDEN RESTAURANT\n\nOrder #: SGR-20241107-0441\nDate: 2024-11-07 19:48\nTable: 9\nServer: Hana K.\nCovers: 3\n\nITEMS ORDERED:\n\n1x  Miso Soup                                   $4.50\n2x  Edamame                                     $9.00  ($4.50 each)\n1x  Salmon Sashimi (8 pcs)                     $22.00\n1x  Spicy Tuna Roll (8 pcs)                    $16.50\n    + Extra wasabi                              $0.50\n1x  Chicken Teriyaki Bento                     $19.75\n    + Swap rice for salad                       $1.00\n1x  Green Tea (pot)                             $6.00\n1x  Sake (house, 180ml)                        $11.00\n\n---------------------------------\nSubtotal:                                      $90.25\nService Charge (18%):                          $16.25\nTax (8.875%):                                   $9.49\n---------------------------------\nTOTAL:                                        $115.99\n\nPayment: Visa ending 2241\nTip included in service charge.\n",
+    "gold": {
+      "order_number": "SGR-20241107-0441",
+      "date": "2024-11-07 19:48",
+      "table_number": 9,
+      "covers": 3,
+      "items": [
+        {
+          "name": "Miso Soup",
+          "quantity": 1,
+          "amount_usd": 4.5
+        },
+        {
+          "name": "Edamame",
+          "quantity": 2,
+          "amount_usd": 9.0
+        },
+        {
+          "name": "Salmon Sashimi (8 pcs)",
+          "quantity": 1,
+          "amount_usd": 22.0
+        },
+        {
+          "name": "Spicy Tuna Roll (8 pcs)",
+          "quantity": 1,
+          "amount_usd": 16.5
+        },
+        {
+          "name": "Extra wasabi",
+          "quantity": 1,
+          "amount_usd": 0.5
+        },
+        {
+          "name": "Chicken Teriyaki Bento",
+          "quantity": 1,
+          "amount_usd": 19.75
+        },
+        {
+          "name": "Swap rice for salad",
+          "quantity": 1,
+          "amount_usd": 1.0
+        },
+        {
+          "name": "Green Tea (pot)",
+          "quantity": 1,
+          "amount_usd": 6.0
+        },
+        {
+          "name": "Sake (house, 180ml)",
+          "quantity": 1,
+          "amount_usd": 11.0
+        }
+      ],
+      "subtotal_usd": 90.25,
+      "service_charge_usd": 16.25,
+      "tax_usd": 9.49,
+      "total_usd": 115.99
+    }
+  },
+  {
+    "id": "level2/conference_schedule_10",
+    "level": 2,
+    "tags": [
+      "events",
+      "conference",
+      "nested",
+      "synthetic"
+    ],
+    "pydantic_class_name": "ConferenceSession",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ConferenceSession",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "session_id",
+        "title",
+        "track",
+        "date",
+        "start_time",
+        "end_time",
+        "duration_minutes",
+        "speaker",
+        "registration_required",
+        "has_live_stream"
+      ],
+      "properties": {
+        "session_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "track": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "start_time": {
+          "type": "string"
+        },
+        "end_time": {
+          "type": "string"
+        },
+        "duration_minutes": {
+          "type": "integer"
+        },
+        "speaker": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "title",
+            "company"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "company": {
+              "type": "string"
+            }
+          }
+        },
+        "registration_required": {
+          "type": "boolean"
+        },
+        "has_live_stream": {
+          "type": "boolean"
+        }
+      }
+    },
+    "doc": "DATAWIRE SUMMIT 2025\nTECHNICAL SESSIONS \u2014 DAY 1\n\nSession ID: DWS25-T04\nTitle: Rethinking Data Contracts in Modern Microservices\nTrack: Data Engineering\nRoom: Hall B \u2014 Cascade\nDate: 2025-04-08\nStart Time: 10:30 AM\nEnd Time: 11:15 AM\nDuration: 45 minutes\nFormat: Talk + Q&A\n\nSPEAKER:\nName: Fumiko Asada\nTitle: Principal Data Architect\nCompany: Streamline Analytics\nBio: Fumiko has 12 years of experience building large-scale data platforms at fintech\nand e-commerce companies. She is a core contributor to the Apache Avro project.\n\nABSTRACT:\nData contracts \u2014 formal agreements about data shape and semantics between producer\nand consumer services \u2014 have become a critical engineering primitive as data mesh\nadoption accelerates. This talk surveys current contract specification formats (Avro,\nProtobuf, JSON Schema, dbt contracts), tooling ecosystems, and an opinionated\nmigration path for teams moving from implicit to explicit contracts.\n\nAUDIENCE LEVEL: Intermediate\nMAX CAPACITY: 250\nREGISTRATION REQUIRED: No\nLIVE STREAM: Yes (https://datawire.io/live/T04)\n",
+    "gold": {
+      "session_id": "DWS25-T04",
+      "title": "Rethinking Data Contracts in Modern Microservices",
+      "track": "Data Engineering",
+      "date": "2025-04-08",
+      "start_time": "10:30 AM",
+      "end_time": "11:15 AM",
+      "duration_minutes": 45,
+      "speaker": {
+        "name": "Fumiko Asada",
+        "title": "Principal Data Architect",
+        "company": "Streamline Analytics"
+      },
+      "registration_required": false,
+      "has_live_stream": true
+    }
+  },
+  {
+    "id": "level3/employment_contract_01",
+    "level": 3,
+    "tags": [
+      "legal",
+      "hr",
+      "contract",
+      "synthetic"
+    ],
+    "pydantic_class_name": "EmploymentContract",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "EmploymentContract",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "employer",
+        "employee",
+        "position",
+        "start_date",
+        "compensation",
+        "equity",
+        "benefits",
+        "termination_notice_days",
+        "governing_law"
+      ],
+      "properties": {
+        "employer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "address"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            }
+          }
+        },
+        "employee": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "address"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            }
+          }
+        },
+        "position": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "title",
+            "reports_to",
+            "team_size"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "reports_to": {
+              "type": "string"
+            },
+            "team_size": {
+              "type": "integer"
+            }
+          }
+        },
+        "start_date": {
+          "type": "string"
+        },
+        "compensation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "base_salary_usd",
+            "bonus_target_pct",
+            "signing_bonus_usd"
+          ],
+          "properties": {
+            "base_salary_usd": {
+              "type": "integer"
+            },
+            "bonus_target_pct": {
+              "type": "integer"
+            },
+            "signing_bonus_usd": {
+              "type": "integer"
+            }
+          }
+        },
+        "equity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "carried_interest_pct",
+            "vesting_years",
+            "cliff_years"
+          ],
+          "properties": {
+            "carried_interest_pct": {
+              "type": "number"
+            },
+            "vesting_years": {
+              "type": "integer"
+            },
+            "cliff_years": {
+              "type": "integer"
+            }
+          }
+        },
+        "benefits": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "vacation_days",
+            "401k_match_pct",
+            "professional_dev_usd"
+          ],
+          "properties": {
+            "vacation_days": {
+              "type": "integer"
+            },
+            "401k_match_pct": {
+              "type": "integer"
+            },
+            "professional_dev_usd": {
+              "type": "integer"
+            }
+          }
+        },
+        "termination_notice_days": {
+          "type": "integer"
+        },
+        "governing_law": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "EMPLOYMENT AGREEMENT\n\nThis Employment Agreement (\"Agreement\") is entered into as of March 1, 2025, between:\n\nEmployer:  Irongate Capital Partners LP\n           Address: 280 Park Avenue, New York, NY 10017\n           EIN: 13-4921038\n\nEmployee:  Naomi Osei-Bonsu\n           Address: 45 West 72nd Street, Apt 8D, New York, NY 10023\n           SSN: [REDACTED]\n\n1. POSITION AND DUTIES\nEmployee is hired as Head of Quantitative Research, reporting to the Chief Investment\nOfficer. Employee will design and oversee quantitative trading strategies, manage a\nteam of 6 researchers, and present portfolio analysis to the Investment Committee\non a quarterly basis.\n\n2. TERM\nThe employment begins on March 1, 2025. The position is at-will; either party may\nterminate with 30 days' written notice, except in cases of gross misconduct.\n\n3. COMPENSATION\nBase Salary: USD $340,000 per year, paid semi-monthly.\nPerformance Bonus: Target of 50% of base salary (0%\u2013150% based on fund performance\nand individual KPIs), payable annually in February.\nSigning Bonus: USD $75,000 paid within 30 days of start date, subject to 12-month\nclawback if Employee resigns voluntarily.\n\n4. EQUITY\nEmployee will receive 0.25% carried interest in Fund IV, subject to a 4-year vesting\nschedule (25% cliff after Year 1, monthly thereafter). Acceleration clause: 100%\nacceleration upon a qualifying Change of Control event.\n\n5. BENEFITS\n- Health Insurance: Employer-sponsored Cigna PPO plan; Employee premium: $0 for\n  individual coverage, $280/month for family coverage.\n- 401(k): Employer matches 100% of contributions up to 5% of salary.\n- Vacation: 20 days per year, non-accruing.\n- Professional Development: Up to $5,000 per year for conferences and training.\n\n6. CONFIDENTIALITY AND NON-COMPETE\nEmployee agrees to keep all proprietary trading strategies, client lists, and fund\nperformance data strictly confidential for the duration of employment and for 3 years\nafter termination. Non-compete restriction applies within the US hedge fund industry\nfor 12 months post-termination.\n\n7. GOVERNING LAW\nThis Agreement is governed by the laws of the State of New York.\n\n8. SIGNATURES\nEmployer Representative: James Harrington, Managing Partner\nEmployee: Naomi Osei-Bonsu\nDate: February 14, 2025\n",
+    "gold": {
+      "employer": {
+        "name": "Irongate Capital Partners LP",
+        "address": "280 Park Avenue, New York, NY 10017"
+      },
+      "employee": {
+        "name": "Naomi Osei-Bonsu",
+        "address": "45 West 72nd Street, Apt 8D, New York, NY 10023"
+      },
+      "position": {
+        "title": "Head of Quantitative Research",
+        "reports_to": "Chief Investment Officer",
+        "team_size": 6
+      },
+      "start_date": "2025-03-01",
+      "compensation": {
+        "base_salary_usd": 340000,
+        "bonus_target_pct": 50,
+        "signing_bonus_usd": 75000
+      },
+      "equity": {
+        "carried_interest_pct": 0.25,
+        "vesting_years": 4,
+        "cliff_years": 1
+      },
+      "benefits": {
+        "vacation_days": 20,
+        "401k_match_pct": 5,
+        "professional_dev_usd": 5000
+      },
+      "termination_notice_days": 30,
+      "governing_law": "New York"
+    }
+  },
+  {
+    "id": "level3/grant_application_02",
+    "level": 3,
+    "tags": [
+      "academic",
+      "funding",
+      "grant",
+      "synthetic"
+    ],
+    "pydantic_class_name": "GrantApplication",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "GrantApplication",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "application_id",
+        "program",
+        "project_title",
+        "submission_date",
+        "period_months",
+        "principal_investigator",
+        "co_investigators",
+        "budget",
+        "keywords"
+      ],
+      "properties": {
+        "application_id": {
+          "type": "string"
+        },
+        "program": {
+          "type": "string"
+        },
+        "project_title": {
+          "type": "string"
+        },
+        "submission_date": {
+          "type": "string"
+        },
+        "period_months": {
+          "type": "integer"
+        },
+        "principal_investigator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "title",
+            "institution",
+            "email",
+            "orcid"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "institution": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            },
+            "orcid": {
+              "type": "string"
+            }
+          }
+        },
+        "co_investigators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "department"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "department": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "total_requested_usd",
+            "cost_sharing_usd"
+          ],
+          "properties": {
+            "total_requested_usd": {
+              "type": "integer"
+            },
+            "cost_sharing_usd": {
+              "type": "integer"
+            }
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "NATIONAL SCIENCE FOUNDATION \u2014 RESEARCH GRANT APPLICATION\n\nAPPLICATION ID: NSF-2025-CBET-04817\nPROGRAM: Chemical, Bioengineering, Environmental, and Transport Systems (CBET)\nSOLICITATION: NSF 25-556\n\nPROJECT TITLE: Microfluidic Platform for Point-of-Care Detection of Sepsis Biomarkers\nSUBMISSION DATE: 2025-02-28\nREQUESTED PERIOD: 36 months (July 1, 2025 \u2013 June 30, 2028)\n\nPRINCIPAL INVESTIGATOR:\n  Name: Prof. Li Wei Tan\n  Title: Associate Professor of Biomedical Engineering\n  Institution: University of Michigan\n  Department: Department of Biomedical Engineering\n  Email: lwtan@umich.edu\n  ORCID: 0000-0002-8812-3741\n\nCO-INVESTIGATORS:\n  1. Dr. Samuel Adeyemi \u2014 Dept. of Microbiology, University of Michigan\n  2. Dr. Priya Nair \u2014 Dept. of Emergency Medicine, Michigan Medicine\n\nBUDGET SUMMARY:\n  Year 1: $387,400\n  Year 2: $391,200\n  Year 3: $394,900\n  Total Requested: $1,173,500\n  Cost Sharing: $45,000 (University of Michigan)\n\nABSTRACT:\nSepsis kills approximately 270,000 Americans annually. Delayed diagnosis \u2014 often due to\nthe 24\u201372 hour turnaround of blood cultures \u2014 dramatically worsens outcomes. This\nproject will develop a paper-microfluidic device capable of simultaneously quantifying\nfive early sepsis biomarkers (procalcitonin, IL-6, CRP, lactate, and presepsin) from\na 20 \u00b5L whole-blood sample in under 30 minutes, without laboratory infrastructure.\nElectrochemical aptamer-based sensors will be printed onto nitrocellulose substrates\nusing roll-to-roll gravure printing for scalable manufacturing.\n\nINTELLECTUAL MERIT:\nThis work advances the fundamental understanding of electrochemical aptamer design\non porous substrates, a poorly characterized interface that limits sensitivity in\npaper-based biosensors.\n\nBROADER IMPACTS:\nThe platform will be validated in a 200-patient emergency-department study at Michigan\nMedicine. Commercialization pathways will be pursued via the Michigan translational\nresearch accelerator. The project will train 2 PhD students and 4 undergraduate\nresearchers from underrepresented groups.\n\nKEYWORDS: sepsis, microfluidics, point-of-care diagnostics, aptamer biosensors,\nelectrochemistry, paper-based devices\n",
+    "gold": {
+      "application_id": "NSF-2025-CBET-04817",
+      "program": "Chemical, Bioengineering, Environmental, and Transport Systems (CBET)",
+      "project_title": "Microfluidic Platform for Point-of-Care Detection of Sepsis Biomarkers",
+      "submission_date": "2025-02-28",
+      "period_months": 36,
+      "principal_investigator": {
+        "name": "Prof. Li Wei Tan",
+        "title": "Associate Professor of Biomedical Engineering",
+        "institution": "University of Michigan",
+        "email": "lwtan@umich.edu",
+        "orcid": "0000-0002-8812-3741"
+      },
+      "co_investigators": [
+        {
+          "name": "Dr. Samuel Adeyemi",
+          "department": "Dept. of Microbiology, University of Michigan"
+        },
+        {
+          "name": "Dr. Priya Nair",
+          "department": "Dept. of Emergency Medicine, Michigan Medicine"
+        }
+      ],
+      "budget": {
+        "total_requested_usd": 1173500,
+        "cost_sharing_usd": 45000
+      },
+      "keywords": [
+        "sepsis",
+        "microfluidics",
+        "point-of-care diagnostics",
+        "aptamer biosensors",
+        "electrochemistry",
+        "paper-based devices"
+      ]
+    }
+  },
+  {
+    "id": "level3/sla_agreement_03",
+    "level": 3,
+    "tags": [
+      "legal",
+      "it",
+      "sla",
+      "synthetic"
+    ],
+    "pydantic_class_name": "SLAAgreement",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ServiceLevelAgreement",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agreement_id",
+        "effective_date",
+        "expiry_date",
+        "contract_value_usd",
+        "provider",
+        "client",
+        "availability_pct",
+        "rto_hours",
+        "rpo_hours",
+        "incident_response",
+        "penalty_cap_pct"
+      ],
+      "properties": {
+        "agreement_id": {
+          "type": "string"
+        },
+        "effective_date": {
+          "type": "string"
+        },
+        "expiry_date": {
+          "type": "string"
+        },
+        "contract_value_usd": {
+          "type": "integer"
+        },
+        "provider": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "company",
+            "contact_name",
+            "contact_email"
+          ],
+          "properties": {
+            "company": {
+              "type": "string"
+            },
+            "contact_name": {
+              "type": "string"
+            },
+            "contact_email": {
+              "type": "string"
+            }
+          }
+        },
+        "client": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "company",
+            "contact_name",
+            "contact_email"
+          ],
+          "properties": {
+            "company": {
+              "type": "string"
+            },
+            "contact_name": {
+              "type": "string"
+            },
+            "contact_email": {
+              "type": "string"
+            }
+          }
+        },
+        "availability_pct": {
+          "type": "number"
+        },
+        "rto_hours": {
+          "type": "integer"
+        },
+        "rpo_hours": {
+          "type": "integer"
+        },
+        "incident_response": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "severity",
+              "acknowledge_minutes",
+              "resolution_hours"
+            ],
+            "properties": {
+              "severity": {
+                "type": "string"
+              },
+              "acknowledge_minutes": {
+                "type": "integer"
+              },
+              "resolution_hours": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "penalty_cap_pct": {
+          "type": "integer"
+        }
+      }
+    },
+    "doc": "SERVICE LEVEL AGREEMENT\n\nAgreement ID: SLA-INFRA-2025-0044\nEffective Date: April 1, 2025\nExpiry Date: March 31, 2027\nContract Value: USD $480,000 (total for 24-month term)\n\nSERVICE PROVIDER:\n  Company: NovaTech Infrastructure Services Inc.\n  Contact: Account Manager Rachel Kim (r.kim@novatech.io | +1 408-555-0204)\n  Address: 5200 Silicon Valley Blvd, San Jose, CA 95110\n\nCLIENT:\n  Company: Meridian Health Systems\n  Contact: IT Director Carlos Villanueva (c.villanueva@meridianhealth.org)\n  Address: 1800 Medical Center Drive, Sacramento, CA 95816\n\nSERVICES COVERED:\n  1. Managed Cloud Hosting (AWS us-west-2): EHR application servers + database tier\n  2. 24\u00d77 Network Operations Center (NOC) monitoring\n  3. Automated daily backups with 30-day retention\n  4. Security patching: critical within 24 h, high within 72 h, medium within 14 days\n\nSERVICE LEVELS:\n  Availability: 99.95% monthly uptime (excluding scheduled maintenance windows)\n  Scheduled Maintenance: Maximum 4 hours per month, Sundays 02:00\u201306:00 PST\n  Incident Response Times:\n    - Severity 1 (system down): 15 minutes acknowledge / 1-hour resolution target\n    - Severity 2 (degraded service): 30 minutes acknowledge / 4-hour resolution target\n    - Severity 3 (minor issue): 4-hour acknowledge / 24-hour resolution target\n  RTO: 4 hours | RPO: 1 hour\n\nPENALTIES:\n  If monthly uptime falls below 99.95%: 5% service credit per 0.1% shortfall,\n  capped at 30% of the monthly fee.\n\nREPORTING:\n  Monthly uptime report by the 5th business day of the following month.\n  Quarterly business review: quarterly.\n\nESCALATION CONTACTS:\n  Provider VP Operations: David Park (d.park@novatech.io | +1 408-555-0901)\n  Client CIO: Dr. Susan Marsh (s.marsh@meridianhealth.org)\n",
+    "gold": {
+      "agreement_id": "SLA-INFRA-2025-0044",
+      "effective_date": "2025-04-01",
+      "expiry_date": "2027-03-31",
+      "contract_value_usd": 480000,
+      "provider": {
+        "company": "NovaTech Infrastructure Services Inc.",
+        "contact_name": "Rachel Kim",
+        "contact_email": "r.kim@novatech.io"
+      },
+      "client": {
+        "company": "Meridian Health Systems",
+        "contact_name": "Carlos Villanueva",
+        "contact_email": "c.villanueva@meridianhealth.org"
+      },
+      "availability_pct": 99.95,
+      "rto_hours": 4,
+      "rpo_hours": 1,
+      "incident_response": [
+        {
+          "severity": "Severity 1",
+          "acknowledge_minutes": 15,
+          "resolution_hours": 1
+        },
+        {
+          "severity": "Severity 2",
+          "acknowledge_minutes": 30,
+          "resolution_hours": 4
+        },
+        {
+          "severity": "Severity 3",
+          "acknowledge_minutes": 240,
+          "resolution_hours": 24
+        }
+      ],
+      "penalty_cap_pct": 30
+    }
+  },
+  {
+    "id": "level3/tech_spec_04",
+    "level": 3,
+    "tags": [
+      "engineering",
+      "specification",
+      "synthetic"
+    ],
+    "pydantic_class_name": "TechSpec",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "TechSpec",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "document_id",
+        "version",
+        "status",
+        "author",
+        "reviewer",
+        "project_name",
+        "token_config",
+        "performance_targets",
+        "milestones"
+      ],
+      "properties": {
+        "document_id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "reviewer": {
+          "type": "string"
+        },
+        "project_name": {
+          "type": "string"
+        },
+        "token_config": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "access_token_lifetime_minutes",
+            "refresh_token_lifetime_days",
+            "max_sessions_per_user",
+            "rotation_enabled"
+          ],
+          "properties": {
+            "access_token_lifetime_minutes": {
+              "type": "integer"
+            },
+            "refresh_token_lifetime_days": {
+              "type": "integer"
+            },
+            "max_sessions_per_user": {
+              "type": "integer"
+            },
+            "rotation_enabled": {
+              "type": "boolean"
+            }
+          }
+        },
+        "performance_targets": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "issuance_p99_ms",
+            "validation_p99_ms",
+            "throughput_rps"
+          ],
+          "properties": {
+            "issuance_p99_ms": {
+              "type": "integer"
+            },
+            "validation_p99_ms": {
+              "type": "integer"
+            },
+            "throughput_rps": {
+              "type": "integer"
+            }
+          }
+        },
+        "milestones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "date"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "doc": "TECHNICAL SPECIFICATION DOCUMENT\n\nDocument ID: SPEC-AUTH-2025-007\nVersion: 2.1\nStatus: Approved\nCreated: 2025-01-15\nLast Updated: 2025-03-02\nAuthor: Deepak Raghunathan (deepak.r@cloudnova.com)\nReviewer: Mei Chen, Principal Architect\nApproved By: VP Engineering, Felix Albrecht\n\nPROJECT: CloudNova Identity Platform \u2014 OAuth 2.1 Token Service Refactor\n\n1. OVERVIEW\nThe existing token service issues JWT access tokens with a 24-hour expiration and\nstores refresh tokens in Redis. This spec describes the refactored service using\nshort-lived (15-minute) access tokens, opaque refresh tokens persisted in PostgreSQL\nwith automatic rotation on each use, and per-device token families for session isolation.\n\n2. TECHNICAL REQUIREMENTS\n  Authentication Protocol: OAuth 2.1 / OpenID Connect 1.0\n  Token Format: JWT (RS256, 2048-bit RSA key)\n  Access Token Lifetime: 15 minutes\n  Refresh Token Lifetime: 30 days (sliding window, reset on each use)\n  Max Concurrent Sessions Per User: 10\n  Refresh Token Rotation: Yes (each use issues a new refresh token and invalidates the old one)\n  Token Family Invalidation: Yes (compromise detection invalidates all tokens in family)\n\n3. API ENDPOINTS\n  POST /v2/token \u2014 issue tokens (grant types: authorization_code, refresh_token)\n  POST /v2/token/revoke \u2014 revoke a single token\n  POST /v2/token/revoke-all \u2014 revoke all user tokens\n  GET  /v2/.well-known/jwks.json \u2014 public key set\n\n4. PERFORMANCE TARGETS\n  Token issuance P99 latency: < 50 ms\n  Token validation P99 latency: < 5 ms (stateless JWT, no DB hit)\n  Throughput: 5,000 token issuance requests/second\n\n5. DEPENDENCIES\n  - PostgreSQL 16 (tokens table, token_families table)\n  - Redis 7 (rate limiting, revocation bloom filter)\n  - AWS KMS (RSA key management)\n\n6. SECURITY REQUIREMENTS\n  All tokens transmitted over TLS 1.3 only.\n  PKCE required for all public clients.\n  Refresh tokens stored as SHA-256 hashes in database.\n\n7. TESTING REQUIREMENTS\n  Unit test coverage: >= 90%\n  Integration tests against a real PostgreSQL instance (no mocking).\n  Load test: sustain 5,000 RPS for 30 minutes without error rate > 0.01%.\n\n8. MILESTONES\n  Design review complete: 2025-03-15\n  Implementation complete: 2025-05-01\n  QA sign-off: 2025-05-20\n  Production rollout: 2025-06-01\n",
+    "gold": {
+      "document_id": "SPEC-AUTH-2025-007",
+      "version": "2.1",
+      "status": "Approved",
+      "author": "Deepak Raghunathan",
+      "reviewer": "Mei Chen",
+      "project_name": "CloudNova Identity Platform \u2014 OAuth 2.1 Token Service Refactor",
+      "token_config": {
+        "access_token_lifetime_minutes": 15,
+        "refresh_token_lifetime_days": 30,
+        "max_sessions_per_user": 10,
+        "rotation_enabled": true
+      },
+      "performance_targets": {
+        "issuance_p99_ms": 50,
+        "validation_p99_ms": 5,
+        "throughput_rps": 5000
+      },
+      "milestones": [
+        {
+          "name": "Design review complete",
+          "date": "2025-03-15"
+        },
+        {
+          "name": "Implementation complete",
+          "date": "2025-05-01"
+        },
+        {
+          "name": "QA sign-off",
+          "date": "2025-05-20"
+        },
+        {
+          "name": "Production rollout",
+          "date": "2025-06-01"
+        }
+      ]
+    }
+  },
+  {
+    "id": "level3/meeting_minutes_05",
+    "level": 3,
+    "tags": [
+      "corporate",
+      "governance",
+      "minutes",
+      "synthetic"
+    ],
+    "pydantic_class_name": "MeetingMinutes",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "BoardMeetingMinutes",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "meeting_id",
+        "company",
+        "date",
+        "quorum_achieved",
+        "directors_present",
+        "directors_absent",
+        "resolutions",
+        "next_meeting_date"
+      ],
+      "properties": {
+        "meeting_id": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "quorum_achieved": {
+          "type": "boolean"
+        },
+        "directors_present": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "directors_absent": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "resolutions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "item",
+              "description",
+              "outcome"
+            ],
+            "properties": {
+              "item": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "outcome": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "next_meeting_date": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "BOARD OF DIRECTORS MEETING MINUTES\n\nCompany: Axiom BioTech Inc.\nMeeting Type: Regular Board Meeting\nMeeting ID: BOD-2025-Q1-003\nDate: February 19, 2025\nTime: 10:00 AM \u2013 1:15 PM EST\nLocation: Virtual (Zoom \u2014 Meeting ID 872 991 4301)\n\nATTENDEES (PRESENT):\n  Directors: Dr. Maya Steinberg (Chair), Robert Tran, Alicia Mbeki, Prof. James Holloway\n  Management: CEO Yuki Natsume, CFO Tom Gallagher, CMO Dr. Priya Reddy\n  Legal Counsel: Sarah J. Cohen (Perkins Coie LLP)\n\nABSENT: Director Marcus Bell (excused)\n\nQUORUM: Achieved (4 of 5 directors present)\n\nAGENDA AND RESOLUTIONS:\n\nITEM 1 \u2014 APPROVAL OF PREVIOUS MINUTES (BOD-2025-Q1-002, Jan 15, 2025)\n  Resolution: Unanimously approved as amended (correction to Q4 2024 revenue figure).\n\nITEM 2 \u2014 Q4 2024 FINANCIAL RESULTS PRESENTATION (CFO Tom Gallagher)\n  Revenue: $12.4M (vs. $11.1M Q4 2023, +12% YoY)\n  Cash and equivalents: $38.7M (runway: ~18 months at current burn)\n  Gross margin: 64%\n  Board noted concern about burn rate increasing QoQ. CFO to present cost reduction\n  options at next board meeting.\n\nITEM 3 \u2014 PHASE 2 CLINICAL TRIAL UPDATE (CMO Dr. Priya Reddy)\n  AXM-401 enrollment: 87/120 patients (72.5% of target).\n  Primary endpoint readout expected: August 2025.\n  Data safety monitoring board last review: January 28, 2025 \u2014 no safety signals.\n  Resolution: Board authorized an additional $3.2M from the clinical reserve fund\n  for site expansion in two additional European trial sites.\n\nITEM 4 \u2014 CEO SUCCESSION PLANNING (Chair Dr. Steinberg)\n  Discussion of interim succession plan for CEO absence/incapacitation.\n  COO appointment deferred to next quarter pending candidate interviews.\n  Action: HR committee to present 3 finalists by May 2025.\n\nITEM 5 \u2014 APPROVAL OF 2025 EQUITY INCENTIVE POOL EXPANSION\n  Proposed: Increase option pool by 2.5% of fully diluted shares.\n  Resolution: Approved 4-0 (Dr. Holloway abstained due to conflict of interest).\n\nNEXT MEETING: May 14, 2025 at 10:00 AM EST\n\nMinutes recorded by: Corporate Secretary, Linda Park\nMinutes approved: February 26, 2025\n",
+    "gold": {
+      "meeting_id": "BOD-2025-Q1-003",
+      "company": "Axiom BioTech Inc.",
+      "date": "2025-02-19",
+      "quorum_achieved": true,
+      "directors_present": [
+        "Dr. Maya Steinberg",
+        "Robert Tran",
+        "Alicia Mbeki",
+        "Prof. James Holloway"
+      ],
+      "directors_absent": [
+        "Marcus Bell"
+      ],
+      "resolutions": [
+        {
+          "item": "ITEM 1",
+          "description": "Approval of previous minutes (BOD-2025-Q1-002)",
+          "outcome": "Unanimously approved as amended"
+        },
+        {
+          "item": "ITEM 3",
+          "description": "Phase 2 clinical trial additional funding $3.2M",
+          "outcome": "Authorized"
+        },
+        {
+          "item": "ITEM 5",
+          "description": "2025 equity incentive pool expansion by 2.5%",
+          "outcome": "Approved 4-0 (one abstention)"
+        }
+      ],
+      "next_meeting_date": "2025-05-14"
+    }
+  },
+  {
+    "id": "level3/insurance_policy_06",
+    "level": 3,
+    "tags": [
+      "insurance",
+      "legal",
+      "policy",
+      "synthetic"
+    ],
+    "pydantic_class_name": "InsurancePolicy",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "InsurancePolicy",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "policy_number",
+        "insurer",
+        "insured_name",
+        "policy_period_start",
+        "policy_period_end",
+        "annual_premium_usd",
+        "coverage_limits",
+        "deductible_usd",
+        "endorsements"
+      ],
+      "properties": {
+        "policy_number": {
+          "type": "string"
+        },
+        "insurer": {
+          "type": "string"
+        },
+        "insured_name": {
+          "type": "string"
+        },
+        "policy_period_start": {
+          "type": "string"
+        },
+        "policy_period_end": {
+          "type": "string"
+        },
+        "annual_premium_usd": {
+          "type": "integer"
+        },
+        "coverage_limits": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "each_occurrence_usd",
+            "general_aggregate_usd",
+            "medical_expense_per_person_usd"
+          ],
+          "properties": {
+            "each_occurrence_usd": {
+              "type": "integer"
+            },
+            "general_aggregate_usd": {
+              "type": "integer"
+            },
+            "medical_expense_per_person_usd": {
+              "type": "integer"
+            }
+          }
+        },
+        "deductible_usd": {
+          "type": "integer"
+        },
+        "endorsements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "COMMERCIAL GENERAL LIABILITY INSURANCE POLICY\n\nPolicy Number: CGL-2025-BC-447921\nInsurer: Meridian Assurance Group\nPolicy Type: Commercial General Liability (CGL)\nInsured: Blue Crest Construction LLC\nAddress: 2200 Harbor Road, Baltimore, MD 21201\nPolicy Period: March 1, 2025 \u2013 February 28, 2026\nPremium: $18,450 per year | Paid in full\n\nCOVERAGE SUMMARY:\n  Each Occurrence Limit:     $1,000,000\n  General Aggregate:         $2,000,000\n  Products/Completed Ops:    $2,000,000\n  Personal & Advertising:    $1,000,000\n  Damage to Rented Premises: $100,000 per occurrence\n  Medical Expense:           $5,000 per person\n\nENDORSEMENTS:\n  1. Additional Insured \u2014 City of Baltimore (Contract #CB-2025-1044)\n  2. Waiver of Subrogation \u2014 All contract owners\n  3. Primary & Non-Contributory clause \u2014 applies to endorsed entities\n\nEXCLUSIONS (key):\n  - Pollution liability (separate policy required)\n  - Professional liability / errors & omissions\n  - Workers' compensation (separate policy)\n  - Aircraft / watercraft operations\n\nDEDUCTIBLE: $2,500 per occurrence (property damage only)\n\nBROKER:\n  Agency: Chesapeake Risk Advisors\n  Broker: Patricia Lim (p.lim@chesapeakerisk.com | 410-555-0244)\n\nAGENT SIGNATURE AND DATE: March 1, 2025\nCertificate Holder: City of Baltimore Department of Public Works\n",
+    "gold": {
+      "policy_number": "CGL-2025-BC-447921",
+      "insurer": "Meridian Assurance Group",
+      "insured_name": "Blue Crest Construction LLC",
+      "policy_period_start": "2025-03-01",
+      "policy_period_end": "2026-02-28",
+      "annual_premium_usd": 18450,
+      "coverage_limits": {
+        "each_occurrence_usd": 1000000,
+        "general_aggregate_usd": 2000000,
+        "medical_expense_per_person_usd": 5000
+      },
+      "deductible_usd": 2500,
+      "endorsements": [
+        "Additional Insured \u2014 City of Baltimore (Contract #CB-2025-1044)",
+        "Waiver of Subrogation \u2014 All contract owners",
+        "Primary & Non-Contributory clause \u2014 applies to endorsed entities"
+      ]
+    }
+  },
+  {
+    "id": "level3/academic_transcript_07",
+    "level": 3,
+    "tags": [
+      "academic",
+      "transcript",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "AcademicTranscript",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "AcademicTranscript",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "institution",
+        "student_name",
+        "student_id",
+        "program",
+        "cumulative_gpa",
+        "credits_earned",
+        "expected_graduation",
+        "recent_semesters",
+        "honors"
+      ],
+      "properties": {
+        "institution": {
+          "type": "string"
+        },
+        "student_name": {
+          "type": "string"
+        },
+        "student_id": {
+          "type": "string"
+        },
+        "program": {
+          "type": "string"
+        },
+        "cumulative_gpa": {
+          "type": "number"
+        },
+        "credits_earned": {
+          "type": "integer"
+        },
+        "expected_graduation": {
+          "type": "string"
+        },
+        "recent_semesters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "gpa",
+              "credits"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "gpa": {
+                "type": "number"
+              },
+              "credits": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        "honors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "OFFICIAL ACADEMIC TRANSCRIPT\n\nInstitution: Georgia Institute of Technology\nOffice of the Registrar\nAtlanta, GA 30332-0315\n\nStudent: Anika Josephine Patel\nStudent ID: 902-44-7831\nProgram: B.S. Computer Science\nDate of Birth: 2002-07-14\nEnrollment Status: Active\nCumulative GPA: 3.74 / 4.00\nCredits Earned: 112\nExpected Graduation: May 2025\nDate of Issue: February 20, 2025\n\nFALL 2024 SEMESTER\n  CS 4510  Automata and Complexity       A   3\n  CS 4641  Machine Learning              A-  3\n  MATH 4032 Algebra I                   B+  3\n  CS 4495  Computer Vision              A   3\n  CS 4802  Robotics: Intelligence        B+  3\n  Semester GPA: 3.73 | Credits: 15\n\nSPRING 2024 SEMESTER\n  CS 4460  Information Visualization    A   3\n  CS 4476  Computer Vision              A   3\n  CS 4420  Artificial Intelligence      A-  3\n  ECE 3040  Microelectronic Circuits     B   3\n  HTS 2084  History of Technology        A   3\n  Semester GPA: 3.80 | Credits: 15\n\nHONORS AND AWARDS:\n  - President's Undergraduate Research Award (Spring 2024)\n  - Dean's List: Fall 2023, Spring 2024, Fall 2024\n\nTRANSFER CREDITS: 12 credits from Emory University (accepted 2022)\n\nThis is an official transcript. Unauthorized modification is a violation of the\nStudent Code of Conduct. Issued electronically with cryptographic seal.\n",
+    "gold": {
+      "institution": "Georgia Institute of Technology",
+      "student_name": "Anika Josephine Patel",
+      "student_id": "902-44-7831",
+      "program": "B.S. Computer Science",
+      "cumulative_gpa": 3.74,
+      "credits_earned": 112,
+      "expected_graduation": "May 2025",
+      "recent_semesters": [
+        {
+          "name": "FALL 2024 SEMESTER",
+          "gpa": 3.73,
+          "credits": 15
+        },
+        {
+          "name": "SPRING 2024 SEMESTER",
+          "gpa": 3.8,
+          "credits": 15
+        }
+      ],
+      "honors": [
+        "President's Undergraduate Research Award (Spring 2024)",
+        "Dean's List: Fall 2023, Spring 2024, Fall 2024"
+      ]
+    }
+  },
+  {
+    "id": "level3/supply_agreement_08",
+    "level": 3,
+    "tags": [
+      "legal",
+      "supply_chain",
+      "contract",
+      "synthetic"
+    ],
+    "pydantic_class_name": "SupplyAgreement",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "SupplyAgreement",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agreement_number",
+        "date",
+        "supplier",
+        "buyer",
+        "products",
+        "term_years",
+        "payment_net_days",
+        "annual_minimum_obligation_usd",
+        "lead_time_weeks",
+        "governing_law"
+      ],
+      "properties": {
+        "agreement_number": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "supplier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "contact_email"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "contact_email": {
+              "type": "string"
+            }
+          }
+        },
+        "buyer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "contact_name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "contact_name": {
+              "type": "string"
+            }
+          }
+        },
+        "products": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "part_number",
+              "monthly_quantity",
+              "unit_price_usd"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "part_number": {
+                "type": "string"
+              },
+              "monthly_quantity": {
+                "type": "integer"
+              },
+              "unit_price_usd": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "term_years": {
+          "type": "integer"
+        },
+        "payment_net_days": {
+          "type": "integer"
+        },
+        "annual_minimum_obligation_usd": {
+          "type": "integer"
+        },
+        "lead_time_weeks": {
+          "type": "integer"
+        },
+        "governing_law": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "SUPPLY AGREEMENT\n\nAgreement Number: SA-2025-MFG-00182\nDate: January 30, 2025\n\nSUPPLIER: Tanaka Precision Components Ltd.\n  Address: 3-8-12 Shibuya, Tokyo, 150-0002, Japan\n  Contact: Kenji Watanabe (k.watanabe@tanaka-precision.co.jp)\n\nBUYER: Veridian Robotics Inc.\n  Address: 4000 Robotics Way, Pittsburgh, PA 15213\n  Contact: Supply Chain Manager Lena Hofmann (l.hofmann@veridianrobotics.com)\n\nPRODUCTS AND PRICING (all prices in USD, DDP Pittsburgh):\n  1. Servo Motor SM-2040 (Part #TK-SM2040): Qty 2,000 units/month | Unit Price: $47.50\n  2. Encoder Module EN-800 (Part #TK-EN800): Qty 2,000 units/month | Unit Price: $12.20\n  3. Motor Driver MD-150A (Part #TK-MD150A): Qty 1,500 units/month | Unit Price: $31.75\n\nTERM: 2 years from effective date, with option to renew for 1 additional year upon\n30 days' notice.\n\nPAYMENT TERMS: Net 45 from invoice date. 1.5% per month interest on overdue amounts.\n\nMINIMUM ORDER QUANTITY: 12-month rolling purchase obligation of USD $2,100,000 in\naggregate. Shortfall penalty: 5% of unmet obligation.\n\nQUALITY:\n  Defect Rate Target: < 0.5%\n  Incoming inspection: Veridian reserves the right to reject lots with defect > 1%.\n  RMA process: Supplier replaces defective units within 21 days, no charge.\n\nLEAD TIME: 8 weeks from purchase order to warehouse delivery.\n\nPRICE ADJUSTMENT: Prices fixed for Year 1. Year 2 subject to mutual negotiation;\nif no agreement, supplier may adjust up to 3% CPI-indexed increase.\n\nGOVERNING LAW: Laws of the State of Pennsylvania, USA.\n",
+    "gold": {
+      "agreement_number": "SA-2025-MFG-00182",
+      "date": "2025-01-30",
+      "supplier": {
+        "name": "Tanaka Precision Components Ltd.",
+        "contact_email": "k.watanabe@tanaka-precision.co.jp"
+      },
+      "buyer": {
+        "name": "Veridian Robotics Inc.",
+        "contact_name": "Lena Hofmann"
+      },
+      "products": [
+        {
+          "name": "Servo Motor SM-2040",
+          "part_number": "TK-SM2040",
+          "monthly_quantity": 2000,
+          "unit_price_usd": 47.5
+        },
+        {
+          "name": "Encoder Module EN-800",
+          "part_number": "TK-EN800",
+          "monthly_quantity": 2000,
+          "unit_price_usd": 12.2
+        },
+        {
+          "name": "Motor Driver MD-150A",
+          "part_number": "TK-MD150A",
+          "monthly_quantity": 1500,
+          "unit_price_usd": 31.75
+        }
+      ],
+      "term_years": 2,
+      "payment_net_days": 45,
+      "annual_minimum_obligation_usd": 2100000,
+      "lead_time_weeks": 8,
+      "governing_law": "State of Pennsylvania, USA"
+    }
+  },
+  {
+    "id": "level3/clinical_summary_09",
+    "level": 3,
+    "tags": [
+      "healthcare",
+      "clinical",
+      "nested",
+      "synthetic"
+    ],
+    "pydantic_class_name": "ClinicalSummary",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ClinicalTrialSummary",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trial_id",
+        "title",
+        "sponsor",
+        "phase",
+        "design",
+        "enrollment",
+        "primary_endpoint",
+        "arms",
+        "status",
+        "projected_final_readout"
+      ],
+      "properties": {
+        "trial_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "sponsor": {
+          "type": "string"
+        },
+        "phase": {
+          "type": "integer"
+        },
+        "design": {
+          "type": "string"
+        },
+        "primary_endpoint": {
+          "type": "string"
+        },
+        "enrollment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "target",
+            "enrolled",
+            "start_date",
+            "n_sites"
+          ],
+          "properties": {
+            "target": {
+              "type": "integer"
+            },
+            "enrolled": {
+              "type": "integer"
+            },
+            "start_date": {
+              "type": "string"
+            },
+            "n_sites": {
+              "type": "integer"
+            }
+          }
+        },
+        "arms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "treatment"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "treatment": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "status": {
+          "type": "string"
+        },
+        "projected_final_readout": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "CLINICAL TRIAL SUMMARY REPORT\n\nTrial ID: CTR-2024-ONCO-0033\nTitle: A Phase 2, Randomized, Double-Blind, Placebo-Controlled Trial of VTX-814 in\nPatients with Recurrent Platinum-Resistant Ovarian Cancer\nSponsor: Vertex Oncology Solutions Inc.\nPrincipal Investigator: Dr. Constance Murray, MD, PhD\nInstitution: Dana-Farber Cancer Institute, Boston, MA\nIND Number: 128-441\nEudraCT: 2024-001182-31\n\nSTUDY DESIGN:\n  Phase: 2\n  Design: Randomized, double-blind, placebo-controlled\n  Arms: 2 (1:1 randomization)\n    Arm A: VTX-814 200 mg oral BID + standard supportive care\n    Arm B: Placebo + standard supportive care\n  Blinding: Double-blind (sponsor, investigators, patients)\n\nENDPOINTS:\n  Primary: Progression-free survival (PFS) at 6 months\n  Secondary: Overall response rate (ORR), overall survival (OS), safety\n\nENROLLMENT:\n  Target: 120 patients | Enrolled: 104 patients\n  Enrollment Start: 2024-02-01\n  Enrollment Completion (projected): 2024-09-15\n  Sites: 8 academic medical centers in the US\n\nINTERIM ANALYSIS (Data cut-off: September 30, 2024):\n  Enrolled: 104 patients | Evaluable: 98\n  Arm A (VTX-814): 6-month PFS rate 41% (95% CI: 29\u201353%)\n  Arm B (Placebo): 6-month PFS rate 18% (95% CI: 9\u201330%)\n  ORR (Arm A): 28%; ORR (Arm B): 7%\n  Grade 3/4 adverse events (Arm A): 22%; (Arm B): 11%\n\nSTATUS: Active \u2014 enrollment complete, follow-up ongoing\nDSMB Review: October 15, 2024 \u2014 trial continuation recommended\n\nPROJECTED FINAL READ-OUT: June 2025\n",
+    "gold": {
+      "trial_id": "CTR-2024-ONCO-0033",
+      "title": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled Trial of VTX-814 in Patients with Recurrent Platinum-Resistant Ovarian Cancer",
+      "sponsor": "Vertex Oncology Solutions Inc.",
+      "phase": 2,
+      "design": "Randomized, double-blind, placebo-controlled",
+      "primary_endpoint": "Progression-free survival (PFS) at 6 months",
+      "enrollment": {
+        "target": 120,
+        "enrolled": 104,
+        "start_date": "2024-02-01",
+        "n_sites": 8
+      },
+      "arms": [
+        {
+          "label": "Arm A",
+          "treatment": "VTX-814 200 mg oral BID + standard supportive care"
+        },
+        {
+          "label": "Arm B",
+          "treatment": "Placebo + standard supportive care"
+        }
+      ],
+      "status": "Active \u2014 enrollment complete, follow-up ongoing",
+      "projected_final_readout": "June 2025"
+    }
+  },
+  {
+    "id": "level3/product_roadmap_10",
+    "level": 3,
+    "tags": [
+      "product",
+      "planning",
+      "array",
+      "synthetic"
+    ],
+    "pydantic_class_name": "ProductRoadmap",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ProductRoadmap",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product",
+        "document_version",
+        "date",
+        "author",
+        "strategic_themes",
+        "current_quarter",
+        "next_quarter",
+        "risks"
+      ],
+      "properties": {
+        "product": {
+          "type": "string"
+        },
+        "document_version": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "strategic_themes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "current_quarter": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "theme",
+            "target_release_date"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "theme": {
+              "type": "string"
+            },
+            "target_release_date": {
+              "type": "string"
+            }
+          }
+        },
+        "next_quarter": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "theme",
+            "target_release_date"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "theme": {
+              "type": "string"
+            },
+            "target_release_date": {
+              "type": "string"
+            }
+          }
+        },
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "doc": "PRODUCT ROADMAP \u2014 Q1 2025 REVIEW\n\nProduct: Helios CRM Platform\nDocument Version: 3.4\nDate: February 28, 2025\nAuthor: Head of Product, Vivienne Lau (v.lau@helioscrm.com)\nStakeholders: Engineering, Sales, Marketing, Customer Success\n\nVISION: Make Helios the most actionable CRM for mid-market B2B teams by Q4 2025.\n\nSTRATEGIC THEMES (2025):\n  1. AI-assisted sales insights (predictive pipeline scoring)\n  2. Deep integrations with Salesforce, HubSpot, and Slack\n  3. Mobile-first redesign (iOS and Android)\n  4. Enterprise SSO and SOC 2 Type II certification\n\nCURRENT QUARTER (Q1 2025 \u2014 Jan\u2013Mar):\n  Theme: Foundation / AI Beta\n  Target Release: March 28, 2025\n  Features:\n    DONE:\n      - Pipeline AI beta (GPT-4.1-powered deal scoring, 500 beta users)\n      - Bulk email sequences (v2 \u2014 threading, scheduling)\n    IN PROGRESS:\n      - Salesforce bi-directional sync (80% complete, target Feb 28)\n      - Mobile redesign \u2014 iOS alpha (target Mar 14)\n    PLANNED:\n      - Activity timeline redesign\n      - API rate limit dashboard\n\nNEXT QUARTER (Q2 2025 \u2014 Apr\u2013Jun):\n  Theme: Integrations + Mobile GA\n  Target Release: June 20, 2025\n  Key Features:\n    - HubSpot integration GA\n    - iOS + Android mobile GA\n    - AI deal summaries (GA)\n    - Slack notifications\n\nKEY METRICS (Q1 2025 targets):\n  MAU growth: +12% QoQ | Churn: < 2.5% | NPS: >= 52\n  Pipeline AI adoption: 25% of paid users within 60 days of launch\n\nRISKS:\n  1. Salesforce sync \u2014 API quota limits may delay GA to Q2\n  2. SOC 2 audit delayed; currently targeting Q3 2025 completion\n",
+    "gold": {
+      "product": "Helios CRM Platform",
+      "document_version": "3.4",
+      "date": "2025-02-28",
+      "author": "Vivienne Lau",
+      "strategic_themes": [
+        "AI-assisted sales insights (predictive pipeline scoring)",
+        "Deep integrations with Salesforce, HubSpot, and Slack",
+        "Mobile-first redesign (iOS and Android)",
+        "Enterprise SSO and SOC 2 Type II certification"
+      ],
+      "current_quarter": {
+        "name": "Q1 2025",
+        "theme": "Foundation / AI Beta",
+        "target_release_date": "2025-03-28"
+      },
+      "next_quarter": {
+        "name": "Q2 2025",
+        "theme": "Integrations + Mobile GA",
+        "target_release_date": "2025-06-20"
+      },
+      "risks": [
+        "Salesforce sync \u2014 API quota limits may delay GA to Q2",
+        "SOC 2 audit delayed; currently targeting Q3 2025 completion"
+      ]
+    }
+  },
+  {
+    "id": "level4/commercial_lease_01",
+    "level": 4,
+    "tags": [
+      "legal",
+      "realestate",
+      "lease",
+      "synthetic"
+    ],
+    "pydantic_class_name": "CommercialLease",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CommercialLease",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lease_id",
+        "landlord",
+        "tenant",
+        "premises",
+        "term",
+        "first_year_monthly_rent_usd",
+        "free_rent_months",
+        "security_deposit_usd",
+        "tenant_improvement_allowance_usd",
+        "renewal_options",
+        "governing_law"
+      ],
+      "properties": {
+        "lease_id": {
+          "type": "string"
+        },
+        "landlord": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "entity",
+            "address",
+            "representative",
+            "contact_email"
+          ],
+          "properties": {
+            "entity": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "representative": {
+              "type": "string"
+            },
+            "contact_email": {
+              "type": "string"
+            }
+          }
+        },
+        "tenant": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "entity",
+            "representative",
+            "contact_email"
+          ],
+          "properties": {
+            "entity": {
+              "type": "string"
+            },
+            "representative": {
+              "type": "string"
+            },
+            "contact_email": {
+              "type": "string"
+            }
+          }
+        },
+        "premises": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "address",
+            "suite",
+            "rentable_sqft",
+            "floor"
+          ],
+          "properties": {
+            "address": {
+              "type": "string"
+            },
+            "suite": {
+              "type": "string"
+            },
+            "rentable_sqft": {
+              "type": "integer"
+            },
+            "floor": {
+              "type": "integer"
+            }
+          }
+        },
+        "term": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "commencement",
+            "expiration",
+            "initial_years"
+          ],
+          "properties": {
+            "commencement": {
+              "type": "string"
+            },
+            "expiration": {
+              "type": "string"
+            },
+            "initial_years": {
+              "type": "integer"
+            }
+          }
+        },
+        "first_year_monthly_rent_usd": {
+          "type": "number"
+        },
+        "free_rent_months": {
+          "type": "integer"
+        },
+        "security_deposit_usd": {
+          "type": "number"
+        },
+        "tenant_improvement_allowance_usd": {
+          "type": "number"
+        },
+        "renewal_options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "term_years",
+              "notice_months"
+            ],
+            "properties": {
+              "term_years": {
+                "type": "integer"
+              },
+              "notice_months": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        "governing_law": {
+          "type": "string"
+        }
+      }
+    },
+    "doc": "COMMERCIAL LEASE AGREEMENT\n\nLease ID: CL-2025-NYC-8847\nDate of Execution: January 15, 2025\n\nLANDLORD:\n  Entity: Midtown Properties II LLC\n  Address: 1251 Avenue of the Americas, 42nd Floor, New York, NY 10020\n  Tax ID: 82-3441007\n  Authorized Representative: Gregory Farber, COO\n  Contact: gfarber@midtownprop2.com | (212) 555-0300\n\nTENANT:\n  Entity: Aurelius Tech Inc.\n  Address: 3 World Trade Center, Suite 4400, New York, NY 10007 (current)\n  New Premises: 1350 Sixth Avenue, Suite 1800, New York, NY 10019\n  Tax ID: 98-7219040\n  Authorized Representative: CEO Amara Diallo\n  Contact: legal@aureliustech.com\n\nPREMISES:\n  Building: 1350 Sixth Avenue, New York, NY 10019\n  Suite: 1800\n  Rentable Area: 11,240 square feet\n  Usable Area: 9,830 square feet\n  Floor: 18\n  Use: General office use for technology company operations\n\nTERM:\n  Lease Commencement: March 1, 2025\n  Lease Expiration: February 28, 2035\n  Initial Term: 10 years\n  Renewal Options: Two (2) options to renew for 5 years each, exercisable with\n  12 months' advance written notice; fair market rent at time of renewal.\n\nRENT SCHEDULE:\n  Year 1 (Mar 2025 \u2013 Feb 2026): $72.50 /SF/yr \u2192 $67,908.33/month ($814,900/yr)\n  Year 2 (Mar 2026 \u2013 Feb 2027): $74.00 /SF/yr \u2192 $69,313.33/month ($831,760/yr)\n  Year 3\u20135: 3% annual escalations\n  Year 6\u201310: 2.5% annual escalations\n  Free Rent: 6 months (March\u2013August 2025) \u2014 rent-free, abatement only; CAM and\n  operating expenses payable during free rent period.\n\nSECURITY DEPOSIT:\n  Amount: $203,725.00 (3 months' base rent at Year 1 rate)\n  Form: Irrevocable standby letter of credit (Bank of America)\n  Deadline: 5 business days before commencement\n\nTENANT IMPROVEMENT ALLOWANCE:\n  Amount: $225.00/SF \u00d7 11,240 SF = $2,529,000.00\n  Disbursement: Upon completion milestones per the Work Letter (Exhibit B)\n  Deadline for use: 18 months from commencement\n\nOPERATING EXPENSES & CAM:\n  Base Year: Calendar year 2025\n  Cap on controllable expenses: 5% annual increase cap\n  Estimated Year 1 pass-through: $28.00/SF/yr \u2192 $26,227.33/month\n\nPARKING:\n  Allocated spaces: 20 unreserved spaces in building garage\n  Rate: $450/space/month (current), escalating at CPI annually\n\nSUBLETTING AND ASSIGNMENT:\n  Permitted assignments within Aurelius corporate family without consent.\n  Third-party subletting allowed with Landlord consent (not unreasonably withheld).\n  Recapture right: Landlord may recapture space if tenant subleases > 50% of premises.\n\nBROKER:\n  Tenant's Broker: CBRE, NYC (commission: 3% of base rent Years 1\u20135)\n  Landlord's Broker: JLL (commission: 2% of base rent Years 1\u20135)\n\nGOVERNING LAW: State of New York\n",
+    "gold": {
+      "lease_id": "CL-2025-NYC-8847",
+      "landlord": {
+        "entity": "Midtown Properties II LLC",
+        "address": "1251 Avenue of the Americas, 42nd Floor, New York, NY 10020",
+        "representative": "Gregory Farber",
+        "contact_email": "gfarber@midtownprop2.com"
+      },
+      "tenant": {
+        "entity": "Aurelius Tech Inc.",
+        "representative": "Amara Diallo",
+        "contact_email": "legal@aureliustech.com"
+      },
+      "premises": {
+        "address": "1350 Sixth Avenue, New York, NY 10019",
+        "suite": "1800",
+        "rentable_sqft": 11240,
+        "floor": 18
+      },
+      "term": {
+        "commencement": "2025-03-01",
+        "expiration": "2035-02-28",
+        "initial_years": 10
+      },
+      "first_year_monthly_rent_usd": 67908.33,
+      "free_rent_months": 6,
+      "security_deposit_usd": 203725.0,
+      "tenant_improvement_allowance_usd": 2529000.0,
+      "renewal_options": [
+        {
+          "term_years": 5,
+          "notice_months": 12
+        },
+        {
+          "term_years": 5,
+          "notice_months": 12
+        }
+      ],
+      "governing_law": "State of New York"
+    }
+  },
+  {
+    "id": "level4/term_sheet_02",
+    "level": 4,
+    "tags": [
+      "legal",
+      "finance",
+      "venture_capital",
+      "synthetic"
+    ],
+    "pydantic_class_name": "TermSheet",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "TermSheet",
+      "type": "object",
+      "required": [
+        "company_name",
+        "state_of_incorporation",
+        "term_sheet_date",
+        "lead_investor",
+        "co_investors",
+        "investor_legal_counsel",
+        "company_legal_counsel",
+        "financing_summary",
+        "security",
+        "protective_provisions",
+        "board_of_directors",
+        "founder_vesting",
+        "information_rights",
+        "use_of_proceeds",
+        "closing_conditions",
+        "exclusivity_days",
+        "governing_law",
+        "expiry_date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "company_name": {
+          "type": "string"
+        },
+        "state_of_incorporation": {
+          "type": "string"
+        },
+        "term_sheet_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "lead_investor": {
+          "type": "string"
+        },
+        "co_investors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "investor_legal_counsel": {
+          "type": "string"
+        },
+        "company_legal_counsel": {
+          "type": "string"
+        },
+        "financing_summary": {
+          "type": "object",
+          "required": [
+            "round",
+            "total_round_size_usd",
+            "lead_investment_usd",
+            "pre_money_valuation_usd",
+            "post_money_valuation_usd",
+            "price_per_share_usd",
+            "option_pool_refresh_pct"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "round": {
+              "type": "string"
+            },
+            "total_round_size_usd": {
+              "type": "number"
+            },
+            "lead_investment_usd": {
+              "type": "number"
+            },
+            "co_investor_allocations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "investor",
+                  "amount_usd"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "investor": {
+                    "type": "string"
+                  },
+                  "amount_usd": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "pre_money_valuation_usd": {
+              "type": "number"
+            },
+            "post_money_valuation_usd": {
+              "type": "number"
+            },
+            "price_per_share_usd": {
+              "type": "number"
+            },
+            "option_pool_refresh_pct": {
+              "type": "number"
+            }
+          }
+        },
+        "security": {
+          "type": "object",
+          "required": [
+            "type",
+            "conversion_ratio",
+            "auto_conversion_ipo_threshold_usd",
+            "auto_conversion_ipo_price_usd",
+            "dividend_pct",
+            "dividend_cumulative",
+            "liquidation_preference_multiple",
+            "liquidation_participating"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "type": "string"
+            },
+            "conversion_ratio": {
+              "type": "string"
+            },
+            "auto_conversion_ipo_threshold_usd": {
+              "type": "number"
+            },
+            "auto_conversion_ipo_price_usd": {
+              "type": "number"
+            },
+            "dividend_pct": {
+              "type": "number"
+            },
+            "dividend_cumulative": {
+              "type": "boolean"
+            },
+            "liquidation_preference_multiple": {
+              "type": "number"
+            },
+            "liquidation_participating": {
+              "type": "boolean"
+            }
+          }
+        },
+        "protective_provisions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "board_of_directors": {
+          "type": "object",
+          "required": [
+            "total_seats",
+            "seats"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "total_seats": {
+              "type": "integer"
+            },
+            "seats": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "role",
+                  "elected_by"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "role": {
+                    "type": "string"
+                  },
+                  "elected_by": {
+                    "type": "string"
+                  },
+                  "designee": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "founder_vesting": {
+          "type": "object",
+          "required": [
+            "single_trigger_pct",
+            "double_trigger_pct"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "single_trigger_pct": {
+              "type": "number"
+            },
+            "single_trigger_condition": {
+              "type": "string"
+            },
+            "double_trigger_pct": {
+              "type": "number"
+            },
+            "double_trigger_condition": {
+              "type": "string"
+            }
+          }
+        },
+        "information_rights": {
+          "type": "object",
+          "required": [
+            "quarterly_financials_days",
+            "annual_financials_days",
+            "annual_plan_days_before_fy"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "quarterly_financials_days": {
+              "type": "integer"
+            },
+            "annual_financials_days": {
+              "type": "integer"
+            },
+            "annual_plan_days_before_fy": {
+              "type": "integer"
+            }
+          }
+        },
+        "use_of_proceeds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "category",
+              "pct"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "category": {
+                "type": "string"
+              },
+              "pct": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "closing_conditions": {
+          "type": "object",
+          "required": [
+            "target_closing_date"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "target_closing_date": {
+              "type": "string",
+              "format": "date"
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "exclusivity_days": {
+          "type": "integer"
+        },
+        "governing_law": {
+          "type": "string"
+        },
+        "expiry_date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "doc": "SUMMARY OF PROPOSED TERMS AND CONDITIONS\nSERIES B PREFERRED STOCK FINANCING\n\nTERM SHEET \u2014 NON-BINDING\n\nCompany: Cascade AI Inc. (Delaware C-Corp)\nDate: March 5, 2025\nLead Investor: Apex Ventures Fund IV, LP\nCo-Investors: Greenfield Capital Partners, TechFounders Fund II\nLegal Counsel (Investor): Cooley LLP (Palo Alto)\nLegal Counsel (Company): Wilson Sonsini Goodrich & Rosati LLP\n\nFINANCING SUMMARY:\n  Round: Series B\n  Total Round Size: $45,000,000\n  Lead: Apex Ventures Fund IV \u2014 $25,000,000\n  Co-Investors: Greenfield Capital \u2014 $12,000,000 | TechFounders Fund II \u2014 $8,000,000\n  Pre-Money Valuation: $180,000,000 (fully diluted)\n  Post-Money Valuation: $225,000,000\n  Price Per Share: $12.48 (Series B Preferred)\n  Option Pool Refresh: Increase unallocated option pool to 12% post-closing\n\nSECURITY:\n  Type: Series B Convertible Preferred Stock\n  Conversion: 1:1 to Common at holder's option; automatic conversion upon qualified IPO\n    (> $200M at > $25/share)\n  Dividend: Non-cumulative 8% preferred dividend; payable only when declared\n  Liquidation Preference: 1\u00d7 non-participating preferred liquidation preference\n\nPROTECTIVE PROVISIONS (require Series B majority approval):\n  - Amendments to Certificate of Incorporation or Bylaws adverse to Series B\n  - Authorization of new equity class senior to Series B\n  - Merger, acquisition, or asset sale > $50M\n  - Incurrence of debt > $5M\n\nBOARD OF DIRECTORS (post-closing, 7 seats):\n  - 2 Common Directors (elected by common stockholders)\n  - 2 Series B Directors: 1 Apex Ventures designee (Priya Mehta), 1 Greenfield designee\n  - 1 Series A Director (existing)\n  - 1 Independent Director (mutually agreed)\n  - CEO (ex officio)\n\nFOUNDER VESTING (acceleration):\n  Single-trigger acceleration: 25% upon change of control\n  Double-trigger acceleration: 100% upon change of control + involuntary termination\n\nINFORMATION RIGHTS:\n  Quarterly unaudited financials within 45 days of quarter end.\n  Annual audited financials within 90 days of fiscal year end.\n  Annual operating plan and budget 30 days prior to fiscal year start.\n\nUSE OF PROCEEDS:\n  50% \u2014 Product development and engineering headcount expansion\n  30% \u2014 Sales & marketing\n  15% \u2014 General & administrative\n  5% \u2014 Working capital reserve\n\nCLOSING CONDITIONS:\n  Completion of satisfactory legal, financial, and technical due diligence.\n  Executed definitive agreements.\n  Board approval.\n  Target closing: April 15, 2025.\n\nEXCLUSIVITY: 30-day no-shop from signing.\nGOVERNING LAW: State of Delaware.\nEXPIRY: This term sheet expires March 20, 2025 if not countersigned.\n",
+    "gold": {
+      "company_name": "Cascade AI Inc.",
+      "state_of_incorporation": "Delaware",
+      "term_sheet_date": "2025-03-05",
+      "lead_investor": "Apex Ventures Fund IV, LP",
+      "co_investors": [
+        "Greenfield Capital Partners",
+        "TechFounders Fund II"
+      ],
+      "investor_legal_counsel": "Cooley LLP",
+      "company_legal_counsel": "Wilson Sonsini Goodrich & Rosati LLP",
+      "financing_summary": {
+        "round": "Series B",
+        "total_round_size_usd": 45000000,
+        "lead_investment_usd": 25000000,
+        "co_investor_allocations": [
+          {
+            "investor": "Greenfield Capital",
+            "amount_usd": 12000000
+          },
+          {
+            "investor": "TechFounders Fund II",
+            "amount_usd": 8000000
+          }
+        ],
+        "pre_money_valuation_usd": 180000000,
+        "post_money_valuation_usd": 225000000,
+        "price_per_share_usd": 12.48,
+        "option_pool_refresh_pct": 12
+      },
+      "security": {
+        "type": "Series B Convertible Preferred Stock",
+        "conversion_ratio": "1:1",
+        "auto_conversion_ipo_threshold_usd": 200000000,
+        "auto_conversion_ipo_price_usd": 25,
+        "dividend_pct": 8,
+        "dividend_cumulative": false,
+        "liquidation_preference_multiple": 1,
+        "liquidation_participating": false
+      },
+      "protective_provisions": [
+        "Amendments to Certificate of Incorporation or Bylaws adverse to Series B",
+        "Authorization of new equity class senior to Series B",
+        "Merger, acquisition, or asset sale > $50M",
+        "Incurrence of debt > $5M"
+      ],
+      "board_of_directors": {
+        "total_seats": 7,
+        "seats": [
+          {
+            "role": "Common Director",
+            "elected_by": "common stockholders"
+          },
+          {
+            "role": "Common Director",
+            "elected_by": "common stockholders"
+          },
+          {
+            "role": "Series B Director",
+            "elected_by": "Series B",
+            "designee": "Priya Mehta"
+          },
+          {
+            "role": "Series B Director",
+            "elected_by": "Series B"
+          },
+          {
+            "role": "Series A Director",
+            "elected_by": "Series A"
+          },
+          {
+            "role": "Independent Director",
+            "elected_by": "mutual agreement"
+          },
+          {
+            "role": "CEO",
+            "elected_by": "ex officio"
+          }
+        ]
+      },
+      "founder_vesting": {
+        "single_trigger_pct": 25,
+        "single_trigger_condition": "change of control",
+        "double_trigger_pct": 100,
+        "double_trigger_condition": "change of control + involuntary termination"
+      },
+      "information_rights": {
+        "quarterly_financials_days": 45,
+        "annual_financials_days": 90,
+        "annual_plan_days_before_fy": 30
+      },
+      "use_of_proceeds": [
+        {
+          "category": "Product development and engineering headcount expansion",
+          "pct": 50
+        },
+        {
+          "category": "Sales & marketing",
+          "pct": 30
+        },
+        {
+          "category": "General & administrative",
+          "pct": 15
+        },
+        {
+          "category": "Working capital reserve",
+          "pct": 5
+        }
+      ],
+      "closing_conditions": {
+        "target_closing_date": "2025-04-15",
+        "conditions": [
+          "Completion of satisfactory legal, financial, and technical due diligence",
+          "Executed definitive agreements",
+          "Board approval"
+        ]
+      },
+      "exclusivity_days": 30,
+      "governing_law": "Delaware",
+      "expiry_date": "2025-03-20"
+    }
+  },
+  {
+    "id": "level4/patent_application_03",
+    "level": 4,
+    "tags": [
+      "legal",
+      "ip",
+      "patent",
+      "synthetic"
+    ],
+    "pydantic_class_name": "PatentApplication",
+    "schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "PatentApplication",
+      "type": "object",
+      "required": [
+        "application_number",
+        "filing_date",
+        "title",
+        "applicant",
+        "inventors",
+        "assignee",
+        "related_applications",
+        "field_of_invention",
+        "claims",
+        "num_claims",
+        "num_drawing_sheets",
+        "filing_fee_category",
+        "attorney"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "application_number": {
+          "type": "string"
+        },
+        "filing_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "title": {
+          "type": "string"
+        },
+        "applicant": {
+          "type": "object",
+          "required": [
+            "name",
+            "address"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            }
+          }
+        },
+        "inventors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "address"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "address": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "assignee": {
+          "type": "object",
+          "required": [
+            "name",
+            "ownership_pct"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "ownership_pct": {
+              "type": "number"
+            }
+          }
+        },
+        "related_applications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "application_number"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "application_number": {
+                "type": "string"
+              },
+              "filing_date": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        },
+        "field_of_invention": {
+          "type": "string"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "claim_number",
+              "type",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "claim_number": {
+                "type": "integer"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "independent",
+                  "dependent"
+                ]
+              },
+              "depends_on": {
+                "type": "integer"
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "num_claims": {
+          "type": "integer"
+        },
+        "num_drawing_sheets": {
+          "type": "integer"
+        },
+        "filing_fee_category": {
+          "type": "string"
+        },
+        "attorney": {
+          "type": "object",
+          "required": [
+            "name",
+            "registration_number",
+            "firm"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "registration_number": {
+              "type": "string"
+            },
+            "firm": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "doc": "UNITED STATES PATENT APPLICATION\n\nAPPLICATION NUMBER: 18/472,391\nFILING DATE: September 18, 2023\nTITLE: ADAPTIVE NEURAL CACHE PREFETCHING SYSTEM WITH CONTEXTUAL GRAPH EMBEDDINGS\n\nAPPLICANT: NexCore Semiconductor Corporation\nADDRESS: 2850 Innovation Drive, San Jose, CA 95134\nCORRESPONDENCE ADDRESS: Same as above\n\nINVENTORS:\n1. Dr. Elena Vasquez \u2014 2850 Innovation Drive, San Jose, CA 95134\n2. James T. Okafor \u2014 901 Maple Lane, Sunnyvale, CA 94086\n3. Dr. Sunita Krishnamurthy \u2014 4411 Hillview Ave, Palo Alto, CA 94304\n\nASSIGNEE: NexCore Semiconductor Corporation (100%)\n\nRELATED APPLICATIONS:\n- Continuation-in-part of U.S. Application No. 17/841,002, filed June 15, 2022\n- Claims priority to Provisional Application No. 63/298,761, filed January 12, 2023\n\nFIELD OF THE INVENTION:\nThe present invention relates to computer architecture, and more particularly to cache memory management systems employing machine learning-based prefetching with graph neural network contextual embeddings.\n\nBACKGROUND:\nCache misses remain a dominant performance bottleneck in modern processors. Conventional prefetch algorithms (stride, stream, GHB-based) fail to capture irregular access patterns in data-intensive workloads such as graph analytics, sparse linear algebra, and recommendation systems. The increasing complexity of memory access patterns driven by pointer chasing, indirect addressing, and irregular data structures demands a fundamentally new approach.\n\nExisting ML-based prefetchers, such as those disclosed in U.S. Patent 10,768,913 (Srinath et al.) and U.S. Patent 11,023,405 (Hashemi et al.), achieve improvements for regular and semi-regular access patterns but exhibit degraded performance under graph-traversal workloads. The present inventors have identified that graph neural network embeddings that capture the structural relationship between memory access sequences\u2014rather than treating accesses as a flat time series\u2014yield superior prediction accuracy.\n\nSUMMARY OF THE INVENTION:\nThe invention provides a hardware prefetch engine integrated into the memory subsystem of a processor that:\n(a) constructs a dynamic access graph from recent memory references;\n(b) computes node embeddings using a lightweight GNN executed on dedicated inference logic;\n(c) predicts future cache line addresses from the embeddings;\n(d) issues speculative prefetch requests to the L2/LLC prior to demand misses.\n\nThe system achieves a 34% reduction in LLC miss rate and a 21% improvement in IPC on graph workloads compared to the best prior-art stride+Markov hybrid prefetcher, as demonstrated in the examples.\n\nCLAIMS:\n1. A cache prefetch system comprising:\n   a prefetch engine coupled to a processor pipeline;\n   a graph construction unit configured to build a dynamic access graph from a sliding window of N most recent cache miss addresses, wherein each node represents a cache line address and each directed edge represents an observed sequential access transition;\n   a graph neural network inference unit configured to compute node embeddings of dimension D for each node in the dynamic access graph;\n   a prediction head configured to output a ranked list of K candidate prefetch addresses from the node embeddings; and\n   a prefetch queue configured to issue prefetch requests for the top-P candidates to a cache fill unit.\n\n2. The system of claim 1, wherein the graph neural network inference unit implements a two-layer GraphSAGE architecture with mean aggregation.\n\n3. The system of claim 1, wherein N is between 64 and 1024, D is between 16 and 128, K is between 4 and 64, and P is between 1 and K.\n\n4. The system of claim 1, further comprising a confidence threshold unit configured to suppress prefetch requests for candidates having predicted confidence below a programmable threshold T.\n\n5. The system of claim 1, wherein the graph construction unit operates in a streaming fashion, evicting least-recently-accessed nodes when the graph exceeds a maximum node capacity M.\n\n6. A method for cache prefetching comprising:\n   recording a sequence of cache miss addresses into a circular buffer;\n   constructing a directed graph from the buffer wherein each unique address constitutes a node and each consecutive (address_i, address_{i+1}) pair constitutes a directed edge with an edge weight incremented on each observation;\n   executing a graph neural network inference pass to compute a node embedding vector for each node;\n   ranking candidate next addresses by a dot-product similarity score between the embedding of the most recently accessed node and all other node embeddings; and\n   issuing hardware prefetch requests for the top-ranked candidates.\n\n7. The method of claim 6, wherein the graph neural network is trained offline on representative workload traces and stored as fixed-point weights in on-chip SRAM.\n\n8. The method of claim 6, further comprising dynamically adjusting the prefetch aggressiveness based on a measured memory bandwidth utilization metric.\n\nABSTRACT:\nA cache prefetch system and method employ a graph neural network (GNN) inference engine integrated into the processor memory subsystem. A dynamic access graph is constructed from recent cache miss addresses; GNN node embeddings capture structural relationships between access sequences; and a prediction head generates ranked prefetch candidates. Compared to conventional stride and Markov prefetchers, the system achieves a 34% LLC miss rate reduction and 21% IPC improvement on graph-traversal and sparse-matrix workloads. The system includes programmable confidence thresholds, bandwidth-adaptive aggressiveness control, and offline-trained fixed-point weights stored in on-chip SRAM.\n\nDRAWINGS DESCRIPTION:\nFIG. 1 \u2014 Block diagram of the adaptive prefetch engine within the processor pipeline.\nFIG. 2 \u2014 Dynamic access graph construction from a cache miss trace.\nFIG. 3 \u2014 GraphSAGE layer computation for node embedding update.\nFIG. 4 \u2014 Performance comparison: LLC miss rate across workload suites.\nFIG. 5 \u2014 IPC improvement versus baseline and prior-art prefetchers.\n\nNUMBER OF CLAIMS: 8 independent and dependent claims\nNUMBER OF DRAWING SHEETS: 5\nFILING FEE CATEGORY: Large entity\n\nATTORNEY/AGENT: Patricia L. Hennessy, Reg. No. 62,847\nFIRM: Hennessy & Park LLP, 125 Patent Row, San Jose, CA 95112\n",
+    "gold": {
+      "application_number": "18/472,391",
+      "filing_date": "2023-09-18",
+      "title": "ADAPTIVE NEURAL CACHE PREFETCHING SYSTEM WITH CONTEXTUAL GRAPH EMBEDDINGS",
+      "applicant": {
+        "name": "NexCore Semiconductor Corporation",
+        "address": "2850 Innovation Drive, San Jose, CA 95134"
+      },
+      "inventors": [
+        {
+          "name": "Dr. Elena Vasquez",
+          "address": "2850 Innovation Drive, San Jose, CA 95134"
+        },
+        {
+          "name": "James T. Okafor",
+          "address": "901 Maple Lane, Sunnyvale, CA 94086"
+        },
+        {
+          "name": "Dr. Sunita Krishnamurthy",
+          "address": "4411 Hillview Ave, Palo Alto, CA 94304"
+        }
+      ],
+      "assignee": {
+        "name": "NexCore Semiconductor Corporation",
+        "ownership_pct": 100
+      },
+      "related_applications": [
+        {
+          "type": "Continuation-in-part",
+          "application_number": "17/841,002",
+          "filing_date": "2022-06-15"
+        },
+        {
+          "type": "Priority",
+          "application_number": "63/298,761",
+          "filing_date": "2023-01-12"
+        }
+      ],
+      "field_of_invention": "computer architecture, cache memory management systems employing machine learning-based prefetching with graph neural network contextual embeddings",
+      "claims": [
+        {
+          "claim_number": 1,
+          "type": "independent",
+          "text": "A cache prefetch system comprising: a prefetch engine coupled to a processor pipeline; a graph construction unit configured to build a dynamic access graph from a sliding window of N most recent cache miss addresses; a graph neural network inference unit configured to compute node embeddings of dimension D; a prediction head configured to output a ranked list of K candidate prefetch addresses; and a prefetch queue configured to issue prefetch requests for the top-P candidates."
+        },
+        {
+          "claim_number": 2,
+          "type": "dependent",
+          "depends_on": 1,
+          "text": "The system of claim 1, wherein the graph neural network inference unit implements a two-layer GraphSAGE architecture with mean aggregation."
+        },
+        {
+          "claim_number": 3,
+          "type": "dependent",
+          "depends_on": 1,
+          "text": "The system of claim 1, wherein N is between 64 and 1024, D is between 16 and 128, K is between 4 and 64, and P is between 1 and K."
+        },
+        {
+          "claim_number": 4,
+          "type": "dependent",
+          "depends_on": 1,
+          "text": "The system of claim 1, further comprising a confidence threshold unit configured to suppress prefetch requests for candidates having predicted confidence below a programmable threshold T."
+        },
+        {
+          "claim_number": 5,
+          "type": "dependent",
+          "depends_on": 1,
+          "text": "The system of claim 1, wherein the graph construction unit operates in a streaming fashion, evicting least-recently-accessed nodes when the graph exceeds a maximum node capacity M."
+        },
+        {
+          "claim_number": 6,
+          "type": "independent",
+          "text": "A method for cache prefetching comprising: recording a sequence of cache miss addresses into a circular buffer; constructing a directed graph; executing a graph neural network inference pass; ranking candidate next addresses by dot-product similarity score; and issuing hardware prefetch requests for the top-ranked candidates."
+        },
+        {
+          "claim_number": 7,
+          "type": "dependent",
+          "depends_on": 6,
+          "text": "The method of claim 6, wherein the graph neural network is trained offline on representative workload traces and stored as fixed-point weights in on-chip SRAM."
+        },
+        {
+          "claim_number": 8,
+          "type": "dependent",
+          "depends_on": 6,
+          "text": "The method of claim 6, further comprising dynamically adjusting the prefetch aggressiveness based on a measured memory bandwidth utilization metric."
+        }
+      ],
+      "num_claims": 8,
+      "num_drawing_sheets": 5,
+      "filing_fee_category": "Large entity",
+      "attorney": {
+        "name": "Patricia L. Hennessy",
+        "registration_number": "62,847",
+        "firm": "Hennessy & Park LLP"
+      }
+    }
+  }
+]

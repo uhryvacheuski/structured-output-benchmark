@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SupplyAgreement",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["agreement_number", "date", "supplier", "buyer", "products", "term_years", "payment_net_days", "annual_minimum_obligation_usd", "lead_time_weeks", "governing_law"],
+  "properties": {
+    "agreement_number": { "type": "string" },
+    "date": { "type": "string" },
+    "supplier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "contact_email"],
+      "properties": {
+        "name":          { "type": "string" },
+        "contact_email": { "type": "string" }
+      }
+    },
+    "buyer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "contact_name"],
+      "properties": {
+        "name":         { "type": "string" },
+        "contact_name": { "type": "string" }
+      }
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "part_number", "monthly_quantity", "unit_price_usd"],
+        "properties": {
+          "name":             { "type": "string" },
+          "part_number":      { "type": "string" },
+          "monthly_quantity": { "type": "integer" },
+          "unit_price_usd":   { "type": "number" }
+        }
+      }
+    },
+    "term_years":                    { "type": "integer" },
+    "payment_net_days":              { "type": "integer" },
+    "annual_minimum_obligation_usd": { "type": "integer" },
+    "lead_time_weeks":               { "type": "integer" },
+    "governing_law":                 { "type": "string" }
+  }
+}

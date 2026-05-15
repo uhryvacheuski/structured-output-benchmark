@@ -1,0 +1,14 @@
+{
+  "meeting_id": "BOD-2025-Q1-003",
+  "company": "Axiom BioTech Inc.",
+  "date": "2025-02-19",
+  "quorum_achieved": true,
+  "directors_present": ["Dr. Maya Steinberg", "Robert Tran", "Alicia Mbeki", "Prof. James Holloway"],
+  "directors_absent": ["Marcus Bell"],
+  "resolutions": [
+    { "item": "ITEM 1",  "description": "Approval of previous minutes (BOD-2025-Q1-002)", "outcome": "Unanimously approved as amended" },
+    { "item": "ITEM 3",  "description": "Phase 2 clinical trial additional funding $3.2M", "outcome": "Authorized" },
+    { "item": "ITEM 5",  "description": "2025 equity incentive pool expansion by 2.5%",     "outcome": "Approved 4-0 (one abstention)" }
+  ],
+  "next_meeting_date": "2025-05-14"
+}

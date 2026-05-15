@@ -1,0 +1,66 @@
+SUMMARY OF PROPOSED TERMS AND CONDITIONS
+SERIES B PREFERRED STOCK FINANCING
+
+TERM SHEET — NON-BINDING
+
+Company: Cascade AI Inc. (Delaware C-Corp)
+Date: March 5, 2025
+Lead Investor: Apex Ventures Fund IV, LP
+Co-Investors: Greenfield Capital Partners, TechFounders Fund II
+Legal Counsel (Investor): Cooley LLP (Palo Alto)
+Legal Counsel (Company): Wilson Sonsini Goodrich & Rosati LLP
+
+FINANCING SUMMARY:
+  Round: Series B
+  Total Round Size: $45,000,000
+  Lead: Apex Ventures Fund IV — $25,000,000
+  Co-Investors: Greenfield Capital — $12,000,000 | TechFounders Fund II — $8,000,000
+  Pre-Money Valuation: $180,000,000 (fully diluted)
+  Post-Money Valuation: $225,000,000
+  Price Per Share: $12.48 (Series B Preferred)
+  Option Pool Refresh: Increase unallocated option pool to 12% post-closing
+
+SECURITY:
+  Type: Series B Convertible Preferred Stock
+  Conversion: 1:1 to Common at holder's option; automatic conversion upon qualified IPO
+    (> $200M at > $25/share)
+  Dividend: Non-cumulative 8% preferred dividend; payable only when declared
+  Liquidation Preference: 1× non-participating preferred liquidation preference
+
+PROTECTIVE PROVISIONS (require Series B majority approval):
+  - Amendments to Certificate of Incorporation or Bylaws adverse to Series B
+  - Authorization of new equity class senior to Series B
+  - Merger, acquisition, or asset sale > $50M
+  - Incurrence of debt > $5M
+
+BOARD OF DIRECTORS (post-closing, 7 seats):
+  - 2 Common Directors (elected by common stockholders)
+  - 2 Series B Directors: 1 Apex Ventures designee (Priya Mehta), 1 Greenfield designee
+  - 1 Series A Director (existing)
+  - 1 Independent Director (mutually agreed)
+  - CEO (ex officio)
+
+FOUNDER VESTING (acceleration):
+  Single-trigger acceleration: 25% upon change of control
+  Double-trigger acceleration: 100% upon change of control + involuntary termination
+
+INFORMATION RIGHTS:
+  Quarterly unaudited financials within 45 days of quarter end.
+  Annual audited financials within 90 days of fiscal year end.
+  Annual operating plan and budget 30 days prior to fiscal year start.
+
+USE OF PROCEEDS:
+  50% — Product development and engineering headcount expansion
+  30% — Sales & marketing
+  15% — General & administrative
+  5% — Working capital reserve
+
+CLOSING CONDITIONS:
+  Completion of satisfactory legal, financial, and technical due diligence.
+  Executed definitive agreements.
+  Board approval.
+  Target closing: April 15, 2025.
+
+EXCLUSIVITY: 30-day no-shop from signing.
+GOVERNING LAW: State of Delaware.
+EXPIRY: This term sheet expires March 20, 2025 if not countersigned.

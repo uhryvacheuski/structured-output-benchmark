@@ -1,0 +1,26 @@
+FUTURE STACK PODCAST
+
+Episode: 214
+Title: "The Quiet Revolution in Database Internals"
+Published: 2024-11-06
+Duration: 1 hour 18 minutes
+Season: 9
+
+Host: Priya Mehta
+
+Guests:
+  1. Jamie Holloway — Staff Engineer at NeonDB (jamie@neondb.com)
+  2. Dr. Carlos Ibáñez — Database researcher, Stanford Systems Lab
+
+Sponsors:
+  - Render (render.com) — deploy in seconds
+  - Depot (depot.dev) — faster Docker builds
+
+Show Notes:
+Jamie and Carlos walk through how modern cloud databases have decoupled storage from
+compute to allow near-instant branching, snapshotting, and serverless cold-start.
+Topics include the Bw-tree, LSM tuning, disaggregated storage, and DuckDB's columnar
+execution model.
+
+RSS Feed: https://futurestackpod.com/rss
+Apple Podcasts: https://podcasts.apple.com/us/podcast/future-stack/id1082938821

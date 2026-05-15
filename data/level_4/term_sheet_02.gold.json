@@ -1,0 +1,78 @@
+{
+  "company_name": "Cascade AI Inc.",
+  "state_of_incorporation": "Delaware",
+  "term_sheet_date": "2025-03-05",
+  "lead_investor": "Apex Ventures Fund IV, LP",
+  "co_investors": ["Greenfield Capital Partners", "TechFounders Fund II"],
+  "investor_legal_counsel": "Cooley LLP",
+  "company_legal_counsel": "Wilson Sonsini Goodrich & Rosati LLP",
+  "financing_summary": {
+    "round": "Series B",
+    "total_round_size_usd": 45000000,
+    "lead_investment_usd": 25000000,
+    "co_investor_allocations": [
+      { "investor": "Greenfield Capital", "amount_usd": 12000000 },
+      { "investor": "TechFounders Fund II", "amount_usd": 8000000 }
+    ],
+    "pre_money_valuation_usd": 180000000,
+    "post_money_valuation_usd": 225000000,
+    "price_per_share_usd": 12.48,
+    "option_pool_refresh_pct": 12
+  },
+  "security": {
+    "type": "Series B Convertible Preferred Stock",
+    "conversion_ratio": "1:1",
+    "auto_conversion_ipo_threshold_usd": 200000000,
+    "auto_conversion_ipo_price_usd": 25,
+    "dividend_pct": 8,
+    "dividend_cumulative": false,
+    "liquidation_preference_multiple": 1,
+    "liquidation_participating": false
+  },
+  "protective_provisions": [
+    "Amendments to Certificate of Incorporation or Bylaws adverse to Series B",
+    "Authorization of new equity class senior to Series B",
+    "Merger, acquisition, or asset sale > $50M",
+    "Incurrence of debt > $5M"
+  ],
+  "board_of_directors": {
+    "total_seats": 7,
+    "seats": [
+      { "role": "Common Director", "elected_by": "common stockholders" },
+      { "role": "Common Director", "elected_by": "common stockholders" },
+      { "role": "Series B Director", "elected_by": "Series B", "designee": "Priya Mehta" },
+      { "role": "Series B Director", "elected_by": "Series B" },
+      { "role": "Series A Director", "elected_by": "Series A" },
+      { "role": "Independent Director", "elected_by": "mutual agreement" },
+      { "role": "CEO", "elected_by": "ex officio" }
+    ]
+  },
+  "founder_vesting": {
+    "single_trigger_pct": 25,
+    "single_trigger_condition": "change of control",
+    "double_trigger_pct": 100,
+    "double_trigger_condition": "change of control + involuntary termination"
+  },
+  "information_rights": {
+    "quarterly_financials_days": 45,
+    "annual_financials_days": 90,
+    "annual_plan_days_before_fy": 30
+  },
+  "use_of_proceeds": [
+    { "category": "Product development and engineering headcount expansion", "pct": 50 },
+    { "category": "Sales & marketing", "pct": 30 },
+    { "category": "General & administrative", "pct": 15 },
+    { "category": "Working capital reserve", "pct": 5 }
+  ],
+  "closing_conditions": {
+    "target_closing_date": "2025-04-15",
+    "conditions": [
+      "Completion of satisfactory legal, financial, and technical due diligence",
+      "Executed definitive agreements",
+      "Board approval"
+    ]
+  },
+  "exclusivity_days": 30,
+  "governing_law": "Delaware",
+  "expiry_date": "2025-03-20"
+}

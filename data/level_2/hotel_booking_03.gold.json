@@ -1,0 +1,18 @@
+{
+  "confirmation_number": "HBK-9920441",
+  "hotel_name": "The Grand Meridian Hotel",
+  "check_in": "2025-03-07",
+  "check_out": "2025-03-10",
+  "nights": 3,
+  "guest": {
+    "name": "Olivia Nakamura",
+    "email": "o.nakamura@gmail.com"
+  },
+  "room": {
+    "type": "Deluxe Ocean View King",
+    "bed_type": "King",
+    "has_balcony": true,
+    "floor": 8
+  },
+  "total_usd": 1122.24
+}

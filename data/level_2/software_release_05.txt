@@ -1,0 +1,29 @@
+RELEASE NOTES
+
+Package: velox-db
+Version: 3.7.2
+Release Date: 2024-10-15
+License: Apache-2.0
+Repository: https://github.com/velox-org/velox-db
+
+CHANGELOG:
+
+[FIXED]
+- Corrected off-by-one error in range scan iterator causing last key to be omitted
+- Fixed memory leak in WAL replay on crash recovery path
+- Resolved race condition in compaction scheduler under high write load
+
+[CHANGED]
+- Increased default bloom filter false-positive rate from 1% to 0.5% for improved read performance
+- WAL sync interval now configurable via `wal_sync_ms` (default: 100ms)
+
+[ADDED]
+- New `VACUUM ANALYZE` command for statistics collection without full compaction
+- Read-replica support via streaming replication protocol (beta)
+
+COMPATIBILITY:
+Requires Go 1.22 or later.
+Breaking change: removed deprecated `DB.BatchWrite()` API; use `DB.WriteBatch()` instead.
+
+Maintainers: core-team@velox-org.com
+Minimum supported OS: Linux 5.4+, macOS 13+

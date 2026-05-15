@@ -1,0 +1,21 @@
+{
+  "order_number": "SGR-20241107-0441",
+  "date": "2024-11-07 19:48",
+  "table_number": 9,
+  "covers": 3,
+  "items": [
+    { "name": "Miso Soup",                   "quantity": 1, "amount_usd": 4.50 },
+    { "name": "Edamame",                     "quantity": 2, "amount_usd": 9.00 },
+    { "name": "Salmon Sashimi (8 pcs)",      "quantity": 1, "amount_usd": 22.00 },
+    { "name": "Spicy Tuna Roll (8 pcs)",     "quantity": 1, "amount_usd": 16.50 },
+    { "name": "Extra wasabi",                "quantity": 1, "amount_usd": 0.50 },
+    { "name": "Chicken Teriyaki Bento",      "quantity": 1, "amount_usd": 19.75 },
+    { "name": "Swap rice for salad",         "quantity": 1, "amount_usd": 1.00 },
+    { "name": "Green Tea (pot)",             "quantity": 1, "amount_usd": 6.00 },
+    { "name": "Sake (house, 180ml)",         "quantity": 1, "amount_usd": 11.00 }
+  ],
+  "subtotal_usd": 90.25,
+  "service_charge_usd": 16.25,
+  "tax_usd": 9.49,
+  "total_usd": 115.99
+}

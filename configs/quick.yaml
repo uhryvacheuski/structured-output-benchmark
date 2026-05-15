@@ -1,0 +1,17 @@
+name: quick
+# Smoke run: ~1 pair from level 1, two cheap models, one impl per track. < $0.05 total.
+trials: 1
+levels: [1]
+models:
+  - claude-haiku-4-5
+  - gpt-4.1-mini
+impls:
+  - vanilla/anthropic
+  - vanilla/openai
+  - framework/instructor
+  - format/json
+pairs:
+  - level1/receipt_coffee_01
+resume: true
+streaming: true
+concurrency_per_provider: 2

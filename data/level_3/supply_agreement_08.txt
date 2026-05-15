@@ -1,0 +1,37 @@
+SUPPLY AGREEMENT
+
+Agreement Number: SA-2025-MFG-00182
+Date: January 30, 2025
+
+SUPPLIER: Tanaka Precision Components Ltd.
+  Address: 3-8-12 Shibuya, Tokyo, 150-0002, Japan
+  Contact: Kenji Watanabe (k.watanabe@tanaka-precision.co.jp)
+
+BUYER: Veridian Robotics Inc.
+  Address: 4000 Robotics Way, Pittsburgh, PA 15213
+  Contact: Supply Chain Manager Lena Hofmann (l.hofmann@veridianrobotics.com)
+
+PRODUCTS AND PRICING (all prices in USD, DDP Pittsburgh):
+  1. Servo Motor SM-2040 (Part #TK-SM2040): Qty 2,000 units/month | Unit Price: $47.50
+  2. Encoder Module EN-800 (Part #TK-EN800): Qty 2,000 units/month | Unit Price: $12.20
+  3. Motor Driver MD-150A (Part #TK-MD150A): Qty 1,500 units/month | Unit Price: $31.75
+
+TERM: 2 years from effective date, with option to renew for 1 additional year upon
+30 days' notice.
+
+PAYMENT TERMS: Net 45 from invoice date. 1.5% per month interest on overdue amounts.
+
+MINIMUM ORDER QUANTITY: 12-month rolling purchase obligation of USD $2,100,000 in
+aggregate. Shortfall penalty: 5% of unmet obligation.
+
+QUALITY:
+  Defect Rate Target: < 0.5%
+  Incoming inspection: Veridian reserves the right to reject lots with defect > 1%.
+  RMA process: Supplier replaces defective units within 21 days, no charge.
+
+LEAD TIME: 8 weeks from purchase order to warehouse delivery.
+
+PRICE ADJUSTMENT: Prices fixed for Year 1. Year 2 subject to mutual negotiation;
+if no agreement, supplier may adjust up to 3% CPI-indexed increase.
+
+GOVERNING LAW: Laws of the State of Pennsylvania, USA.

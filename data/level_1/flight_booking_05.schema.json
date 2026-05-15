@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FlightBooking",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["booking_reference", "passenger_name", "flight_number", "origin_iata", "destination_iata", "departure_datetime", "seat", "total_charged_cad", "status"],
+  "properties": {
+    "booking_reference":   { "type": "string" },
+    "passenger_name":      { "type": "string" },
+    "flight_number":       { "type": "string" },
+    "origin_iata":         { "type": "string" },
+    "destination_iata":    { "type": "string" },
+    "departure_datetime":  { "type": "string" },
+    "seat":                { "type": "string" },
+    "total_charged_cad":   { "type": "number" },
+    "status":              { "type": "string" }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CommercialLease",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["lease_id", "landlord", "tenant", "premises", "term", "first_year_monthly_rent_usd", "free_rent_months", "security_deposit_usd", "tenant_improvement_allowance_usd", "renewal_options", "governing_law"],
+  "properties": {
+    "lease_id": { "type": "string" },
+    "landlord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entity", "address", "representative", "contact_email"],
+      "properties": {
+        "entity":          { "type": "string" },
+        "address":         { "type": "string" },
+        "representative":  { "type": "string" },
+        "contact_email":   { "type": "string" }
+      }
+    },
+    "tenant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entity", "representative", "contact_email"],
+      "properties": {
+        "entity":         { "type": "string" },
+        "representative": { "type": "string" },
+        "contact_email":  { "type": "string" }
+      }
+    },
+    "premises": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["address", "suite", "rentable_sqft", "floor"],
+      "properties": {
+        "address":       { "type": "string" },
+        "suite":         { "type": "string" },
+        "rentable_sqft": { "type": "integer" },
+        "floor":         { "type": "integer" }
+      }
+    },
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commencement", "expiration", "initial_years"],
+      "properties": {
+        "commencement":  { "type": "string" },
+        "expiration":    { "type": "string" },
+        "initial_years": { "type": "integer" }
+      }
+    },
+    "first_year_monthly_rent_usd": { "type": "number" },
+    "free_rent_months":            { "type": "integer" },
+    "security_deposit_usd":        { "type": "number" },
+    "tenant_improvement_allowance_usd": { "type": "number" },
+    "renewal_options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["term_years", "notice_months"],
+        "properties": {
+          "term_years":    { "type": "integer" },
+          "notice_months": { "type": "integer" }
+        }
+      }
+    },
+    "governing_law": { "type": "string" }
+  }
+}

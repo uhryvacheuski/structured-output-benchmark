@@ -1,0 +1,162 @@
+# Model registry. Add an entry per model you want to benchmark.
+# `frameworks` lists which framework implementations support this model.
+# Prices are USD per 1M tokens; update when providers change them.
+models:
+
+  # ---- Anthropic ----
+  - id: claude-sonnet-4-6
+    provider: anthropic
+    provider_model_id: claude-sonnet-4-6
+    pricing: { input_per_mtok: 3.00, output_per_mtok: 15.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: claude-haiku-4-5
+    provider: anthropic
+    provider_model_id: claude-haiku-4-5-20251001
+    pricing: { input_per_mtok: 0.80, output_per_mtok: 4.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  # ---- OpenAI ----
+  - id: gpt-5.5
+    provider: openai
+    provider_model_id: gpt-5.5-2026-04-23
+    pricing: { input_per_mtok: 5.00, output_per_mtok: 30.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-5.4
+    provider: openai
+    provider_model_id: gpt-5.4-2026-03-05
+    pricing: { input_per_mtok: 2.50, output_per_mtok: 15.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-5.4-mini
+    provider: openai
+    provider_model_id: gpt-5.4-mini-2026-03-17
+    pricing: { input_per_mtok: 0.75, output_per_mtok: 4.50 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-5.4-nano
+    provider: openai
+    provider_model_id: gpt-5.4-nano-2026-03-17
+    pricing: { input_per_mtok: 0.20, output_per_mtok: 1.25 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-5
+    provider: openai
+    provider_model_id: gpt-5-2025-08-07
+    pricing: { input_per_mtok: 8.00, output_per_mtok: 32.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-5-mini
+    provider: openai
+    provider_model_id: gpt-5-mini-2025-08-07
+    pricing: { input_per_mtok: 0.25, output_per_mtok: 2.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-5-nano
+    provider: openai
+    provider_model_id: gpt-5-nano-2025-08-07
+    pricing: { input_per_mtok: 0.05, output_per_mtok: 0.40 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-4.1
+    provider: openai
+    provider_model_id: gpt-4.1
+    pricing: { input_per_mtok: 2.00, output_per_mtok: 8.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gpt-4.1-mini
+    provider: openai
+    provider_model_id: gpt-4.1-mini
+    pricing: { input_per_mtok: 0.40, output_per_mtok: 1.60 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  # ---- OpenAI (Responses API — reasoning "pro" models) ----
+  # These models are only available via the Responses API endpoint,
+  # not Chat Completions. Uses vanilla/openai-responses implementation.
+  - id: gpt-5.5-pro
+    provider: openai_responses
+    provider_model_id: gpt-5.5-pro-2026-04-23
+    pricing: { input_per_mtok: 30.00, output_per_mtok: 180.00 }
+    frameworks: []
+
+  - id: gpt-5.4-pro
+    provider: openai_responses
+    provider_model_id: gpt-5.4-pro-2026-03-05
+    pricing: { input_per_mtok: 30.00, output_per_mtok: 180.00 }
+    frameworks: []
+
+  # ---- Google ----
+  - id: gemini-2.5-pro
+    provider: google
+    provider_model_id: gemini-2.5-pro
+    pricing: { input_per_mtok: 1.25, output_per_mtok: 5.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: gemini-2.5-flash
+    provider: google
+    provider_model_id: gemini-2.5-flash
+    pricing: { input_per_mtok: 0.075, output_per_mtok: 0.30 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  # ---- OpenRouter — open-weight frontier models --------------------------------
+  # All routed via openrouter provider
+  - id: openrouter/kimi-k2.6
+    provider: openrouter
+    provider_model_id: moonshotai/kimi-k2.6
+    pricing: { input_per_mtok: 0.73, output_per_mtok: 3.49 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/mimo-v2.5-pro
+    provider: openrouter
+    provider_model_id: xiaomi/mimo-v2.5-pro
+    pricing: { input_per_mtok: 1.00, output_per_mtok: 3.00 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/deepseek-v4-pro
+    provider: openrouter
+    provider_model_id: deepseek/deepseek-v4-pro
+    pricing: { input_per_mtok: 0.435, output_per_mtok: 0.87 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/glm-5.1
+    provider: openrouter
+    provider_model_id: z-ai/glm-5.1
+    pricing: { input_per_mtok: 0.98, output_per_mtok: 3.08 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/minimax-m2.7
+    provider: openrouter
+    provider_model_id: minimax/minimax-m2.7
+    pricing: { input_per_mtok: 0.28, output_per_mtok: 1.20 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/deepseek-v4-flash
+    provider: openrouter
+    provider_model_id: deepseek/deepseek-v4-flash
+    pricing: { input_per_mtok: 0.112, output_per_mtok: 0.224 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/qwen3.5-397b-a17b
+    provider: openrouter
+    provider_model_id: qwen/qwen3.5-397b-a17b
+    pricing: { input_per_mtok: 0.39, output_per_mtok: 2.34 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/mistral-medium-3.5
+    provider: openrouter
+    provider_model_id: mistralai/mistral-medium-3-5
+    pricing: { input_per_mtok: 1.50, output_per_mtok: 7.50 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/gemma-4-31b
+    provider: openrouter
+    provider_model_id: google/gemma-4-31b-it
+    pricing: { input_per_mtok: 0.12, output_per_mtok: 0.37 }
+    frameworks: [instructor, pydantic_ai, langchain]
+
+  - id: openrouter/gpt-oss-120b
+    provider: openrouter
+    provider_model_id: openai/gpt-oss-120b
+    pricing: { input_per_mtok: 0.039, output_per_mtok: 0.18 }
+    frameworks: [instructor, pydantic_ai, langchain]

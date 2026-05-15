@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EmploymentContract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["employer", "employee", "position", "start_date", "compensation", "equity", "benefits", "termination_notice_days", "governing_law"],
+  "properties": {
+    "employer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "address"],
+      "properties": {
+        "name":    { "type": "string" },
+        "address": { "type": "string" }
+      }
+    },
+    "employee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "address"],
+      "properties": {
+        "name":    { "type": "string" },
+        "address": { "type": "string" }
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "reports_to", "team_size"],
+      "properties": {
+        "title":      { "type": "string" },
+        "reports_to": { "type": "string" },
+        "team_size":  { "type": "integer" }
+      }
+    },
+    "start_date": { "type": "string" },
+    "compensation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["base_salary_usd", "bonus_target_pct", "signing_bonus_usd"],
+      "properties": {
+        "base_salary_usd":   { "type": "integer" },
+        "bonus_target_pct":  { "type": "integer" },
+        "signing_bonus_usd": { "type": "integer" }
+      }
+    },
+    "equity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["carried_interest_pct", "vesting_years", "cliff_years"],
+      "properties": {
+        "carried_interest_pct": { "type": "number" },
+        "vesting_years":        { "type": "integer" },
+        "cliff_years":          { "type": "integer" }
+      }
+    },
+    "benefits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vacation_days", "401k_match_pct", "professional_dev_usd"],
+      "properties": {
+        "vacation_days":       { "type": "integer" },
+        "401k_match_pct":      { "type": "integer" },
+        "professional_dev_usd":{ "type": "integer" }
+      }
+    },
+    "termination_notice_days": { "type": "integer" },
+    "governing_law":            { "type": "string" }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PaperAbstract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "authors", "venue", "submission_id", "accepted_date", "code_url"],
+  "properties": {
+    "title":         { "type": "string" },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "affiliation", "email"],
+        "properties": {
+          "name":        { "type": "string" },
+          "affiliation": { "type": "string" },
+          "email":       { "type": "string" }
+        }
+      }
+    },
+    "venue":          { "type": "string" },
+    "submission_id":  { "type": "string" },
+    "accepted_date":  { "type": "string" },
+    "code_url":       { "type": "string" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mls_number": "MLS-2024-774902",
+  "price_usd": 895000,
+  "address": "312 Cedarwood Court, Boulder, CO 80302",
+  "property_details": {
+    "year_built": 2008,
+    "bedrooms": 4,
+    "bathrooms_total": 3,
+    "living_area_sqft": 2640,
+    "lot_size_acres": 0.28
+  },
+  "listing_agent": {
+    "name": "Diane Kowalski",
+    "agency": "Summit Realty Group",
+    "email": "diane.kowalski@summitrealty.com"
+  }
+}

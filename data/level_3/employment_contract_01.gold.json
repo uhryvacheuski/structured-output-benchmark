@@ -1,0 +1,33 @@
+{
+  "employer": {
+    "name": "Irongate Capital Partners LP",
+    "address": "280 Park Avenue, New York, NY 10017"
+  },
+  "employee": {
+    "name": "Naomi Osei-Bonsu",
+    "address": "45 West 72nd Street, Apt 8D, New York, NY 10023"
+  },
+  "position": {
+    "title": "Head of Quantitative Research",
+    "reports_to": "Chief Investment Officer",
+    "team_size": 6
+  },
+  "start_date": "2025-03-01",
+  "compensation": {
+    "base_salary_usd": 340000,
+    "bonus_target_pct": 50,
+    "signing_bonus_usd": 75000
+  },
+  "equity": {
+    "carried_interest_pct": 0.25,
+    "vesting_years": 4,
+    "cliff_years": 1
+  },
+  "benefits": {
+    "vacation_days": 20,
+    "401k_match_pct": 5,
+    "professional_dev_usd": 5000
+  },
+  "termination_notice_days": 30,
+  "governing_law": "New York"
+}

@@ -1,0 +1,20 @@
+{
+  "trial_id": "CTR-2024-ONCO-0033",
+  "title": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled Trial of VTX-814 in Patients with Recurrent Platinum-Resistant Ovarian Cancer",
+  "sponsor": "Vertex Oncology Solutions Inc.",
+  "phase": 2,
+  "design": "Randomized, double-blind, placebo-controlled",
+  "primary_endpoint": "Progression-free survival (PFS) at 6 months",
+  "enrollment": {
+    "target": 120,
+    "enrolled": 104,
+    "start_date": "2024-02-01",
+    "n_sites": 8
+  },
+  "arms": [
+    { "label": "Arm A", "treatment": "VTX-814 200 mg oral BID + standard supportive care" },
+    { "label": "Arm B", "treatment": "Placebo + standard supportive care" }
+  ],
+  "status": "Active — enrollment complete, follow-up ongoing",
+  "projected_final_readout": "June 2025"
+}

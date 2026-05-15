@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ParcelTracking",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tracking_number", "service", "weight_kg", "shipped_date", "estimated_delivery", "current_status", "last_scan_location"],
+  "properties": {
+    "tracking_number":     { "type": "string" },
+    "service":             { "type": "string" },
+    "weight_kg":           { "type": "number" },
+    "shipped_date":        { "type": "string" },
+    "estimated_delivery":  { "type": "string" },
+    "current_status":      { "type": "string" },
+    "last_scan_location":  { "type": "string" }
+  }
+}

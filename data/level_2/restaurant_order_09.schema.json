@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RestaurantOrder",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["order_number", "date", "table_number", "covers", "items", "subtotal_usd", "service_charge_usd", "tax_usd", "total_usd"],
+  "properties": {
+    "order_number":       { "type": "string" },
+    "date":               { "type": "string" },
+    "table_number":       { "type": "integer" },
+    "covers":             { "type": "integer" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "quantity", "amount_usd"],
+        "properties": {
+          "name":       { "type": "string" },
+          "quantity":   { "type": "integer" },
+          "amount_usd": { "type": "number" }
+        }
+      }
+    },
+    "subtotal_usd":        { "type": "number" },
+    "service_charge_usd":  { "type": "number" },
+    "tax_usd":             { "type": "number" },
+    "total_usd":           { "type": "number" }
+  }
+}

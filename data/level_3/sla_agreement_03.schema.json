@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ServiceLevelAgreement",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["agreement_id", "effective_date", "expiry_date", "contract_value_usd", "provider", "client", "availability_pct", "rto_hours", "rpo_hours", "incident_response", "penalty_cap_pct"],
+  "properties": {
+    "agreement_id":       { "type": "string" },
+    "effective_date":     { "type": "string" },
+    "expiry_date":        { "type": "string" },
+    "contract_value_usd": { "type": "integer" },
+    "provider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["company", "contact_name", "contact_email"],
+      "properties": {
+        "company":       { "type": "string" },
+        "contact_name":  { "type": "string" },
+        "contact_email": { "type": "string" }
+      }
+    },
+    "client": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["company", "contact_name", "contact_email"],
+      "properties": {
+        "company":       { "type": "string" },
+        "contact_name":  { "type": "string" },
+        "contact_email": { "type": "string" }
+      }
+    },
+    "availability_pct": { "type": "number" },
+    "rto_hours":        { "type": "integer" },
+    "rpo_hours":        { "type": "integer" },
+    "incident_response": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["severity", "acknowledge_minutes", "resolution_hours"],
+        "properties": {
+          "severity":            { "type": "string" },
+          "acknowledge_minutes": { "type": "integer" },
+          "resolution_hours":    { "type": "number" }
+        }
+      }
+    },
+    "penalty_cap_pct": { "type": "integer" }
+  }
+}

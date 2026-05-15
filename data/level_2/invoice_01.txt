@@ -1,0 +1,33 @@
+INVOICE
+
+Invoice Number: INV-2024-0831
+Issue Date: 2024-10-28
+Due Date: 2024-11-27
+
+FROM:
+Pixel & Craft Studio
+18 Harbor Lane, San Francisco, CA 94107
+hello@pixelcraft.studio
+VAT ID: US-CA-7829103
+
+TO:
+Brightmore Digital Agency
+Attn: Thomas Eriksson
+200 Mission Street, Suite 900, San Francisco, CA 94105
+billing@brightmore.com
+
+SERVICES RENDERED:
+
+# | Description                        | Qty | Unit Price | Amount
+1   Brand Identity Package               1     $2,800.00   $2,800.00
+2   Website Mockups (5 screens)          1     $1,500.00   $1,500.00
+3   Motion Graphics — Logo Animation     2     $450.00     $900.00
+
+SUBTOTAL:                                                  $5,200.00
+DISCOUNT (10%):                                             -$520.00
+TAX (8.625%):                                               $400.99
+TOTAL DUE:                                                 $5,080.99
+
+Payment Terms: Net 30
+Bank: Pacific West Bank | Account: 8812044 | Routing: 121140399
+Reference: PXC-BMD-Q4-2024

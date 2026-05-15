@@ -1,0 +1,40 @@
+CLINICAL TRIAL SUMMARY REPORT
+
+Trial ID: CTR-2024-ONCO-0033
+Title: A Phase 2, Randomized, Double-Blind, Placebo-Controlled Trial of VTX-814 in
+Patients with Recurrent Platinum-Resistant Ovarian Cancer
+Sponsor: Vertex Oncology Solutions Inc.
+Principal Investigator: Dr. Constance Murray, MD, PhD
+Institution: Dana-Farber Cancer Institute, Boston, MA
+IND Number: 128-441
+EudraCT: 2024-001182-31
+
+STUDY DESIGN:
+  Phase: 2
+  Design: Randomized, double-blind, placebo-controlled
+  Arms: 2 (1:1 randomization)
+    Arm A: VTX-814 200 mg oral BID + standard supportive care
+    Arm B: Placebo + standard supportive care
+  Blinding: Double-blind (sponsor, investigators, patients)
+
+ENDPOINTS:
+  Primary: Progression-free survival (PFS) at 6 months
+  Secondary: Overall response rate (ORR), overall survival (OS), safety
+
+ENROLLMENT:
+  Target: 120 patients | Enrolled: 104 patients
+  Enrollment Start: 2024-02-01
+  Enrollment Completion (projected): 2024-09-15
+  Sites: 8 academic medical centers in the US
+
+INTERIM ANALYSIS (Data cut-off: September 30, 2024):
+  Enrolled: 104 patients | Evaluable: 98
+  Arm A (VTX-814): 6-month PFS rate 41% (95% CI: 29–53%)
+  Arm B (Placebo): 6-month PFS rate 18% (95% CI: 9–30%)
+  ORR (Arm A): 28%; ORR (Arm B): 7%
+  Grade 3/4 adverse events (Arm A): 22%; (Arm B): 11%
+
+STATUS: Active — enrollment complete, follow-up ongoing
+DSMB Review: October 15, 2024 — trial continuation recommended
+
+PROJECTED FINAL READ-OUT: June 2025

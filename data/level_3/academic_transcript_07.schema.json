@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AcademicTranscript",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["institution", "student_name", "student_id", "program", "cumulative_gpa", "credits_earned", "expected_graduation", "recent_semesters", "honors"],
+  "properties": {
+    "institution":          { "type": "string" },
+    "student_name":         { "type": "string" },
+    "student_id":           { "type": "string" },
+    "program":              { "type": "string" },
+    "cumulative_gpa":       { "type": "number" },
+    "credits_earned":       { "type": "integer" },
+    "expected_graduation":  { "type": "string" },
+    "recent_semesters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "gpa", "credits"],
+        "properties": {
+          "name":    { "type": "string" },
+          "gpa":     { "type": "number" },
+          "credits": { "type": "integer" }
+        }
+      }
+    },
+    "honors": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PatentApplication",
+  "type": "object",
+  "required": [
+    "application_number",
+    "filing_date",
+    "title",
+    "applicant",
+    "inventors",
+    "assignee",
+    "related_applications",
+    "field_of_invention",
+    "claims",
+    "num_claims",
+    "num_drawing_sheets",
+    "filing_fee_category",
+    "attorney"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "application_number": { "type": "string" },
+    "filing_date": { "type": "string", "format": "date" },
+    "title": { "type": "string" },
+    "applicant": {
+      "type": "object",
+      "required": ["name", "address"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "address": { "type": "string" }
+      }
+    },
+    "inventors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "address"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "address": { "type": "string" }
+        }
+      }
+    },
+    "assignee": {
+      "type": "object",
+      "required": ["name", "ownership_pct"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "ownership_pct": { "type": "number" }
+      }
+    },
+    "related_applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "application_number"],
+        "additionalProperties": false,
+        "properties": {
+          "type": { "type": "string" },
+          "application_number": { "type": "string" },
+          "filing_date": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "field_of_invention": { "type": "string" },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_number", "type", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "claim_number": { "type": "integer" },
+          "type": { "type": "string", "enum": ["independent", "dependent"] },
+          "depends_on": { "type": "integer" },
+          "text": { "type": "string" }
+        }
+      }
+    },
+    "num_claims": { "type": "integer" },
+    "num_drawing_sheets": { "type": "integer" },
+    "filing_fee_category": { "type": "string" },
+    "attorney": {
+      "type": "object",
+      "required": ["name", "registration_number", "firm"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "registration_number": { "type": "string" },
+        "firm": { "type": "string" }
+      }
+    }
+  }
+}

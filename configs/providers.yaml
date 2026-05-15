@@ -1,0 +1,29 @@
+# Per-provider settings consumed by the runner. Rate limits are conservative defaults;
+# bump them up if your account has higher tiers. `env_var` is the key the SDK reads.
+providers:
+  anthropic:
+    env_var: ANTHROPIC_API_KEY
+    rpm: 50          # requests / minute
+    tpm: 200000      # tokens / minute
+    concurrency: 4
+  openai:
+    env_var: OPENAI_API_KEY
+    rpm: 500
+    tpm: 800000
+    concurrency: 8
+  openai_responses:
+    env_var: OPENAI_API_KEY
+    rpm: 50           # pro models are slower; conservative limit
+    tpm: 200000
+    concurrency: 2
+  google:
+    env_var: GOOGLE_API_KEY
+    rpm: 60
+    tpm: 1000000
+    concurrency: 4
+  openrouter:
+    env_var: OPENROUTER_API_KEY
+    base_url: https://openrouter.ai/api/v1
+    rpm: 600
+    tpm: 2000000
+    concurrency: 50

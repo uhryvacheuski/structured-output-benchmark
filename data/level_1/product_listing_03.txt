@@ -1,0 +1,17 @@
+Product: AeroStream Pro Wireless Headphones
+Model: ASP-700BT
+Brand: SoundCraft
+SKU: SC-ASP700BT-BLK
+Color: Midnight Black
+
+Price: $149.99
+Condition: New
+In Stock: Yes
+Units Available: 34
+
+Battery Life: 40 hours
+Connectivity: Bluetooth 5.3
+Weight: 285g
+Warranty: 2 years
+
+Category: Electronics > Audio > Headphones

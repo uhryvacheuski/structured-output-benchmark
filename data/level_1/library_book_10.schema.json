@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LibraryBook",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "author", "publisher", "isbn13", "publication_year", "pages", "language", "is_available"],
+  "properties": {
+    "title":             { "type": "string" },
+    "author":            { "type": "string" },
+    "publisher":         { "type": "string" },
+    "isbn13":            { "type": "string" },
+    "publication_year":  { "type": "integer" },
+    "pages":             { "type": "integer" },
+    "language":          { "type": "string" },
+    "is_available":      { "type": "boolean" }
+  }
+}

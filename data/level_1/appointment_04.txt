@@ -1,0 +1,18 @@
+APPOINTMENT CONFIRMATION
+
+Patient: Marcus Webb
+Date of Birth: 1987-03-22
+Appointment Date: 2024-12-05
+Appointment Time: 2:30 PM
+Duration: 45 minutes
+
+Provider: Dr. Anita Rao
+Specialty: Dermatology
+Clinic: Clearview Skin Clinic
+Address: 450 Riverside Blvd, Chicago, IL 60601
+Phone: (312) 555-0177
+
+Reason for Visit: Annual skin check
+Confirmation Number: CLR-2024-88231
+
+Please arrive 15 minutes early and bring a valid photo ID and your insurance card.

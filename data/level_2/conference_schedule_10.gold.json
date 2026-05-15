@@ -1,0 +1,16 @@
+{
+  "session_id": "DWS25-T04",
+  "title": "Rethinking Data Contracts in Modern Microservices",
+  "track": "Data Engineering",
+  "date": "2025-04-08",
+  "start_time": "10:30 AM",
+  "end_time": "11:15 AM",
+  "duration_minutes": 45,
+  "speaker": {
+    "name": "Fumiko Asada",
+    "title": "Principal Data Architect",
+    "company": "Streamline Analytics"
+  },
+  "registration_required": false,
+  "has_live_stream": true
+}

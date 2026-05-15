@@ -1,0 +1,51 @@
+NATIONAL SCIENCE FOUNDATION — RESEARCH GRANT APPLICATION
+
+APPLICATION ID: NSF-2025-CBET-04817
+PROGRAM: Chemical, Bioengineering, Environmental, and Transport Systems (CBET)
+SOLICITATION: NSF 25-556
+
+PROJECT TITLE: Microfluidic Platform for Point-of-Care Detection of Sepsis Biomarkers
+SUBMISSION DATE: 2025-02-28
+REQUESTED PERIOD: 36 months (July 1, 2025 – June 30, 2028)
+
+PRINCIPAL INVESTIGATOR:
+  Name: Prof. Li Wei Tan
+  Title: Associate Professor of Biomedical Engineering
+  Institution: University of Michigan
+  Department: Department of Biomedical Engineering
+  Email: lwtan@umich.edu
+  ORCID: 0000-0002-8812-3741
+
+CO-INVESTIGATORS:
+  1. Dr. Samuel Adeyemi — Dept. of Microbiology, University of Michigan
+  2. Dr. Priya Nair — Dept. of Emergency Medicine, Michigan Medicine
+
+BUDGET SUMMARY:
+  Year 1: $387,400
+  Year 2: $391,200
+  Year 3: $394,900
+  Total Requested: $1,173,500
+  Cost Sharing: $45,000 (University of Michigan)
+
+ABSTRACT:
+Sepsis kills approximately 270,000 Americans annually. Delayed diagnosis — often due to
+the 24–72 hour turnaround of blood cultures — dramatically worsens outcomes. This
+project will develop a paper-microfluidic device capable of simultaneously quantifying
+five early sepsis biomarkers (procalcitonin, IL-6, CRP, lactate, and presepsin) from
+a 20 µL whole-blood sample in under 30 minutes, without laboratory infrastructure.
+Electrochemical aptamer-based sensors will be printed onto nitrocellulose substrates
+using roll-to-roll gravure printing for scalable manufacturing.
+
+INTELLECTUAL MERIT:
+This work advances the fundamental understanding of electrochemical aptamer design
+on porous substrates, a poorly characterized interface that limits sensitivity in
+paper-based biosensors.
+
+BROADER IMPACTS:
+The platform will be validated in a 200-patient emergency-department study at Michigan
+Medicine. Commercialization pathways will be pursued via the Michigan translational
+research accelerator. The project will train 2 PhD students and 4 undergraduate
+researchers from underrepresented groups.
+
+KEYWORDS: sepsis, microfluidics, point-of-care diagnostics, aptamer biosensors,
+electrochemistry, paper-based devices

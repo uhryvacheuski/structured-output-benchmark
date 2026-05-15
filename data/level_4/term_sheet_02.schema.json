@@ -1,0 +1,174 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TermSheet",
+  "type": "object",
+  "required": [
+    "company_name",
+    "state_of_incorporation",
+    "term_sheet_date",
+    "lead_investor",
+    "co_investors",
+    "investor_legal_counsel",
+    "company_legal_counsel",
+    "financing_summary",
+    "security",
+    "protective_provisions",
+    "board_of_directors",
+    "founder_vesting",
+    "information_rights",
+    "use_of_proceeds",
+    "closing_conditions",
+    "exclusivity_days",
+    "governing_law",
+    "expiry_date"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "company_name": { "type": "string" },
+    "state_of_incorporation": { "type": "string" },
+    "term_sheet_date": { "type": "string", "format": "date" },
+    "lead_investor": { "type": "string" },
+    "co_investors": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "investor_legal_counsel": { "type": "string" },
+    "company_legal_counsel": { "type": "string" },
+    "financing_summary": {
+      "type": "object",
+      "required": [
+        "round",
+        "total_round_size_usd",
+        "lead_investment_usd",
+        "pre_money_valuation_usd",
+        "post_money_valuation_usd",
+        "price_per_share_usd",
+        "option_pool_refresh_pct"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "round": { "type": "string" },
+        "total_round_size_usd": { "type": "number" },
+        "lead_investment_usd": { "type": "number" },
+        "co_investor_allocations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["investor", "amount_usd"],
+            "additionalProperties": false,
+            "properties": {
+              "investor": { "type": "string" },
+              "amount_usd": { "type": "number" }
+            }
+          }
+        },
+        "pre_money_valuation_usd": { "type": "number" },
+        "post_money_valuation_usd": { "type": "number" },
+        "price_per_share_usd": { "type": "number" },
+        "option_pool_refresh_pct": { "type": "number" }
+      }
+    },
+    "security": {
+      "type": "object",
+      "required": [
+        "type",
+        "conversion_ratio",
+        "auto_conversion_ipo_threshold_usd",
+        "auto_conversion_ipo_price_usd",
+        "dividend_pct",
+        "dividend_cumulative",
+        "liquidation_preference_multiple",
+        "liquidation_participating"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "type": "string" },
+        "conversion_ratio": { "type": "string" },
+        "auto_conversion_ipo_threshold_usd": { "type": "number" },
+        "auto_conversion_ipo_price_usd": { "type": "number" },
+        "dividend_pct": { "type": "number" },
+        "dividend_cumulative": { "type": "boolean" },
+        "liquidation_preference_multiple": { "type": "number" },
+        "liquidation_participating": { "type": "boolean" }
+      }
+    },
+    "protective_provisions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "board_of_directors": {
+      "type": "object",
+      "required": ["total_seats", "seats"],
+      "additionalProperties": false,
+      "properties": {
+        "total_seats": { "type": "integer" },
+        "seats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["role", "elected_by"],
+            "additionalProperties": false,
+            "properties": {
+              "role": { "type": "string" },
+              "elected_by": { "type": "string" },
+              "designee": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "founder_vesting": {
+      "type": "object",
+      "required": ["single_trigger_pct", "double_trigger_pct"],
+      "additionalProperties": false,
+      "properties": {
+        "single_trigger_pct": { "type": "number" },
+        "single_trigger_condition": { "type": "string" },
+        "double_trigger_pct": { "type": "number" },
+        "double_trigger_condition": { "type": "string" }
+      }
+    },
+    "information_rights": {
+      "type": "object",
+      "required": [
+        "quarterly_financials_days",
+        "annual_financials_days",
+        "annual_plan_days_before_fy"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "quarterly_financials_days": { "type": "integer" },
+        "annual_financials_days": { "type": "integer" },
+        "annual_plan_days_before_fy": { "type": "integer" }
+      }
+    },
+    "use_of_proceeds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category", "pct"],
+        "additionalProperties": false,
+        "properties": {
+          "category": { "type": "string" },
+          "pct": { "type": "number" }
+        }
+      }
+    },
+    "closing_conditions": {
+      "type": "object",
+      "required": ["target_closing_date"],
+      "additionalProperties": false,
+      "properties": {
+        "target_closing_date": { "type": "string", "format": "date" },
+        "conditions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "exclusivity_days": { "type": "integer" },
+    "governing_law": { "type": "string" },
+    "expiry_date": { "type": "string", "format": "date" }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RentalListing",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["address", "bedrooms", "bathrooms", "size_sqft", "monthly_rent_usd", "security_deposit_usd", "available_from", "lease_term_months"],
+  "properties": {
+    "address":               { "type": "string" },
+    "bedrooms":              { "type": "integer" },
+    "bathrooms":             { "type": "number" },
+    "size_sqft":             { "type": "integer" },
+    "monthly_rent_usd":      { "type": "number" },
+    "security_deposit_usd":  { "type": "number" },
+    "available_from":        { "type": "string" },
+    "lease_term_months":     { "type": "integer" }
+  }
+}

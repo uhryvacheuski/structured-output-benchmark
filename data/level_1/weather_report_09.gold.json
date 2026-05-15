@@ -1,0 +1,10 @@
+{
+  "location": "Denver, CO",
+  "issued_datetime": "2024-11-15 06:00 MST",
+  "high_f": 52,
+  "low_f": 28,
+  "conditions": "Partly cloudy with afternoon gusts",
+  "wind_speed_mph": 18,
+  "humidity_pct": 35,
+  "precipitation_chance_pct": 10
+}

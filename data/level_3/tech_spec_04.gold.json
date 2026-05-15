@@ -1,0 +1,25 @@
+{
+  "document_id": "SPEC-AUTH-2025-007",
+  "version": "2.1",
+  "status": "Approved",
+  "author": "Deepak Raghunathan",
+  "reviewer": "Mei Chen",
+  "project_name": "CloudNova Identity Platform — OAuth 2.1 Token Service Refactor",
+  "token_config": {
+    "access_token_lifetime_minutes": 15,
+    "refresh_token_lifetime_days": 30,
+    "max_sessions_per_user": 10,
+    "rotation_enabled": true
+  },
+  "performance_targets": {
+    "issuance_p99_ms": 50,
+    "validation_p99_ms": 5,
+    "throughput_rps": 5000
+  },
+  "milestones": [
+    { "name": "Design review complete",  "date": "2025-03-15" },
+    { "name": "Implementation complete", "date": "2025-05-01" },
+    { "name": "QA sign-off",             "date": "2025-05-20" },
+    { "name": "Production rollout",      "date": "2025-06-01" }
+  ]
+}

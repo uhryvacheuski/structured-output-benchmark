@@ -1,0 +1,17 @@
+{
+  "institution": "Georgia Institute of Technology",
+  "student_name": "Anika Josephine Patel",
+  "student_id": "902-44-7831",
+  "program": "B.S. Computer Science",
+  "cumulative_gpa": 3.74,
+  "credits_earned": 112,
+  "expected_graduation": "May 2025",
+  "recent_semesters": [
+    { "name": "FALL 2024 SEMESTER",   "gpa": 3.73, "credits": 15 },
+    { "name": "SPRING 2024 SEMESTER", "gpa": 3.80, "credits": 15 }
+  ],
+  "honors": [
+    "President's Undergraduate Research Award (Spring 2024)",
+    "Dean's List: Fall 2023, Spring 2024, Fall 2024"
+  ]
+}

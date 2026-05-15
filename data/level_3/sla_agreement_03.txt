@@ -1,0 +1,43 @@
+SERVICE LEVEL AGREEMENT
+
+Agreement ID: SLA-INFRA-2025-0044
+Effective Date: April 1, 2025
+Expiry Date: March 31, 2027
+Contract Value: USD $480,000 (total for 24-month term)
+
+SERVICE PROVIDER:
+  Company: NovaTech Infrastructure Services Inc.
+  Contact: Account Manager Rachel Kim (r.kim@novatech.io | +1 408-555-0204)
+  Address: 5200 Silicon Valley Blvd, San Jose, CA 95110
+
+CLIENT:
+  Company: Meridian Health Systems
+  Contact: IT Director Carlos Villanueva (c.villanueva@meridianhealth.org)
+  Address: 1800 Medical Center Drive, Sacramento, CA 95816
+
+SERVICES COVERED:
+  1. Managed Cloud Hosting (AWS us-west-2): EHR application servers + database tier
+  2. 24×7 Network Operations Center (NOC) monitoring
+  3. Automated daily backups with 30-day retention
+  4. Security patching: critical within 24 h, high within 72 h, medium within 14 days
+
+SERVICE LEVELS:
+  Availability: 99.95% monthly uptime (excluding scheduled maintenance windows)
+  Scheduled Maintenance: Maximum 4 hours per month, Sundays 02:00–06:00 PST
+  Incident Response Times:
+    - Severity 1 (system down): 15 minutes acknowledge / 1-hour resolution target
+    - Severity 2 (degraded service): 30 minutes acknowledge / 4-hour resolution target
+    - Severity 3 (minor issue): 4-hour acknowledge / 24-hour resolution target
+  RTO: 4 hours | RPO: 1 hour
+
+PENALTIES:
+  If monthly uptime falls below 99.95%: 5% service credit per 0.1% shortfall,
+  capped at 30% of the monthly fee.
+
+REPORTING:
+  Monthly uptime report by the 5th business day of the following month.
+  Quarterly business review: quarterly.
+
+ESCALATION CONTACTS:
+  Provider VP Operations: David Park (d.park@novatech.io | +1 408-555-0901)
+  Client CIO: Dr. Susan Marsh (s.marsh@meridianhealth.org)

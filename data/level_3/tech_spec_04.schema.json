@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TechSpec",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["document_id", "version", "status", "author", "reviewer", "project_name", "token_config", "performance_targets", "milestones"],
+  "properties": {
+    "document_id":   { "type": "string" },
+    "version":       { "type": "string" },
+    "status":        { "type": "string" },
+    "author":        { "type": "string" },
+    "reviewer":      { "type": "string" },
+    "project_name":  { "type": "string" },
+    "token_config": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["access_token_lifetime_minutes", "refresh_token_lifetime_days", "max_sessions_per_user", "rotation_enabled"],
+      "properties": {
+        "access_token_lifetime_minutes":  { "type": "integer" },
+        "refresh_token_lifetime_days":    { "type": "integer" },
+        "max_sessions_per_user":          { "type": "integer" },
+        "rotation_enabled":               { "type": "boolean" }
+      }
+    },
+    "performance_targets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["issuance_p99_ms", "validation_p99_ms", "throughput_rps"],
+      "properties": {
+        "issuance_p99_ms":   { "type": "integer" },
+        "validation_p99_ms": { "type": "integer" },
+        "throughput_rps":    { "type": "integer" }
+      }
+    },
+    "milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "date"],
+        "properties": {
+          "name": { "type": "string" },
+          "date": { "type": "string" }
+        }
+      }
+    }
+  }
+}

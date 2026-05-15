@@ -1,0 +1,10 @@
+{
+  "address": "77 Elmwood Drive, Apt 3B, Austin, TX 78701",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "size_sqft": 820,
+  "monthly_rent_usd": 1650.00,
+  "security_deposit_usd": 1650.00,
+  "available_from": "2025-02-01",
+  "lease_term_months": 12
+}

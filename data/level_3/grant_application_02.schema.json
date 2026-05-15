@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GrantApplication",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["application_id", "program", "project_title", "submission_date", "period_months", "principal_investigator", "co_investigators", "budget", "keywords"],
+  "properties": {
+    "application_id":  { "type": "string" },
+    "program":         { "type": "string" },
+    "project_title":   { "type": "string" },
+    "submission_date": { "type": "string" },
+    "period_months":   { "type": "integer" },
+    "principal_investigator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "title", "institution", "email", "orcid"],
+      "properties": {
+        "name":        { "type": "string" },
+        "title":       { "type": "string" },
+        "institution": { "type": "string" },
+        "email":       { "type": "string" },
+        "orcid":       { "type": "string" }
+      }
+    },
+    "co_investigators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "department"],
+        "properties": {
+          "name":       { "type": "string" },
+          "department": { "type": "string" }
+        }
+      }
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total_requested_usd", "cost_sharing_usd"],
+      "properties": {
+        "total_requested_usd": { "type": "integer" },
+        "cost_sharing_usd":    { "type": "integer" }
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

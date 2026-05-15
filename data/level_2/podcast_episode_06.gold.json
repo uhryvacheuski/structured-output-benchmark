@@ -1,0 +1,12 @@
+{
+  "episode_number": 214,
+  "title": "The Quiet Revolution in Database Internals",
+  "published_date": "2024-11-06",
+  "duration_minutes": 78,
+  "host": "Priya Mehta",
+  "guests": [
+    { "name": "Jamie Holloway",    "affiliation": "NeonDB" },
+    { "name": "Dr. Carlos Ibáñez", "affiliation": "Stanford Systems Lab" }
+  ],
+  "sponsors": ["Render", "Depot"]
+}

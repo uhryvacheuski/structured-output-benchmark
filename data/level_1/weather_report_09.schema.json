@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeatherReport",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["location", "issued_datetime", "high_f", "low_f", "conditions", "wind_speed_mph", "humidity_pct", "precipitation_chance_pct"],
+  "properties": {
+    "location":                  { "type": "string" },
+    "issued_datetime":           { "type": "string" },
+    "high_f":                    { "type": "integer" },
+    "low_f":                     { "type": "integer" },
+    "conditions":                { "type": "string" },
+    "wind_speed_mph":            { "type": "integer" },
+    "humidity_pct":              { "type": "integer" },
+    "precipitation_chance_pct":  { "type": "integer" }
+  }
+}

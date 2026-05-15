@@ -1,0 +1,23 @@
+{
+  "application_id": "NSF-2025-CBET-04817",
+  "program": "Chemical, Bioengineering, Environmental, and Transport Systems (CBET)",
+  "project_title": "Microfluidic Platform for Point-of-Care Detection of Sepsis Biomarkers",
+  "submission_date": "2025-02-28",
+  "period_months": 36,
+  "principal_investigator": {
+    "name": "Prof. Li Wei Tan",
+    "title": "Associate Professor of Biomedical Engineering",
+    "institution": "University of Michigan",
+    "email": "lwtan@umich.edu",
+    "orcid": "0000-0002-8812-3741"
+  },
+  "co_investigators": [
+    { "name": "Dr. Samuel Adeyemi", "department": "Dept. of Microbiology, University of Michigan" },
+    { "name": "Dr. Priya Nair",     "department": "Dept. of Emergency Medicine, Michigan Medicine" }
+  ],
+  "budget": {
+    "total_requested_usd": 1173500,
+    "cost_sharing_usd": 45000
+  },
+  "keywords": ["sepsis", "microfluidics", "point-of-care diagnostics", "aptamer biosensors", "electrochemistry", "paper-based devices"]
+}

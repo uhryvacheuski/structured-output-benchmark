@@ -1,0 +1,273 @@
+# Pair manifest — source of truth for all benchmark pairs.
+# Each entry: (doc_path, schema_path, gold_path) triple.
+# JSON Schemas are the source of truth; Pydantic models are generated at load time.
+# Levels 1-2: synthetic-but-realistic (tagged `synthetic`).
+# Levels 3-5: added in task #10; primarily real public sources.
+
+# ── LEVEL 1: Simple / flat schemas (5-8 primitive fields) ──────────────────
+- id: level1/receipt_coffee_01
+  level: 1
+  doc_path: data/level_1/receipt_coffee_01.txt
+  schema_path: data/level_1/receipt_coffee_01.schema.json
+  gold_path: data/level_1/receipt_coffee_01.gold.json
+  pydantic_class_name: CoffeeReceipt
+  tags: [receipt, financial, synthetic]
+
+- id: level1/contact_card_02
+  level: 1
+  doc_path: data/level_1/contact_card_02.txt
+  schema_path: data/level_1/contact_card_02.schema.json
+  gold_path: data/level_1/contact_card_02.gold.json
+  pydantic_class_name: ContactCard
+  tags: [contact, identity, synthetic]
+
+- id: level1/product_listing_03
+  level: 1
+  doc_path: data/level_1/product_listing_03.txt
+  schema_path: data/level_1/product_listing_03.schema.json
+  gold_path: data/level_1/product_listing_03.gold.json
+  pydantic_class_name: ProductListing
+  tags: [ecommerce, product, synthetic]
+
+- id: level1/appointment_04
+  level: 1
+  doc_path: data/level_1/appointment_04.txt
+  schema_path: data/level_1/appointment_04.schema.json
+  gold_path: data/level_1/appointment_04.gold.json
+  pydantic_class_name: AppointmentConfirmation
+  tags: [healthcare, scheduling, synthetic]
+
+- id: level1/flight_booking_05
+  level: 1
+  doc_path: data/level_1/flight_booking_05.txt
+  schema_path: data/level_1/flight_booking_05.schema.json
+  gold_path: data/level_1/flight_booking_05.gold.json
+  pydantic_class_name: FlightBooking
+  tags: [travel, booking, synthetic]
+
+- id: level1/event_ticket_06
+  level: 1
+  doc_path: data/level_1/event_ticket_06.txt
+  schema_path: data/level_1/event_ticket_06.schema.json
+  gold_path: data/level_1/event_ticket_06.gold.json
+  pydantic_class_name: EventTicket
+  tags: [event, ticketing, synthetic]
+
+- id: level1/parcel_tracking_07
+  level: 1
+  doc_path: data/level_1/parcel_tracking_07.txt
+  schema_path: data/level_1/parcel_tracking_07.schema.json
+  gold_path: data/level_1/parcel_tracking_07.gold.json
+  pydantic_class_name: ParcelTracking
+  tags: [logistics, tracking, synthetic]
+
+- id: level1/rental_listing_08
+  level: 1
+  doc_path: data/level_1/rental_listing_08.txt
+  schema_path: data/level_1/rental_listing_08.schema.json
+  gold_path: data/level_1/rental_listing_08.gold.json
+  pydantic_class_name: RentalListing
+  tags: [realestate, rental, synthetic]
+
+- id: level1/weather_report_09
+  level: 1
+  doc_path: data/level_1/weather_report_09.txt
+  schema_path: data/level_1/weather_report_09.schema.json
+  gold_path: data/level_1/weather_report_09.gold.json
+  pydantic_class_name: WeatherReport
+  tags: [weather, report, synthetic]
+
+- id: level1/library_book_10
+  level: 1
+  doc_path: data/level_1/library_book_10.txt
+  schema_path: data/level_1/library_book_10.schema.json
+  gold_path: data/level_1/library_book_10.gold.json
+  pydantic_class_name: LibraryBook
+  tags: [library, catalogue, synthetic]
+
+# ── LEVEL 2: Nested objects and small arrays (10-15 leaf fields) ───────────
+- id: level2/invoice_01
+  level: 2
+  doc_path: data/level_2/invoice_01.txt
+  schema_path: data/level_2/invoice_01.schema.json
+  gold_path: data/level_2/invoice_01.gold.json
+  pydantic_class_name: Invoice
+  tags: [financial, invoice, line_items, synthetic]
+
+- id: level2/job_posting_02
+  level: 2
+  doc_path: data/level_2/job_posting_02.txt
+  schema_path: data/level_2/job_posting_02.schema.json
+  gold_path: data/level_2/job_posting_02.gold.json
+  pydantic_class_name: JobPosting
+  tags: [hr, recruitment, nested, synthetic]
+
+- id: level2/hotel_booking_03
+  level: 2
+  doc_path: data/level_2/hotel_booking_03.txt
+  schema_path: data/level_2/hotel_booking_03.schema.json
+  gold_path: data/level_2/hotel_booking_03.gold.json
+  pydantic_class_name: HotelBooking
+  tags: [travel, booking, nested, synthetic]
+
+- id: level2/paper_abstract_04
+  level: 2
+  doc_path: data/level_2/paper_abstract_04.txt
+  schema_path: data/level_2/paper_abstract_04.schema.json
+  gold_path: data/level_2/paper_abstract_04.gold.json
+  pydantic_class_name: PaperAbstract
+  tags: [academic, research, array, synthetic]
+
+- id: level2/software_release_05
+  level: 2
+  doc_path: data/level_2/software_release_05.txt
+  schema_path: data/level_2/software_release_05.schema.json
+  gold_path: data/level_2/software_release_05.gold.json
+  pydantic_class_name: SoftwareRelease
+  tags: [software, changelog, array, synthetic]
+
+- id: level2/podcast_episode_06
+  level: 2
+  doc_path: data/level_2/podcast_episode_06.txt
+  schema_path: data/level_2/podcast_episode_06.schema.json
+  gold_path: data/level_2/podcast_episode_06.gold.json
+  pydantic_class_name: PodcastEpisode
+  tags: [media, podcast, array, synthetic]
+
+- id: level2/property_listing_07
+  level: 2
+  doc_path: data/level_2/property_listing_07.txt
+  schema_path: data/level_2/property_listing_07.schema.json
+  gold_path: data/level_2/property_listing_07.gold.json
+  pydantic_class_name: PropertyListing
+  tags: [realestate, nested, synthetic]
+
+- id: level2/warranty_08
+  level: 2
+  doc_path: data/level_2/warranty_08.txt
+  schema_path: data/level_2/warranty_08.schema.json
+  gold_path: data/level_2/warranty_08.gold.json
+  pydantic_class_name: WarrantyCertificate
+  tags: [legal, warranty, array, synthetic]
+
+- id: level2/restaurant_order_09
+  level: 2
+  doc_path: data/level_2/restaurant_order_09.txt
+  schema_path: data/level_2/restaurant_order_09.schema.json
+  gold_path: data/level_2/restaurant_order_09.gold.json
+  pydantic_class_name: RestaurantOrder
+  tags: [hospitality, order, array, synthetic]
+
+- id: level2/conference_schedule_10
+  level: 2
+  doc_path: data/level_2/conference_schedule_10.txt
+  schema_path: data/level_2/conference_schedule_10.schema.json
+  gold_path: data/level_2/conference_schedule_10.gold.json
+  pydantic_class_name: ConferenceSession
+  tags: [events, conference, nested, synthetic]
+
+# ── LEVEL 3: Realistic multi-section documents (20-35 leaf fields) ──────────
+- id: level3/employment_contract_01
+  level: 3
+  doc_path: data/level_3/employment_contract_01.txt
+  schema_path: data/level_3/employment_contract_01.schema.json
+  gold_path: data/level_3/employment_contract_01.gold.json
+  pydantic_class_name: EmploymentContract
+  tags: [legal, hr, contract, synthetic]
+
+- id: level3/grant_application_02
+  level: 3
+  doc_path: data/level_3/grant_application_02.txt
+  schema_path: data/level_3/grant_application_02.schema.json
+  gold_path: data/level_3/grant_application_02.gold.json
+  pydantic_class_name: GrantApplication
+  tags: [academic, funding, grant, synthetic]
+
+- id: level3/sla_agreement_03
+  level: 3
+  doc_path: data/level_3/sla_agreement_03.txt
+  schema_path: data/level_3/sla_agreement_03.schema.json
+  gold_path: data/level_3/sla_agreement_03.gold.json
+  pydantic_class_name: SLAAgreement
+  tags: [legal, it, sla, synthetic]
+
+- id: level3/tech_spec_04
+  level: 3
+  doc_path: data/level_3/tech_spec_04.txt
+  schema_path: data/level_3/tech_spec_04.schema.json
+  gold_path: data/level_3/tech_spec_04.gold.json
+  pydantic_class_name: TechSpec
+  tags: [engineering, specification, synthetic]
+
+- id: level3/meeting_minutes_05
+  level: 3
+  doc_path: data/level_3/meeting_minutes_05.txt
+  schema_path: data/level_3/meeting_minutes_05.schema.json
+  gold_path: data/level_3/meeting_minutes_05.gold.json
+  pydantic_class_name: MeetingMinutes
+  tags: [corporate, governance, minutes, synthetic]
+
+- id: level3/insurance_policy_06
+  level: 3
+  doc_path: data/level_3/insurance_policy_06.txt
+  schema_path: data/level_3/insurance_policy_06.schema.json
+  gold_path: data/level_3/insurance_policy_06.gold.json
+  pydantic_class_name: InsurancePolicy
+  tags: [insurance, legal, policy, synthetic]
+
+- id: level3/academic_transcript_07
+  level: 3
+  doc_path: data/level_3/academic_transcript_07.txt
+  schema_path: data/level_3/academic_transcript_07.schema.json
+  gold_path: data/level_3/academic_transcript_07.gold.json
+  pydantic_class_name: AcademicTranscript
+  tags: [academic, transcript, array, synthetic]
+
+- id: level3/supply_agreement_08
+  level: 3
+  doc_path: data/level_3/supply_agreement_08.txt
+  schema_path: data/level_3/supply_agreement_08.schema.json
+  gold_path: data/level_3/supply_agreement_08.gold.json
+  pydantic_class_name: SupplyAgreement
+  tags: [legal, supply_chain, contract, synthetic]
+
+- id: level3/clinical_summary_09
+  level: 3
+  doc_path: data/level_3/clinical_summary_09.txt
+  schema_path: data/level_3/clinical_summary_09.schema.json
+  gold_path: data/level_3/clinical_summary_09.gold.json
+  pydantic_class_name: ClinicalSummary
+  tags: [healthcare, clinical, nested, synthetic]
+
+- id: level3/product_roadmap_10
+  level: 3
+  doc_path: data/level_3/product_roadmap_10.txt
+  schema_path: data/level_3/product_roadmap_10.schema.json
+  gold_path: data/level_3/product_roadmap_10.gold.json
+  pydantic_class_name: ProductRoadmap
+  tags: [product, planning, array, synthetic]
+
+# ── LEVEL 4: Complex long-form documents (35-60 leaf fields, deep nesting) ──
+- id: level4/commercial_lease_01
+  level: 4
+  doc_path: data/level_4/commercial_lease_01.txt
+  schema_path: data/level_4/commercial_lease_01.schema.json
+  gold_path: data/level_4/commercial_lease_01.gold.json
+  pydantic_class_name: CommercialLease
+  tags: [legal, realestate, lease, synthetic]
+
+- id: level4/term_sheet_02
+  level: 4
+  doc_path: data/level_4/term_sheet_02.txt
+  schema_path: data/level_4/term_sheet_02.schema.json
+  gold_path: data/level_4/term_sheet_02.gold.json
+  pydantic_class_name: TermSheet
+  tags: [legal, finance, venture_capital, synthetic]
+
+- id: level4/patent_application_03
+  level: 4
+  doc_path: data/level_4/patent_application_03.txt
+  schema_path: data/level_4/patent_application_03.schema.json
+  gold_path: data/level_4/patent_application_03.gold.json
+  pydantic_class_name: PatentApplication
+  tags: [legal, ip, patent, synthetic]

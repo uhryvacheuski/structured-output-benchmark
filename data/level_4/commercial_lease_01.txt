@@ -1,0 +1,72 @@
+COMMERCIAL LEASE AGREEMENT
+
+Lease ID: CL-2025-NYC-8847
+Date of Execution: January 15, 2025
+
+LANDLORD:
+  Entity: Midtown Properties II LLC
+  Address: 1251 Avenue of the Americas, 42nd Floor, New York, NY 10020
+  Tax ID: 82-3441007
+  Authorized Representative: Gregory Farber, COO
+  Contact: gfarber@midtownprop2.com | (212) 555-0300
+
+TENANT:
+  Entity: Aurelius Tech Inc.
+  Address: 3 World Trade Center, Suite 4400, New York, NY 10007 (current)
+  New Premises: 1350 Sixth Avenue, Suite 1800, New York, NY 10019
+  Tax ID: 98-7219040
+  Authorized Representative: CEO Amara Diallo
+  Contact: legal@aureliustech.com
+
+PREMISES:
+  Building: 1350 Sixth Avenue, New York, NY 10019
+  Suite: 1800
+  Rentable Area: 11,240 square feet
+  Usable Area: 9,830 square feet
+  Floor: 18
+  Use: General office use for technology company operations
+
+TERM:
+  Lease Commencement: March 1, 2025
+  Lease Expiration: February 28, 2035
+  Initial Term: 10 years
+  Renewal Options: Two (2) options to renew for 5 years each, exercisable with
+  12 months' advance written notice; fair market rent at time of renewal.
+
+RENT SCHEDULE:
+  Year 1 (Mar 2025 – Feb 2026): $72.50 /SF/yr → $67,908.33/month ($814,900/yr)
+  Year 2 (Mar 2026 – Feb 2027): $74.00 /SF/yr → $69,313.33/month ($831,760/yr)
+  Year 3–5: 3% annual escalations
+  Year 6–10: 2.5% annual escalations
+  Free Rent: 6 months (March–August 2025) — rent-free, abatement only; CAM and
+  operating expenses payable during free rent period.
+
+SECURITY DEPOSIT:
+  Amount: $203,725.00 (3 months' base rent at Year 1 rate)
+  Form: Irrevocable standby letter of credit (Bank of America)
+  Deadline: 5 business days before commencement
+
+TENANT IMPROVEMENT ALLOWANCE:
+  Amount: $225.00/SF × 11,240 SF = $2,529,000.00
+  Disbursement: Upon completion milestones per the Work Letter (Exhibit B)
+  Deadline for use: 18 months from commencement
+
+OPERATING EXPENSES & CAM:
+  Base Year: Calendar year 2025
+  Cap on controllable expenses: 5% annual increase cap
+  Estimated Year 1 pass-through: $28.00/SF/yr → $26,227.33/month
+
+PARKING:
+  Allocated spaces: 20 unreserved spaces in building garage
+  Rate: $450/space/month (current), escalating at CPI annually
+
+SUBLETTING AND ASSIGNMENT:
+  Permitted assignments within Aurelius corporate family without consent.
+  Third-party subletting allowed with Landlord consent (not unreasonably withheld).
+  Recapture right: Landlord may recapture space if tenant subleases > 50% of premises.
+
+BROKER:
+  Tenant's Broker: CBRE, NYC (commission: 3% of base rent Years 1–5)
+  Landlord's Broker: JLL (commission: 2% of base rent Years 1–5)
+
+GOVERNING LAW: State of New York

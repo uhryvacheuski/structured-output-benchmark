@@ -1,0 +1,59 @@
+TECHNICAL SPECIFICATION DOCUMENT
+
+Document ID: SPEC-AUTH-2025-007
+Version: 2.1
+Status: Approved
+Created: 2025-01-15
+Last Updated: 2025-03-02
+Author: Deepak Raghunathan (deepak.r@cloudnova.com)
+Reviewer: Mei Chen, Principal Architect
+Approved By: VP Engineering, Felix Albrecht
+
+PROJECT: CloudNova Identity Platform — OAuth 2.1 Token Service Refactor
+
+1. OVERVIEW
+The existing token service issues JWT access tokens with a 24-hour expiration and
+stores refresh tokens in Redis. This spec describes the refactored service using
+short-lived (15-minute) access tokens, opaque refresh tokens persisted in PostgreSQL
+with automatic rotation on each use, and per-device token families for session isolation.
+
+2. TECHNICAL REQUIREMENTS
+  Authentication Protocol: OAuth 2.1 / OpenID Connect 1.0
+  Token Format: JWT (RS256, 2048-bit RSA key)
+  Access Token Lifetime: 15 minutes
+  Refresh Token Lifetime: 30 days (sliding window, reset on each use)
+  Max Concurrent Sessions Per User: 10
+  Refresh Token Rotation: Yes (each use issues a new refresh token and invalidates the old one)
+  Token Family Invalidation: Yes (compromise detection invalidates all tokens in family)
+
+3. API ENDPOINTS
+  POST /v2/token — issue tokens (grant types: authorization_code, refresh_token)
+  POST /v2/token/revoke — revoke a single token
+  POST /v2/token/revoke-all — revoke all user tokens
+  GET  /v2/.well-known/jwks.json — public key set
+
+4. PERFORMANCE TARGETS
+  Token issuance P99 latency: < 50 ms
+  Token validation P99 latency: < 5 ms (stateless JWT, no DB hit)
+  Throughput: 5,000 token issuance requests/second
+
+5. DEPENDENCIES
+  - PostgreSQL 16 (tokens table, token_families table)
+  - Redis 7 (rate limiting, revocation bloom filter)
+  - AWS KMS (RSA key management)
+
+6. SECURITY REQUIREMENTS
+  All tokens transmitted over TLS 1.3 only.
+  PKCE required for all public clients.
+  Refresh tokens stored as SHA-256 hashes in database.
+
+7. TESTING REQUIREMENTS
+  Unit test coverage: >= 90%
+  Integration tests against a real PostgreSQL instance (no mocking).
+  Load test: sustain 5,000 RPS for 30 minutes without error rate > 0.01%.
+
+8. MILESTONES
+  Design review complete: 2025-03-15
+  Implementation complete: 2025-05-01
+  QA sign-off: 2025-05-20
+  Production rollout: 2025-06-01

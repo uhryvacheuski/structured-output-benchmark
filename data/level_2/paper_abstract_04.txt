@@ -1,0 +1,23 @@
+Title: Efficient Sparse Attention for Long-Context Transformers via Adaptive Token Clustering
+
+Authors:
+  - Yasmin Al-Rashid (MIT CSAIL, y.alrashid@csail.mit.edu)
+  - Tobias Grünewald (ETH Zürich, tobias.gruenewald@inf.ethz.ch)
+  - Mei-Ling Cho (University of Tokyo, m.cho@is.s.u-tokyo.ac.jp)
+
+Venue: NeurIPS 2024
+Submission ID: neurips2024-15883
+Received: 2024-05-30 | Accepted: 2024-09-12
+
+Abstract:
+Transformer models suffer quadratic attention complexity, limiting effective context
+length. We introduce AdaptClust, a method that dynamically clusters tokens into groups
+based on semantic similarity and applies sparse attention only across cluster centroids
+in the early layers. On the LongBench benchmark, AdaptClust achieves 94.2% of full-
+attention accuracy while reducing FLOPs by 61% and peak GPU memory by 47% at a context
+length of 32,768 tokens. We release code and pre-trained checkpoints at github.com/
+adaptclust. Our approach is compatible with any pre-trained transformer and adds fewer
+than 200 lines of code.
+
+Keywords: attention, transformers, sparse attention, efficient inference, long context
+Code: https://github.com/ml-research/adaptclust

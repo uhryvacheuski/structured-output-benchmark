@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SoftwareRelease",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["package", "version", "release_date", "license", "repository", "breaking_changes", "fixes", "additions"],
+  "properties": {
+    "package":          { "type": "string" },
+    "version":          { "type": "string" },
+    "release_date":     { "type": "string" },
+    "license":          { "type": "string" },
+    "repository":       { "type": "string" },
+    "breaking_changes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "fixes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "additions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

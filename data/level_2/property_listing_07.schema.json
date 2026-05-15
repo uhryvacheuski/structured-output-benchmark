@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PropertyListing",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["mls_number", "price_usd", "address", "property_details", "listing_agent"],
+  "properties": {
+    "mls_number": { "type": "string" },
+    "price_usd":  { "type": "integer" },
+    "address":    { "type": "string" },
+    "property_details": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["year_built", "bedrooms", "bathrooms_total", "living_area_sqft", "lot_size_acres"],
+      "properties": {
+        "year_built":       { "type": "integer" },
+        "bedrooms":         { "type": "integer" },
+        "bathrooms_total":  { "type": "number" },
+        "living_area_sqft": { "type": "integer" },
+        "lot_size_acres":   { "type": "number" }
+      }
+    },
+    "listing_agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "agency", "email"],
+      "properties": {
+        "name":   { "type": "string" },
+        "agency": { "type": "string" },
+        "email":  { "type": "string" }
+      }
+    }
+  }
+}

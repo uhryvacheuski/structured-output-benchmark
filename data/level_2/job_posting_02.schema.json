@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "JobPosting",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["job_id", "title", "company", "location", "employment_type", "department", "salary", "application_deadline"],
+  "properties": {
+    "job_id":            { "type": "string" },
+    "title":             { "type": "string" },
+    "company":           { "type": "string" },
+    "location":          { "type": "string" },
+    "employment_type":   { "type": "string" },
+    "department":        { "type": "string" },
+    "salary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min_usd", "max_usd", "period"],
+      "properties": {
+        "min_usd": { "type": "integer" },
+        "max_usd": { "type": "integer" },
+        "period":  { "type": "string" }
+      }
+    },
+    "application_deadline": { "type": "string" }
+  }
+}
