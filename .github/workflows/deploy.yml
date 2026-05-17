@@ -47,17 +47,12 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install pnpm
-        uses: pnpm/action-setup@v3
-        with:
-          version: 9
-
       - name: Install site dependencies
-        run: pnpm install --frozen-lockfile
+        run: npm ci
         working-directory: site
 
       - name: Build site
-        run: pnpm build
+        run: npm run build
         working-directory: site
 
       - name: Copy results data into dist
