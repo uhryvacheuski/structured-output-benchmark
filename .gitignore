@@ -11,7 +11,6 @@ results.db
 results.db-journal
 results.db-wal
 results.db-shm
-site/data/results.json
 site/data/runs.json
 site/node_modules/
 site/dist/
